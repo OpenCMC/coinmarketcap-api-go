@@ -292,3 +292,87 @@ func TestCustomHTTPClientIsUsed(t *testing.T) {
 		t.Errorf("URL = %s", seen)
 	}
 }
+
+// stallBody sends the headers and part of the body, then waits for the client
+// to give up.
+func stallBody(w http.ResponseWriter, r *http.Request) {
+	w.Header().Set("Content-Type", "application/json")
+	_, _ = io.WriteString(w, `{"status":`)
+	w.(http.Flusher).Flush()
+	select {
+	case <-r.Context().Done():
+	case <-time.After(5 * time.Second):
+	}
+}
+
+func TestTimeoutWhileReadingBodyIsRetriedThenReported(t *testing.T) {
+	var calls atomic.Int32
+	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		calls.Add(1)
+		stallBody(w, r)
+	}))
+	defer srv.Close()
+	cmc := mustNew(t, WithAPIKey("key"), WithBaseURL(srv.URL),
+		WithTimeout(50*time.Millisecond), WithMaxRetries(1), recordDelays(new([]time.Duration)))
+
+	_, err := cmc.GlobalMetrics.QuotesLatest(context.Background(), nil)
+	var timeoutErr *APITimeoutError
+	if !errors.As(err, &timeoutErr) {
+		t.Errorf("error = %v, want *APITimeoutError", err)
+	}
+	if n := calls.Load(); n != 2 {
+		t.Errorf("%d attempts, want 2", n)
+	}
+}
+
+func TestInterruptedBodyIsRetriedThenSucceeds(t *testing.T) {
+	var calls atomic.Int32
+	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		w.Header().Set("Content-Type", "application/json")
+		if calls.Add(1) == 1 {
+			// Promise more than is sent, so the client sees a cut connection.
+			w.Header().Set("Content-Length", "100")
+			_, _ = io.WriteString(w, `{"status":`)
+			return
+		}
+		_, _ = io.WriteString(w, `{"status":{"error_code":0}}`)
+	}))
+	defer srv.Close()
+	cmc := mustNew(t, WithAPIKey("key"), WithBaseURL(srv.URL), recordDelays(new([]time.Duration)))
+
+	if _, err := cmc.GlobalMetrics.QuotesLatest(context.Background(), nil); err != nil {
+		t.Errorf("error = %v, want the retry to succeed", err)
+	}
+	if n := calls.Load(); n != 2 {
+		t.Errorf("%d attempts, want 2", n)
+	}
+}
+
+func TestCallerCancellationWhileReadingBodyIsNotRetried(t *testing.T) {
+	ctx, cancel := context.WithCancel(context.Background())
+	defer cancel()
+	var calls atomic.Int32
+	// Cancel once the headers have arrived, so only the body read can fail.
+	cancelling := doerFunc(func(req *http.Request) (*http.Response, error) {
+		calls.Add(1)
+		resp, err := http.DefaultClient.Do(req)
+		cancel()
+		return resp, err
+	})
+	srv := httptest.NewServer(http.HandlerFunc(stallBody))
+	defer srv.Close()
+	cmc := mustNew(t, WithAPIKey("key"), WithBaseURL(srv.URL), WithHTTPClient(cancelling),
+		recordDelays(new([]time.Duration)))
+
+	_, err := cmc.GlobalMetrics.QuotesLatest(ctx, nil)
+	if !errors.Is(err, context.Canceled) {
+		t.Errorf("error = %v, want context.Canceled", err)
+	}
+	var connErr *APIConnectionError
+	if errors.As(err, &connErr) {
+		t.Errorf("cancellation should not be an *APIConnectionError: %v", err)
+	}
+	if n := calls.Load(); n != 1 {
+		t.Errorf("%d attempts, want 1", n)
+	}
+}

@@ -22,8 +22,9 @@ const (
 )
 
 // retryingDoer sends a request with a per-attempt timeout and retries
-// retryable statuses, network errors and timeouts. The caller's context is
-// never retried: once it is done, the error is returned as is.
+// retryable statuses, network errors and timeouts. An attempt includes reading
+// the response body, so the returned response has it in memory. The caller's
+// context is never retried: once it is done, the error is returned as is.
 type retryingDoer struct {
 	client     HTTPDoer
 	maxRetries int
@@ -56,18 +57,19 @@ func (d *retryingDoer) Do(req *http.Request) (*http.Response, error) {
 
 		resp, err := d.client.Do(attemptReq)
 		if err == nil {
-			if !retryableStatuses[resp.StatusCode] || attempt >= d.maxRetries {
-				// Keep the attempt's context alive until the body is read.
-				resp.Body = &cancelOnClose{ReadCloser: resp.Body, cancel: cancel}
+			if retryableStatuses[resp.StatusCode] && attempt < d.maxRetries {
+				delay := retryDelay(attempt, resp.StatusCode, resp.Header, d.rand())
+				drainAndClose(resp.Body)
+				cancel()
+				if err := d.wait(ctx, delay); err != nil {
+					return nil, err
+				}
+				continue
+			}
+			if err = bufferBody(resp); err == nil {
+				cancel()
 				return resp, nil
 			}
-			delay := retryDelay(attempt, resp.StatusCode, resp.Header, d.rand())
-			drainAndClose(resp.Body)
-			cancel()
-			if err := d.wait(ctx, delay); err != nil {
-				return nil, err
-			}
-			continue
 		}
 
 		timedOut := errors.Is(attemptCtx.Err(), context.DeadlineExceeded)
@@ -141,15 +143,16 @@ func replayableBody(req *http.Request) (func() (io.ReadCloser, error), error) {
 	return func() (io.ReadCloser, error) { return io.NopCloser(bytes.NewReader(data)), nil }, nil
 }
 
-type cancelOnClose struct {
-	io.ReadCloser
-	cancel context.CancelFunc
-}
-
-func (b *cancelOnClose) Close() error {
-	err := b.ReadCloser.Close()
-	b.cancel()
-	return err
+// bufferBody reads the whole response body into memory, so read
+// errors surface while the request can still be retried.
+func bufferBody(resp *http.Response) error {
+	data, err := io.ReadAll(resp.Body)
+	_ = resp.Body.Close()
+	if err != nil {
+		return err
+	}
+	resp.Body = io.NopCloser(bytes.NewReader(data))
+	return nil
 }
 
 // drainAndClose reads what is left of a body so the connection can be reused.
