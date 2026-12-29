@@ -6,6 +6,28 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 The Go, TypeScript and Python SDKs share one version number (see Versioning in the README).
 
+## [6.1.0] - 2026-12-10
+
+Rebuilt from the OpenAPI spec published at
+https://coinmarketcap.com/api/documentation/openapi.json (spec version `3.0.3`,
+sha256 `e5614cce…c6d3`). No method is renamed or removed.
+
+### Added
+
+- Token Unlocks, available from the Startup plan:
+  - `cmc.Cryptocurrency.TokenUnlocksList`: `GET /v5/cryptocurrency/token-unlocks/list`, every
+    cryptocurrency with tracked unlocks, its unlocked, locked and untracked supply and its
+    next unlock.
+  - `cmc.Cryptocurrency.TokenUnlocksLatest`: `GET /v5/cryptocurrency/token-unlocks/latest`, the
+    same data for the cryptocurrencies you ask for by `CryptoID`, `CryptoSlug` or `Symbol`.
+  - `cmc.Cryptocurrency.TokenUnlocksAllocations`: `GET /v5/cryptocurrency/token-unlocks/allocations`,
+    how a cryptocurrency's supply splits between its allocations.
+  - The allocation vesting types are `VestingTypeLinear`, `VestingTypeCliff`, `VestingTypeTge`,
+    `VestingTypeNonLinear`, `VestingTypeInflationary` and `VestingTypeDeflationary`.
+- `cmc.Cryptocurrency.OhlcvHistorical` accepts 1-minute candles:
+  `GetV5CryptocurrencyOhlcvHistoricalParamsIntervalN1Minute` (`"1m"`).
+  `GetV5CryptocurrencyOhlcvHistoricalParamsIntervalN1M` is still `"1M"` (one month).
+
 ## [6.0.0] - 2026-11-20
 
 Rebuilt from the OpenAPI spec published at

@@ -293,6 +293,21 @@ func (s *CryptocurrencyService) Airdrop(ctx context.Context, params *Cryptocurre
 	return decode[AirdropResponseModel](s.client.raw.GetV1CryptocurrencyAirdrop(ctx, params, reqEditors...))
 }
 
+// TokenUnlocksList calls GET /v5/cryptocurrency/token-unlocks/list (Token Unlocks List).
+func (s *CryptocurrencyService) TokenUnlocksList(ctx context.Context, params *CryptocurrencyTokenUnlocksListParams, reqEditors ...RequestEditorFn) (*TokenUnlocksListResponseModel, error) {
+	return decode[TokenUnlocksListResponseModel](s.client.raw.GetV5CryptocurrencyTokenUnlocksList(ctx, params, reqEditors...))
+}
+
+// TokenUnlocksLatest calls GET /v5/cryptocurrency/token-unlocks/latest (Token Unlocks Latest).
+func (s *CryptocurrencyService) TokenUnlocksLatest(ctx context.Context, params *CryptocurrencyTokenUnlocksLatestParams, reqEditors ...RequestEditorFn) (*TokenUnlocksLatestResponseModel, error) {
+	return decode[TokenUnlocksLatestResponseModel](s.client.raw.GetV5CryptocurrencyTokenUnlocksLatest(ctx, params, reqEditors...))
+}
+
+// TokenUnlocksAllocations calls GET /v5/cryptocurrency/token-unlocks/allocations (Token Unlock Allocations).
+func (s *CryptocurrencyService) TokenUnlocksAllocations(ctx context.Context, params *CryptocurrencyTokenUnlocksAllocationsParams, reqEditors ...RequestEditorFn) (*TokenUnlockAllocationsResponseModel, error) {
+	return decode[TokenUnlockAllocationsResponseModel](s.client.raw.GetV5CryptocurrencyTokenUnlocksAllocations(ctx, params, reqEditors...))
+}
+
 // DeprecatedService calls the Deprecated endpoints.
 type DeprecatedService struct {
 	client *Client
@@ -889,6 +904,9 @@ type (
 	CryptocurrencyCategoryParams                                    = GetV1CryptocurrencyCategoryParams
 	CryptocurrencyAirdropsParams                                    = GetV1CryptocurrencyAirdropsParams
 	CryptocurrencyAirdropParams                                     = GetV1CryptocurrencyAirdropParams
+	CryptocurrencyTokenUnlocksListParams                            = GetV5CryptocurrencyTokenUnlocksListParams
+	CryptocurrencyTokenUnlocksLatestParams                          = GetV5CryptocurrencyTokenUnlocksLatestParams
+	CryptocurrencyTokenUnlocksAllocationsParams                     = GetV5CryptocurrencyTokenUnlocksAllocationsParams
 	DeprecatedSimplePriceParams                                     = GetV1SimplePriceParams
 	DeprecatedCryptocurrencyMultiplierParams                        = GetV1CryptocurrencyMultiplierParams
 	DeprecatedCryptocurrencyInfoParams                              = GetV1CryptocurrencyInfoParams
@@ -1000,6 +1018,9 @@ var operationIndex = []operationInfo{
 	{"Cryptocurrency", "Category", "GET", "/v1/cryptocurrency/category", "getV1CryptocurrencyCategory", true},
 	{"Cryptocurrency", "Airdrops", "GET", "/v1/cryptocurrency/airdrops", "getV1CryptocurrencyAirdrops", false},
 	{"Cryptocurrency", "Airdrop", "GET", "/v1/cryptocurrency/airdrop", "getV1CryptocurrencyAirdrop", false},
+	{"Cryptocurrency", "TokenUnlocksList", "GET", "/v5/cryptocurrency/token-unlocks/list", "getV5CryptocurrencyTokenUnlocksList", false},
+	{"Cryptocurrency", "TokenUnlocksLatest", "GET", "/v5/cryptocurrency/token-unlocks/latest", "getV5CryptocurrencyTokenUnlocksLatest", false},
+	{"Cryptocurrency", "TokenUnlocksAllocations", "GET", "/v5/cryptocurrency/token-unlocks/allocations", "getV5CryptocurrencyTokenUnlocksAllocations", false},
 	{"Deprecated", "SimplePrice", "GET", "/v1/simple/price", "getV1SimplePrice", false},
 	{"Deprecated", "CryptocurrencyMultiplier", "GET", "/v1/cryptocurrency/multiplier", "getV1CryptocurrencyMultiplier", false},
 	{"Deprecated", "CryptocurrencyInfo", "GET", "/v1/cryptocurrency/info", "getV1CryptocurrencyInfo", false},

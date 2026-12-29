@@ -758,6 +758,36 @@ func (e RWAQuotesLatestResultsObjectRwaAssetsAssetType) Valid() bool {
 	}
 }
 
+// Defines values for TokenUnlocksCryptocurrencyObjectNextUnlockAllocationsVestingType.
+const (
+	VestingTypeCliff        TokenUnlocksCryptocurrencyObjectNextUnlockAllocationsVestingType = "cliff"
+	VestingTypeDeflationary TokenUnlocksCryptocurrencyObjectNextUnlockAllocationsVestingType = "deflationary"
+	VestingTypeInflationary TokenUnlocksCryptocurrencyObjectNextUnlockAllocationsVestingType = "inflationary"
+	VestingTypeLinear       TokenUnlocksCryptocurrencyObjectNextUnlockAllocationsVestingType = "linear"
+	VestingTypeNonLinear    TokenUnlocksCryptocurrencyObjectNextUnlockAllocationsVestingType = "non_linear"
+	VestingTypeTge          TokenUnlocksCryptocurrencyObjectNextUnlockAllocationsVestingType = "tge"
+)
+
+// Valid indicates whether the value is a known member of the TokenUnlocksCryptocurrencyObjectNextUnlockAllocationsVestingType enum.
+func (e TokenUnlocksCryptocurrencyObjectNextUnlockAllocationsVestingType) Valid() bool {
+	switch e {
+	case VestingTypeCliff:
+		return true
+	case VestingTypeDeflationary:
+		return true
+	case VestingTypeInflationary:
+		return true
+	case VestingTypeLinear:
+		return true
+	case VestingTypeNonLinear:
+		return true
+	case VestingTypeTge:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for Status4ErrorCode.
 const (
 	N500 Status4ErrorCode = 500
@@ -2410,12 +2440,13 @@ func (e GetV5CryptocurrencyDerivativesMarketPairsListLatestParamsCenterType) Val
 
 // Defines values for GetV5CryptocurrencyOhlcvHistoricalParamsInterval.
 const (
-	GetV5CryptocurrencyOhlcvHistoricalParamsIntervalN15M GetV5CryptocurrencyOhlcvHistoricalParamsInterval = "15m"
-	GetV5CryptocurrencyOhlcvHistoricalParamsIntervalN1D  GetV5CryptocurrencyOhlcvHistoricalParamsInterval = "1d"
-	GetV5CryptocurrencyOhlcvHistoricalParamsIntervalN1H  GetV5CryptocurrencyOhlcvHistoricalParamsInterval = "1h"
-	GetV5CryptocurrencyOhlcvHistoricalParamsIntervalN1M  GetV5CryptocurrencyOhlcvHistoricalParamsInterval = "1M"
-	GetV5CryptocurrencyOhlcvHistoricalParamsIntervalN1W  GetV5CryptocurrencyOhlcvHistoricalParamsInterval = "1w"
-	GetV5CryptocurrencyOhlcvHistoricalParamsIntervalN4H  GetV5CryptocurrencyOhlcvHistoricalParamsInterval = "4h"
+	GetV5CryptocurrencyOhlcvHistoricalParamsIntervalN15M     GetV5CryptocurrencyOhlcvHistoricalParamsInterval = "15m"
+	GetV5CryptocurrencyOhlcvHistoricalParamsIntervalN1D      GetV5CryptocurrencyOhlcvHistoricalParamsInterval = "1d"
+	GetV5CryptocurrencyOhlcvHistoricalParamsIntervalN1H      GetV5CryptocurrencyOhlcvHistoricalParamsInterval = "1h"
+	GetV5CryptocurrencyOhlcvHistoricalParamsIntervalN1M      GetV5CryptocurrencyOhlcvHistoricalParamsInterval = "1M"
+	GetV5CryptocurrencyOhlcvHistoricalParamsIntervalN1Minute GetV5CryptocurrencyOhlcvHistoricalParamsInterval = "1m"
+	GetV5CryptocurrencyOhlcvHistoricalParamsIntervalN1W      GetV5CryptocurrencyOhlcvHistoricalParamsInterval = "1w"
+	GetV5CryptocurrencyOhlcvHistoricalParamsIntervalN4H      GetV5CryptocurrencyOhlcvHistoricalParamsInterval = "4h"
 )
 
 // Valid indicates whether the value is a known member of the GetV5CryptocurrencyOhlcvHistoricalParamsInterval enum.
@@ -2429,9 +2460,53 @@ func (e GetV5CryptocurrencyOhlcvHistoricalParamsInterval) Valid() bool {
 		return true
 	case GetV5CryptocurrencyOhlcvHistoricalParamsIntervalN1M:
 		return true
+	case GetV5CryptocurrencyOhlcvHistoricalParamsIntervalN1Minute:
+		return true
 	case GetV5CryptocurrencyOhlcvHistoricalParamsIntervalN1W:
 		return true
 	case GetV5CryptocurrencyOhlcvHistoricalParamsIntervalN4H:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for GetV5CryptocurrencyTokenUnlocksListParamsSort.
+const (
+	GetV5CryptocurrencyTokenUnlocksListParamsSortCmcRank                    GetV5CryptocurrencyTokenUnlocksListParamsSort = "cmc_rank"
+	GetV5CryptocurrencyTokenUnlocksListParamsSortNextUnlockAmountPercentage GetV5CryptocurrencyTokenUnlocksListParamsSort = "next_unlock_amount_percentage"
+	GetV5CryptocurrencyTokenUnlocksListParamsSortNextUnlockDate             GetV5CryptocurrencyTokenUnlocksListParamsSort = "next_unlock_date"
+	GetV5CryptocurrencyTokenUnlocksListParamsSortUnlockedPercentage         GetV5CryptocurrencyTokenUnlocksListParamsSort = "unlocked_percentage"
+)
+
+// Valid indicates whether the value is a known member of the GetV5CryptocurrencyTokenUnlocksListParamsSort enum.
+func (e GetV5CryptocurrencyTokenUnlocksListParamsSort) Valid() bool {
+	switch e {
+	case GetV5CryptocurrencyTokenUnlocksListParamsSortCmcRank:
+		return true
+	case GetV5CryptocurrencyTokenUnlocksListParamsSortNextUnlockAmountPercentage:
+		return true
+	case GetV5CryptocurrencyTokenUnlocksListParamsSortNextUnlockDate:
+		return true
+	case GetV5CryptocurrencyTokenUnlocksListParamsSortUnlockedPercentage:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for GetV5CryptocurrencyTokenUnlocksListParamsSortDir.
+const (
+	GetV5CryptocurrencyTokenUnlocksListParamsSortDirAsc  GetV5CryptocurrencyTokenUnlocksListParamsSortDir = "asc"
+	GetV5CryptocurrencyTokenUnlocksListParamsSortDirDesc GetV5CryptocurrencyTokenUnlocksListParamsSortDir = "desc"
+)
+
+// Valid indicates whether the value is a known member of the GetV5CryptocurrencyTokenUnlocksListParamsSortDir enum.
+func (e GetV5CryptocurrencyTokenUnlocksListParamsSortDir) Valid() bool {
+	switch e {
+	case GetV5CryptocurrencyTokenUnlocksListParamsSortDirAsc:
+		return true
+	case GetV5CryptocurrencyTokenUnlocksListParamsSortDirDesc:
 		return true
 	default:
 		return false
@@ -4794,8 +4869,8 @@ type CryptocurrencyOHLCVHistoricalV5ResponseModel struct {
 	// | 4 | Volume |
 	// | 5 | Market cap |
 	// | 6 | Open time - start of the period (ISO 8601, UTC) |
-	// | 7 | High time - time of the high price |
-	// | 8 | Low time - time of the low price |
+	// | 7 | High time - time of the high price (`null` for `1m`) |
+	// | 8 | Low time - time of the low price (`null` for `1m`) |
 	// | 9 | Close time - end of the period |
 	Data []CryptocurrencyOHLCVHistoricalV5Candle `json:"data"`
 
@@ -10098,6 +10173,219 @@ type TokenTopPoolDTO struct {
 	V24 *string `json:"v24,omitempty"`
 }
 
+// TokenUnlockAllocationsResponseModel defines model for Token_Unlock_Allocations_-_Response_Model.
+type TokenUnlockAllocationsResponseModel struct {
+	// Data Results of your query returned as an object.
+	Data TokenUnlockAllocationsResultsObject `json:"data"`
+
+	// Status Standardized status object for API calls.
+	Status *APIStatusObject `json:"status,omitempty"`
+}
+
+// TokenUnlockAllocationsResultsObject Results of your query returned as an object.
+type TokenUnlockAllocationsResultsObject struct {
+	// Cryptocurrencies One object per requested cryptocurrency, in request order.
+	Cryptocurrencies *[]TokenUnlockAllocationsResultsObject_Cryptocurrencies `json:"cryptocurrencies,omitempty"`
+}
+
+// TokenUnlockAllocationsResultsObject_Cryptocurrencies_Allocations defines model for TokenUnlockAllocationsResultsObject.Cryptocurrencies.Allocations.
+type TokenUnlockAllocationsResultsObject_Cryptocurrencies_Allocations struct {
+	// AllocationName The project's own label for the allocation, for example `Investors` or `Team`. Names are not normalised across projects.
+	AllocationName *string `json:"allocation_name,omitempty"`
+
+	// TotalAmount Tokens assigned to this allocation over the whole schedule.
+	TotalAmount *float64 `json:"total_amount,omitempty"`
+
+	// TotalPercentage `total_amount` as percentage points of max supply.
+	TotalPercentage *float64 `json:"total_percentage,omitempty"`
+
+	// UnlockProgress Share of this allocation's own total that has unlocked: `unlocked_amount` / `total_amount` × 100. `100` means fully vested.
+	UnlockProgress *float64 `json:"unlock_progress,omitempty"`
+
+	// UnlockedAmount Tokens of this allocation unlocked to date.
+	UnlockedAmount *float64 `json:"unlocked_amount,omitempty"`
+
+	// UnlockedPercentage `unlocked_amount` as percentage points of max supply.
+	UnlockedPercentage *float64 `json:"unlocked_percentage,omitempty"`
+}
+
+// TokenUnlockAllocationsResultsObject_Cryptocurrencies defines model for TokenUnlockAllocationsResultsObject.Cryptocurrencies.
+type TokenUnlockAllocationsResultsObject_Cryptocurrencies struct {
+	// Allocations One entry per allocation, in the project's own order.
+	Allocations *[]TokenUnlockAllocationsResultsObject_Cryptocurrencies_Allocations `json:"allocations,omitempty"`
+
+	// CryptoID CoinMarketCap cryptocurrency ID.
+	CryptoID *int `json:"crypto_id,omitempty"`
+
+	// MaxSupply Max supply, the base for every `*_percentage` field. `null` when the supply has no cap.
+	MaxSupply *float64 `json:"max_supply,omitempty"`
+
+	// Name Cryptocurrency name.
+	Name *string `json:"name,omitempty"`
+
+	// ScheduleLastUpdated When CoinMarketCap last updated this coin's unlock schedule.
+	ScheduleLastUpdated *time.Time `json:"schedule_last_updated,omitempty"`
+
+	// Slug Cryptocurrency slug.
+	Slug *string `json:"slug,omitempty"`
+
+	// Symbol Cryptocurrency symbol.
+	Symbol *string `json:"symbol,omitempty"`
+}
+
+// TokenUnlocksCryptocurrencyObject One cryptocurrency's token unlock state.
+type TokenUnlocksCryptocurrencyObject struct {
+	// CirculatingSupply Circulating supply verified by CoinMarketCap.
+	CirculatingSupply *float64 `json:"circulating_supply,omitempty"`
+
+	// CmcRank The coin's CoinMarketCap market-cap rank. `null` when the coin is unranked.
+	CmcRank *int `json:"cmc_rank,omitempty"`
+
+	// CryptoID CoinMarketCap cryptocurrency ID.
+	CryptoID *int `json:"crypto_id,omitempty"`
+
+	// InfiniteSupply `true` when the coin's supply has no cap.
+	InfiniteSupply *bool `json:"infinite_supply,omitempty"`
+
+	// LockedAmount Tokens still locked under the schedule.
+	LockedAmount *float64 `json:"locked_amount,omitempty"`
+
+	// LockedPercentage `locked_amount` as percentage points of max supply.
+	LockedPercentage *float64 `json:"locked_percentage,omitempty"`
+
+	// MaxSupply Max supply, the base for every `*_percentage` field. `null` when the supply has no cap.
+	MaxSupply *float64 `json:"max_supply,omitempty"`
+
+	// Name Cryptocurrency name.
+	Name *string `json:"name,omitempty"`
+
+	// NextUnlock The coin's next unlock. Unless `include_small_unlocks=true`, it is the next unlock that isn't small. `null` when there is none, for example after vesting has finished.
+	NextUnlock *TokenUnlocksCryptocurrencyObject_NextUnlock `json:"next_unlock,omitempty"`
+
+	// Quotes One entry per requested convert currency.
+	Quotes *[]TokenUnlocksCryptocurrencyObject_Quotes `json:"quotes,omitempty"`
+
+	// ScheduleLastUpdated When CoinMarketCap last updated this coin's unlock schedule. For the time of the price, see `quotes[].last_updated`.
+	ScheduleLastUpdated *time.Time `json:"schedule_last_updated,omitempty"`
+
+	// SelfReported `true` when the project supplied the unlock schedule itself.
+	SelfReported *bool `json:"self_reported,omitempty"`
+
+	// SelfReportedCirculatingSupply Circulating supply reported by the project. `null` if the project hasn't reported one.
+	SelfReportedCirculatingSupply *float64 `json:"self_reported_circulating_supply,omitempty"`
+
+	// Slug Cryptocurrency slug.
+	Slug *string `json:"slug,omitempty"`
+
+	// Symbol Cryptocurrency symbol.
+	Symbol *string `json:"symbol,omitempty"`
+
+	// TotalSupply Total supply.
+	TotalSupply *float64 `json:"total_supply,omitempty"`
+
+	// UnlockedAmount Tokens unlocked to date under the schedule. This is the Unlocked Circulating Supply (UCS) shown on the coin page.
+	UnlockedAmount *float64 `json:"unlocked_amount,omitempty"`
+
+	// UnlockedPercentage `unlocked_amount` as percentage points of max supply (`41.8721` means 41.8721%).
+	UnlockedPercentage *float64 `json:"unlocked_percentage,omitempty"`
+
+	// UntrackedAmount Part of the max supply that the schedule doesn't cover: max supply minus `unlocked_amount` and `locked_amount`.
+	UntrackedAmount *float64 `json:"untracked_amount,omitempty"`
+
+	// UntrackedPercentage `untracked_amount` as percentage points of max supply.
+	UntrackedPercentage *float64 `json:"untracked_percentage,omitempty"`
+}
+
+// TokenUnlocksCryptocurrencyObjectNextUnlockAllocationsVestingType How this allocation vests.
+type TokenUnlocksCryptocurrencyObjectNextUnlockAllocationsVestingType string
+
+// TokenUnlocksCryptocurrencyObject_NextUnlock_Allocations defines model for TokenUnlocksCryptocurrencyObject.NextUnlock.Allocations.
+type TokenUnlocksCryptocurrencyObject_NextUnlock_Allocations struct {
+	// AllocationName The project's own label for the allocation, for example `Investors` or `Team`. Names are not normalised across projects.
+	AllocationName *string `json:"allocation_name,omitempty"`
+
+	// Amount Tokens released from this allocation.
+	Amount *float64 `json:"amount,omitempty"`
+
+	// VestingType How this allocation vests.
+	VestingType *TokenUnlocksCryptocurrencyObjectNextUnlockAllocationsVestingType `json:"vesting_type,omitempty"`
+}
+
+// TokenUnlocksCryptocurrencyObject_NextUnlock The coin's next unlock. Unless `include_small_unlocks=true`, it is the next unlock that isn't small. `null` when there is none, for example after vesting has finished.
+type TokenUnlocksCryptocurrencyObject_NextUnlock struct {
+	// Allocations How the unlock splits between the coin's allocations.
+	Allocations *[]TokenUnlocksCryptocurrencyObject_NextUnlock_Allocations `json:"allocations,omitempty"`
+
+	// Amount Tokens released.
+	Amount *float64 `json:"amount,omitempty"`
+
+	// AmountPercentage `amount` as percentage points of max supply.
+	AmountPercentage *float64 `json:"amount_percentage,omitempty"`
+
+	// Date Time of the unlock.
+	Date *time.Time `json:"date,omitempty"`
+
+	// IsSmallUnlock `true` when CoinMarketCap counts this unlock as small, the same rule as the website's **Small Unlocks** toggle. Can only be `true` with `include_small_unlocks=true`.
+	IsSmallUnlock *bool `json:"is_small_unlock,omitempty"`
+}
+
+// TokenUnlocksCryptocurrencyObject_Quotes defines model for TokenUnlocksCryptocurrencyObject.Quotes.
+type TokenUnlocksCryptocurrencyObject_Quotes struct {
+	// CryptoID CoinMarketCap ID of the convert currency (e.g. `2781` for USD).
+	CryptoID *int `json:"crypto_id,omitempty"`
+
+	// LastUpdated Time of the price used.
+	LastUpdated *time.Time `json:"last_updated,omitempty"`
+
+	// NextUnlockValue Value of the next unlock: `price` × `next_unlock.amount`. `null` when `next_unlock` is `null`.
+	NextUnlockValue *float64 `json:"next_unlock_value,omitempty"`
+
+	// Price The coin's latest price in the convert currency.
+	Price *float64 `json:"price,omitempty"`
+
+	// Symbol Symbol of the convert currency (e.g. `USD`).
+	Symbol *string `json:"symbol,omitempty"`
+
+	// UnlockedMarketCap Unlocked market cap (UMC): `price` × `unlocked_amount`.
+	UnlockedMarketCap *float64 `json:"unlocked_market_cap,omitempty"`
+}
+
+// TokenUnlocksLatestResponseModel defines model for Token_Unlocks_Latest_-_Response_Model.
+type TokenUnlocksLatestResponseModel struct {
+	// Data Results of your query returned as an object.
+	Data TokenUnlocksLatestResultsObject `json:"data"`
+
+	// Status Standardized status object for API calls.
+	Status *APIStatusObject `json:"status,omitempty"`
+}
+
+// TokenUnlocksLatestResultsObject Results of your query returned as an object.
+type TokenUnlocksLatestResultsObject struct {
+	// Cryptocurrencies One object per requested cryptocurrency, in request order.
+	Cryptocurrencies *[]TokenUnlocksCryptocurrencyObject `json:"cryptocurrencies,omitempty"`
+}
+
+// TokenUnlocksListResponseModel defines model for Token_Unlocks_List_-_Response_Model.
+type TokenUnlocksListResponseModel struct {
+	// Data Results of your query returned as an object.
+	Data TokenUnlocksListResultsObject `json:"data"`
+
+	// Status Standardized status object for API calls.
+	Status *APIStatusObject `json:"status,omitempty"`
+}
+
+// TokenUnlocksListResultsObject Results of your query returned as an object.
+type TokenUnlocksListResultsObject struct {
+	// Cryptocurrencies One object per cryptocurrency, ordered by `sort` / `sort_dir`.
+	Cryptocurrencies *[]TokenUnlocksCryptocurrencyObject `json:"cryptocurrencies,omitempty"`
+
+	// HasMore `true` if more records exist beyond this page, else `false`.
+	HasMore *bool `json:"has_more,omitempty"`
+
+	// TotalSize Total number of matching cryptocurrencies across all pages.
+	TotalSize *int `json:"total_size,omitempty"`
+}
+
 // ToolsPriceConversionQuoteObject A quote object for each conversion requested. The map key being the id/symbol used in the request.
 type ToolsPriceConversionQuoteObject struct {
 	// LastUpdated Timestamp (ISO 8601) of when the destination currency's market value was recorded.
@@ -12968,7 +13256,7 @@ type GetV5CryptocurrencyOhlcvHistoricalParams struct {
 	// Slug Alternatively, one cryptocurrency slug. Example: `bitcoin`. Send either `id` or `slug`.
 	Slug *string `form:"slug,omitempty" json:"slug,omitempty"`
 
-	// Interval Candle period. `15m`, `1h` and `4h` start on UTC quarter-hours, hours and 4-hour blocks, `1d` on UTC days, `1w` on Mondays at 00:00 UTC, and `1M` on the first day of each month at 00:00 UTC. Values are case-sensitive: `1M` is a month, and `1m` is not accepted.
+	// Interval Candle period. `1m` starts on UTC minutes, `15m`, `1h` and `4h` on UTC quarter-hours, hours and 4-hour blocks, `1d` on UTC days, `1w` on Mondays at 00:00 UTC, and `1M` on the first day of each month at 00:00 UTC. Values are case-sensitive: `1m` is a minute and `1M` is a month.
 	Interval GetV5CryptocurrencyOhlcvHistoricalParamsInterval `form:"interval" json:"interval"`
 
 	// TimeStart Start of the window, inclusive, as a Unix timestamp or ISO 8601. Rounded down to the start of its interval period. See the time window rules above.
@@ -12986,6 +13274,87 @@ type GetV5CryptocurrencyOhlcvHistoricalParams struct {
 
 // GetV5CryptocurrencyOhlcvHistoricalParamsInterval defines parameters for GetV5CryptocurrencyOhlcvHistorical.
 type GetV5CryptocurrencyOhlcvHistoricalParamsInterval string
+
+// GetV5CryptocurrencyTokenUnlocksAllocationsParams defines parameters for GetV5CryptocurrencyTokenUnlocksAllocations.
+type GetV5CryptocurrencyTokenUnlocksAllocationsParams struct {
+	// CryptoID One or more comma-separated CoinMarketCap cryptocurrency IDs. Example: `11841,20947`. One of `crypto_id`, `crypto_slug` or `symbol` is required, and only one of them can be used per request.
+	CryptoID *string `form:"crypto_id,omitempty" json:"crypto_id,omitempty"`
+
+	// CryptoSlug Alternatively pass one or more comma-separated cryptocurrency slugs. Example: `arbitrum,sui`.
+	CryptoSlug *string `form:"crypto_slug,omitempty" json:"crypto_slug,omitempty"`
+
+	// Symbol Alternatively pass one or more comma-separated cryptocurrency symbols. Example: `ARB,SUI`.
+	Symbol *string `form:"symbol,omitempty" json:"symbol,omitempty"`
+
+	// SkipInvalid Pass `true` to skip identifiers that don't exist or have no token unlock schedule, and still return the valid ones. When `false`, any such identifier fails the request with `4001`.
+	SkipInvalid *bool `form:"skip_invalid,omitempty" json:"skip_invalid,omitempty"`
+}
+
+// GetV5CryptocurrencyTokenUnlocksLatestParams defines parameters for GetV5CryptocurrencyTokenUnlocksLatest.
+type GetV5CryptocurrencyTokenUnlocksLatestParams struct {
+	// CryptoID One or more comma-separated CoinMarketCap cryptocurrency IDs. Example: `11841,20947`. One of `crypto_id`, `crypto_slug` or `symbol` is required, and only one of them can be used per request.
+	CryptoID *string `form:"crypto_id,omitempty" json:"crypto_id,omitempty"`
+
+	// CryptoSlug Alternatively pass one or more comma-separated cryptocurrency slugs. Example: `arbitrum,sui`.
+	CryptoSlug *string `form:"crypto_slug,omitempty" json:"crypto_slug,omitempty"`
+
+	// Symbol Alternatively pass one or more comma-separated cryptocurrency symbols. Example: `ARB,SUI`.
+	Symbol *string `form:"symbol,omitempty" json:"symbol,omitempty"`
+
+	// SkipInvalid Pass `true` to skip identifiers that don't exist or have no token unlock schedule, and still return the valid ones. When `false`, any such identifier fails the request with `4001`.
+	SkipInvalid *bool `form:"skip_invalid,omitempty" json:"skip_invalid,omitempty"`
+
+	// IncludeSmallUnlocks Pass `true` to make `next_unlock` the coin's very next unlock, small or not. By default it skips small unlocks.
+	IncludeSmallUnlocks *bool `form:"include_small_unlocks,omitempty" json:"include_small_unlocks,omitempty"`
+
+	// Convert Optionally calculate prices and values in up to 120 fiat or cryptocurrency conversions at once by passing a comma-separated list of symbols. Example: `EUR,BTC`. Each conversion beyond the first costs 1 additional call credit and is returned as its own entry in `quotes[]`. Cannot be used with `convert_id`. Defaults to USD when both are omitted.
+	Convert *string `form:"convert,omitempty" json:"convert,omitempty"`
+
+	// ConvertID Same as `convert`, but by CoinMarketCap currency ID instead of symbol. Example: `convert_id=2781`. Cannot be used with `convert`. Defaults to `2781` (USD) when both are omitted.
+	ConvertID *string `form:"convert_id,omitempty" json:"convert_id,omitempty"`
+}
+
+// GetV5CryptocurrencyTokenUnlocksListParams defines parameters for GetV5CryptocurrencyTokenUnlocksList.
+type GetV5CryptocurrencyTokenUnlocksListParams struct {
+	// CryptoID Optionally filter to one or more comma-separated CoinMarketCap cryptocurrency IDs. Example: `37456,29370`. Cannot be combined with `crypto_slug` or `symbol`.
+	CryptoID *string `form:"crypto_id,omitempty" json:"crypto_id,omitempty"`
+
+	// CryptoSlug Alternatively filter by comma-separated cryptocurrency slugs. Example: `openledger,ta-da`. Cannot be combined with `crypto_id` or `symbol`.
+	CryptoSlug *string `form:"crypto_slug,omitempty" json:"crypto_slug,omitempty"`
+
+	// Symbol Alternatively filter by comma-separated cryptocurrency symbols. Example: `OPEN,TADA`. Cannot be combined with `crypto_id` or `crypto_slug`.
+	Symbol *string `form:"symbol,omitempty" json:"symbol,omitempty"`
+
+	// SkipInvalid Pass `true` to skip identifiers that don't exist or have no token unlock schedule, and still return the valid ones. When `false`, any such identifier fails the request with `4001`.
+	SkipInvalid *bool `form:"skip_invalid,omitempty" json:"skip_invalid,omitempty"`
+
+	// IncludeSmallUnlocks Pass `true` to include coins whose next unlock is a small unlock and coins with no upcoming unlock. By default they are left out, like the website's **Small Unlocks** toggle switched off, and `next_unlock` is the coin's next unlock that isn't small.
+	IncludeSmallUnlocks *bool `form:"include_small_unlocks,omitempty" json:"include_small_unlocks,omitempty"`
+
+	// Sort Field to sort the list by. When sorting by `next_unlock_date`, coins with no upcoming unlock come last.
+	Sort *GetV5CryptocurrencyTokenUnlocksListParamsSort `form:"sort,omitempty" json:"sort,omitempty"`
+
+	// SortDir Direction to order against the `sort` field.
+	SortDir *GetV5CryptocurrencyTokenUnlocksListParamsSortDir `form:"sort_dir,omitempty" json:"sort_dir,omitempty"`
+
+	// Start Optionally offset the start (1-based index) of the paginated list of items to return.
+	Start *int `form:"start,omitempty" json:"start,omitempty"`
+
+	// Limit Optionally specify the number of results to return. Use with `start` to page through the list.
+	Limit *int `form:"limit,omitempty" json:"limit,omitempty"`
+
+	// Convert Optionally calculate prices and values in up to 120 fiat or cryptocurrency conversions at once by passing a comma-separated list of symbols. Example: `EUR,BTC`. Each conversion beyond the first costs 1 additional call credit and is returned as its own entry in `quotes[]`. Cannot be used with `convert_id`. Defaults to USD when both are omitted.
+	Convert *string `form:"convert,omitempty" json:"convert,omitempty"`
+
+	// ConvertID Same as `convert`, but by CoinMarketCap currency ID instead of symbol. Example: `convert_id=2781`. Cannot be used with `convert`. Defaults to `2781` (USD) when both are omitted.
+	ConvertID *string `form:"convert_id,omitempty" json:"convert_id,omitempty"`
+}
+
+// GetV5CryptocurrencyTokenUnlocksListParamsSort defines parameters for GetV5CryptocurrencyTokenUnlocksList.
+type GetV5CryptocurrencyTokenUnlocksListParamsSort string
+
+// GetV5CryptocurrencyTokenUnlocksListParamsSortDir defines parameters for GetV5CryptocurrencyTokenUnlocksList.
+type GetV5CryptocurrencyTokenUnlocksListParamsSortDir string
 
 // GetV5DerivativesLiquidationsCryptocurrencyListLatestParams defines parameters for GetV5DerivativesLiquidationsCryptocurrencyListLatest.
 type GetV5DerivativesLiquidationsCryptocurrencyListLatestParams struct {
@@ -14310,7 +14679,7 @@ type ClientInterface interface {
 	//
 	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/cryptocurrency/category`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
 	//
-	// **Cache / Update frequency:** Every 15 seconds for cryptocurrency quotes, and every 5 to 15 minutes for category statistics.
+	// **Cache / Update frequency:** For cryptocurrency quotes, every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others. Every 5 to 15 minutes for category statistics.
 	// **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up) and 1 call credit per `convert` option beyond the first.
 	// **CMC equivalent pages:** Our Cryptocurrency Category page [coinmarketcap.com/cryptocurrency-category/](https://coinmarketcap.com/cryptocurrency-category/).
 	//
@@ -14412,7 +14781,7 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// **Cache / Update frequency:** Every 60 seconds.
+	// **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 	// **Plan credit use:** 1 call credit per 200 cryptocurrencies returned (rounded up) and 1 call credit per `convert` option beyond the first.
 	// **CMC equivalent pages:** Our latest cryptocurrency listing and ranking pages like [coinmarketcap.com/all/views/all/](https://coinmarketcap.com/all/views/all/), [coinmarketcap.com/tokens/](https://coinmarketcap.com/tokens/), [coinmarketcap.com/gainers-losers/](https://coinmarketcap.com/gainers-losers/), [coinmarketcap.com/new/](https://coinmarketcap.com/new/).
 	//
@@ -14432,7 +14801,7 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// **Cache / Update frequency:** Every 15 seconds for quotes. Newly added cryptocurrencies usually appear in the list within 10 minutes.
+	// **Cache / Update frequency:** Every 5 seconds for the quotes of the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others. Newly added cryptocurrencies usually appear in the list within 10 minutes.
 	// **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up) and 1 call credit per `convert` option beyond the first.
 	// **CMC equivalent pages:** Our "new" cryptocurrency page [coinmarketcap.com/new/](https://coinmarketcap.com/new)
 	//
@@ -14567,7 +14936,7 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	//   **Cache / Update frequency:** Every 10 minutes. Additional OHLCV intervals and 1 minute updates will be available in the future.
+	//   **Cache / Update frequency:** For `close`, every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others. Every 5 to 7 minutes for `open`, `high`, `low`, and `volume`. Additional OHLCV intervals and 1 minute updates will be available in the future.
 	//   **Plan credit use:** 1 call credit per 100 OHLCV values returned (rounded up) and 1 call credit per `convert` option beyond the first.
 	//   **CMC equivalent pages:** No equivalent, this data is only available via API.
 	//
@@ -14658,7 +15027,7 @@ type ClientInterface interface {
 	// - Professional
 	// - Enterprise
 	//
-	// **Cache / Update frequency:** Every 60 seconds.
+	// **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 	// **Plan credit use:** 1 call credit per 100 cryptocurrencies returned (rounded up) and 1 call credit per `convert` option beyond the first.
 	// **CMC equivalent pages:** Latest market data pages for specific cryptocurrencies like [coinmarketcap.com/currencies/bitcoin/](https://coinmarketcap.com/currencies/bitcoin/).
 	//
@@ -15259,7 +15628,7 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// **Cache / Update frequency:** Every 1 minute.
+	// **Cache / Update frequency:** Every 1 minute. When `convert` or `convert_id` is a cryptocurrency, its conversion rate updates every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others.
 	// **Plan credit use:** 1 call credit per 250 exchanges returned (rounded up) and 1 call credit per `convert` option beyond the first.
 	// **CMC equivalent pages:** Our latest exchange listing and ranking pages like [coinmarketcap.com/rankings/exchanges/](https://coinmarketcap.com/rankings/exchanges/).
 	//
@@ -15372,7 +15741,7 @@ type ClientInterface interface {
 	// - Professional
 	// - Enterprise
 	//
-	// **Cache / Update frequency:** Every 60 seconds.
+	// **Cache / Update frequency:** Every 60 seconds. When `convert` or `convert_id` is a cryptocurrency, its conversion rate updates every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others.
 	// **Plan credit use:** 1 call credit per 250 exchanges returned (rounded up) and 1 call credit per `convert` option beyond the first.
 	// **CMC equivalent pages:** Latest market data summary for specific exchanges like [coinmarketcap.com/rankings/exchanges/](https://coinmarketcap.com/rankings/exchanges/).
 	//
@@ -15459,7 +15828,7 @@ type ClientInterface interface {
 	//
 	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/global-metrics/quotes/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
 	//
-	// **Cache / Update frequency:** Every 5 minute.
+	// **Cache / Update frequency:** Every 5 minutes. When `convert` or `convert_id` is a cryptocurrency, its conversion rate updates every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others.
 	// **Plan credit use:** 1 call credit per call and 1 call credit per `convert` option beyond the first.
 	// **CMC equivalent pages:** The latest aggregate global market stats ticker across all CMC pages like [coinmarketcap.com](https://coinmarketcap.com/).
 	//
@@ -15651,7 +16020,7 @@ type ClientInterface interface {
 	// - Professional (Latest market price conversions + 12 months historical)
 	// - Enterprise (Latest market price conversions + up to 6 years historical)
 	//
-	// **Cache / Update frequency:** Every 60 seconds for the lastest cryptocurrency and fiat currency rates.
+	// **Cache / Update frequency:** Every 5 seconds for the rates of the top 500 cryptocurrencies (`cmc_rank` 1 to 500), every 15 seconds for other cryptocurrencies, and every 60 seconds for fiat currency rates.
 	// **Plan credit use:** 1 call credit per call and 1 call credit per `convert` option beyond the first.
 	// **CMC equivalent pages:** Our cryptocurrency conversion page at [coinmarketcap.com/converter/](https://coinmarketcap.com/converter/).
 	//
@@ -15775,7 +16144,7 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	//   **Cache / Update frequency:** Every 15 to 25 seconds for `close`, and every 5 to 7 minutes for `open`, `high`, `low`, and `volume`. Additional OHLCV intervals and 1 minute updates will be available in the future.
+	//   **Cache / Update frequency:** For `close`, every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others. Every 5 to 7 minutes for `open`, `high`, `low`, and `volume`. Additional OHLCV intervals and 1 minute updates will be available in the future.
 	//   **Plan credit use:** 1 call credit per 250 OHLCV values returned (rounded up) and 1 call credit per `convert` option beyond the first.
 	//   **CMC equivalent pages:** No equivalent, this data is only available via API.
 	//
@@ -15872,7 +16241,7 @@ type ClientInterface interface {
 	// - Professional
 	// - Enterprise
 	//
-	// **Cache / Update frequency:** Every 60 seconds.
+	// **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 	// **Plan credit use:** 1 call credit per 100 cryptocurrencies returned (rounded up) and 1 call credit per `convert` option beyond the first.
 	// **CMC equivalent pages:** Latest market data pages for specific cryptocurrencies like [coinmarketcap.com/currencies/bitcoin/](https://coinmarketcap.com/currencies/bitcoin/).
 	//
@@ -15910,7 +16279,7 @@ type ClientInterface interface {
 	//
 	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v2/simple/price`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
 	//
-	// **Cache / Update frequency:** Every 15 to 25 seconds.
+	// **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 	// **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up), plus 1 credit per `convert` / `convert_id` option beyond the first. The `include_*` flags do not add credits.
 	//
 	// Corresponds with GET /v2/simple/price (the `GetV2SimplePrice` operationId).
@@ -15939,7 +16308,7 @@ type ClientInterface interface {
 	//
 	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v2/tools/price-conversion`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
 	//
-	// **Cache / Update frequency:** Every 60 seconds for the lastest cryptocurrency and fiat currency rates.
+	// **Cache / Update frequency:** Every 5 seconds for the rates of the top 500 cryptocurrencies (`cmc_rank` 1 to 500), every 15 seconds for other cryptocurrencies, and every 60 seconds for fiat currency rates.
 	// **Plan credit use:** 1 call credit per call and 1 call credit per `convert` option beyond the first.
 	// **CMC equivalent pages:** Our cryptocurrency conversion page at [coinmarketcap.com/converter/](https://coinmarketcap.com/converter/).
 	//
@@ -15980,7 +16349,7 @@ type ClientInterface interface {
 	//
 	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/cryptocurrency/listings/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
 	//
-	// **Cache / Update frequency:** Every 15 seconds.
+	// **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 	// **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up) and 1 call credit per \`convert\` option beyond the first.
 	// **CMC equivalent pages:** Our latest cryptocurrency listing and ranking pages like [coinmarketcap.com/all/views/all/](https://coinmarketcap.com/all/views/all/), [coinmarketcap.com/tokens/](https://coinmarketcap.com/tokens/), [coinmarketcap.com/gainers-losers/](https://coinmarketcap.com/gainers-losers/), [coinmarketcap.com/new/](https://coinmarketcap.com/new/).
 	//
@@ -16056,7 +16425,7 @@ type ClientInterface interface {
 	//
 	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/cryptocurrency/quotes/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
 	//
-	// **Cache / Update frequency:** Every 15 to 25 seconds.
+	// **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 	// **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up) and 1 call credit per \`convert\` option beyond the first.
 	// **CMC equivalent pages:** Latest market data pages for specific cryptocurrencies like [coinmarketcap.com/currencies/bitcoin/](https://coinmarketcap.com/currencies/bitcoin/).
 	//
@@ -16396,13 +16765,6 @@ type ClientInterface interface {
 	//
 	// Returns historical OHLCV (open, high, low, close, volume) candles for one cryptocurrency, together with the market cap and the times of the high and the low in each candle. Each candle is a compact row of 10 values instead of a nested object, so long histories stay small and load straight into charting and analysis tools.
 	//
-	// Compared with the deprecated [/v2/cryptocurrency/ohlcv/historical](/pro-api-reference/deprecated#ohlcv-historical-v2-deprecated), this endpoint:
-	//
-	// - returns one cryptocurrency per request, by `id` or `slug`, in one currency set with `convert_id`.
-	// - uses the interval names `15m`, `1h`, `4h`, `1d`, `1w` and `1M`. `1w` is a calendar week starting on Monday and `1M` is a calendar month.
-	// - uses `time_start` and `count` when you send `time_start`, `time_end` and `count` together, instead of working out `count` from the time range.
-	// - rejects parameters it does not support, such as `symbol`, `convert`, `time_period` and `skip_invalid`, with a `400` error instead of ignoring them.
-	//
 	// **Candle rows**
 	//
 	// `data` is an array of candles, oldest first. Each candle is an array of 10 values in this fixed order, so read the values by position:
@@ -16413,11 +16775,11 @@ type ClientInterface interface {
 	// | 1 | `highPrice` | number | High price: the highest price in the period. |
 	// | 2 | `lowPrice` | number | Low price: the lowest price in the period. |
 	// | 3 | `closePrice` | number | Close price: the last price in the period. |
-	// | 4 | `volume` | number | Trading volume in the period. |
+	// | 4 | `volume` | number | Trading volume in the period for `1d`, `1w` and `1M`. For `1m`, `15m`, `1h` and `4h`, the rolling 24-hour volume at the close of the period. |
 	// | 5 | `marketcap` | number | Market cap at the close of the period. |
 	// | 6 | `openTime` | string | Start of the period (ISO 8601, UTC). |
-	// | 7 | `highTime` | string | Time of the high price (ISO 8601, UTC). |
-	// | 8 | `lowTime` | string | Time of the low price (ISO 8601, UTC). |
+	// | 7 | `highTime` | string | Time of the high price, to the minute (ISO 8601, UTC). `null` for `1m`. |
+	// | 8 | `lowTime` | string | Time of the low price, to the minute (ISO 8601, UTC). `null` for `1m`. |
 	// | 9 | `closeTime` | string | End of the period (ISO 8601, UTC), for example `2025-01-02T23:59:59.999Z`. |
 	//
 	// Prices, volume and market cap are in the currency set by `convert_id`. A value that is not available is returned as `null` in its position. Periods with no data, future periods and the period that is still open are left out, so a request with no data returns an empty `data` array.
@@ -16440,16 +16802,85 @@ type ClientInterface interface {
 	//   - Startup (intraday: 1 month, daily: from 2010)
 	//   - Growth (intraday: 3 months, daily: from 2010)
 	//   - Professional (intraday: 12 months, daily: from 2010)
-	//   - Enterprise (intraday: from 2010, daily: from 2010)
+	//   - Enterprise (1m: from 2024, 15m-4h: from 2010, daily: from 2010)
 	//
-	// **Note:** Intraday = `15m`, `1h` and `4h` intervals, Daily = `1d`, `1w` and `1M` intervals
+	// **Note:**
 	//
-	// **Cache / Update frequency:** Each candle is returned once its period has closed.
+	// - Intraday = `1m`, `15m`, `1h` and `4h` intervals, Daily = `1d`, `1w` and `1M` intervals.
+	// - `1m` history starts at 2024-01-09 14:45 UTC.
+	// - For `1m`, `highTime` and `lowTime` are `null`.
+	//
+	// **Cache / Update frequency:** Each candle is returned once its period has closed. A `1m` candle appears about 20 seconds after its minute ends: to poll the latest one, request `count=2` and use the newest row.
 	// **Plan credit use:** 1 call credit per 100 candles returned (rounded up). A request that returns no candles costs 0 credits.
 	// **CMC equivalent pages:** Our historical cryptocurrency data pages like [coinmarketcap.com/currencies/bitcoin/historical-data/](https://coinmarketcap.com/currencies/bitcoin/historical-data/).
 	//
 	// Corresponds with GET /v5/cryptocurrency/ohlcv/historical (the `GetV5CryptocurrencyOhlcvHistorical` operationId).
 	GetV5CryptocurrencyOhlcvHistorical(ctx context.Context, params *GetV5CryptocurrencyOhlcvHistoricalParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// GetV5CryptocurrencyTokenUnlocksAllocations Token Unlock Allocations
+	//
+	// Returns how each cryptocurrency's supply is split between its allocations, for example Investors, Team or Treasury, and how much of each allocation has unlocked so far. This is the **Allocation** chart on a coin page's Token Unlocks tab. Coins are returned in the order you requested and allocations in the project's own order. You can pass up to 100 identifiers per request.
+	//
+	// `total_percentage` and `unlocked_percentage` are percentage points of the coin's max supply, so they match the project's published tokenomics. `unlock_progress` is the exception: it is the share of the allocation's own total that has unlocked, so `100` means the allocation is fully vested. Allocation names are the project's own labels and are not normalised across projects. The totals always count every unlock, small ones included.
+	//
+	// This endpoint returns no prices, so it takes no `convert` or `convert_id`. For the next unlock and its value, use [/v5/cryptocurrency/token-unlocks/latest](/pro-api-reference/cryptocurrency#token-unlocks-latest).
+	//
+	//   **This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+	//   - Startup
+	//   - Growth
+	//   - Professional
+	//   - Enterprise
+	//
+	// **Cache / Update frequency:** Every 60 seconds or faster. `schedule_last_updated` shows when CoinMarketCap last updated a coin's unlock schedule.
+	// **Plan credit use:** 1 call credit per 100 cryptocurrencies returned (rounded up).
+	// **CMC equivalent page:** the Allocation chart on a coin page's Token Unlocks tab, e.g. [coinmarketcap.com/currencies/arbitrum/#token_unlocks](https://coinmarketcap.com/currencies/arbitrum/#token_unlocks)
+	//
+	// Corresponds with GET /v5/cryptocurrency/token-unlocks/allocations (the `GetV5CryptocurrencyTokenUnlocksAllocations` operationId).
+	GetV5CryptocurrencyTokenUnlocksAllocations(ctx context.Context, params *GetV5CryptocurrencyTokenUnlocksAllocationsParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// GetV5CryptocurrencyTokenUnlocksLatest Token Unlocks Latest
+	//
+	// Returns the current token unlock state of the cryptocurrencies you pass by `crypto_id`, `crypto_slug` or `symbol`: unlocked, locked and untracked supply, the unlocked market cap, the next unlock, and whether the project reported the schedule itself. This is the summary at the top of the **Token Unlocks** tab on a coin page. Each coin is the same object that [/v5/cryptocurrency/token-unlocks/list](/pro-api-reference/cryptocurrency#token-unlocks-list) returns, in the order you requested, without paging or sorting. Inactive coins are returned too. You can pass up to 100 identifiers per request.
+	//
+	// By default `next_unlock` skips small unlocks: it is the coin's next unlock that isn't small, or `null` if there is none, for example after vesting has finished. Pass `include_small_unlocks=true` to get the very next unlock, small or not. This setting never leaves a coin out.
+	//
+	// Every `*_amount` field is a number of tokens, and every `*_percentage` field is percentage points of the coin's max supply. Prices and values are in `quotes[]`, one entry per convert currency.
+	//
+	//   **This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+	//   - Startup
+	//   - Growth
+	//   - Professional
+	//   - Enterprise
+	//
+	// **Cache / Update frequency:** Every 60 seconds or faster. `schedule_last_updated` shows when CoinMarketCap last updated a coin's unlock schedule.
+	// **Plan credit use:** 1 call credit per 100 cryptocurrencies returned (rounded up), plus 1 credit per `convert` / `convert_id` option beyond the first.
+	// **CMC equivalent page:** the summary on a coin page's Token Unlocks tab, e.g. [coinmarketcap.com/currencies/arbitrum/#token_unlocks](https://coinmarketcap.com/currencies/arbitrum/#token_unlocks)
+	//
+	// Corresponds with GET /v5/cryptocurrency/token-unlocks/latest (the `GetV5CryptocurrencyTokenUnlocksLatest` operationId).
+	GetV5CryptocurrencyTokenUnlocksLatest(ctx context.Context, params *GetV5CryptocurrencyTokenUnlocksLatestParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// GetV5CryptocurrencyTokenUnlocksList Token Unlocks List
+	//
+	// Returns a paginated list of every active cryptocurrency with a token unlock (vesting) schedule that CoinMarketCap tracks. Each coin shows how much of its max supply is unlocked, still locked and not covered by the schedule, and the date, size and value of its next unlock. This is the table on the [CoinMarketCap Token Unlocks page](https://coinmarketcap.com/token-unlocks/). When you call it without any filters, it returns coins sorted by their next unlock date, soonest first.
+	//
+	// By default, the list leaves out coins whose next unlock is a small unlock and coins with no upcoming unlock, like the website with its **Small Unlocks** toggle switched off. Pass `include_small_unlocks=true` to include them. `total_size` counts the coins after this filter.
+	//
+	// Every `*_amount` field is a number of tokens, and every `*_percentage` field is percentage points of the coin's max supply (`41.8721` means 41.8721%). Prices and values are in `quotes[]`, one entry per convert currency: `unlocked_market_cap` is `price` × `unlocked_amount`, and `next_unlock_value` is `price` × `next_unlock.amount`.
+	//
+	// To look up specific coins without paging or sorting, including inactive coins, use [/v5/cryptocurrency/token-unlocks/latest](/pro-api-reference/cryptocurrency#token-unlocks-latest). For how each coin's supply is split between holder groups, use [/v5/cryptocurrency/token-unlocks/allocations](/pro-api-reference/cryptocurrency#token-unlock-allocations).
+	//
+	//   **This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+	//   - Startup
+	//   - Growth
+	//   - Professional
+	//   - Enterprise
+	//
+	// **Cache / Update frequency:** Every 60 seconds or faster. `schedule_last_updated` shows when CoinMarketCap last updated a coin's unlock schedule.
+	// **Plan credit use:** 1 call credit per 100 cryptocurrencies returned (rounded up), plus 1 credit per `convert` / `convert_id` option beyond the first.
+	// **CMC equivalent page:** [coinmarketcap.com/token-unlocks/](https://coinmarketcap.com/token-unlocks/)
+	//
+	// Corresponds with GET /v5/cryptocurrency/token-unlocks/list (the `GetV5CryptocurrencyTokenUnlocksList` operationId).
+	GetV5CryptocurrencyTokenUnlocksList(ctx context.Context, params *GetV5CryptocurrencyTokenUnlocksListParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV5DerivativesLiquidationsCryptocurrencyListLatest Latest Liquidations by Cryptocurrency
 	//
@@ -16572,7 +17003,7 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// **Cache / Update frequency:** Every 1 minute.
+	// **Cache / Update frequency:** Every 1 minute. When `convert` or `convert_id` is a cryptocurrency, its conversion rate updates every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others.
 	// **Plan credit use:** 1 call credit per 250 RWA assets returned (rounded up), plus 1 credit per `convert`/`convert_id` beyond the first.
 	//
 	// Corresponds with GET /v5/real-world-assets/assets/list (the `GetV5RealWorldAssetsAssetsList` operationId).
@@ -16727,7 +17158,7 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// **Cache / Update frequency:** Every 60 seconds.
+	// **Cache / Update frequency:** Every 60 seconds. When `convert` or `convert_id` is a cryptocurrency, its conversion rate updates every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others.
 	// **Plan credit use:** 1 call credit per 250 RWA assets returned (rounded up), plus 1 credit per `convert`/`convert_id` beyond the first.
 	//
 	// Corresponds with GET /v5/real-world-assets/quotes/latest (the `GetV5RealWorldAssetsQuotesLatest` operationId).
@@ -17074,7 +17505,7 @@ func (c *Client) GetV1CryptocurrencyCategories(ctx context.Context, params *GetV
 //
 // <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/cryptocurrency/category`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
 //
-// **Cache / Update frequency:** Every 15 seconds for cryptocurrency quotes, and every 5 to 15 minutes for category statistics.
+// **Cache / Update frequency:** For cryptocurrency quotes, every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others. Every 5 to 15 minutes for category statistics.
 // **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up) and 1 call credit per `convert` option beyond the first.
 // **CMC equivalent pages:** Our Cryptocurrency Category page [coinmarketcap.com/cryptocurrency-category/](https://coinmarketcap.com/cryptocurrency-category/).
 //
@@ -17202,7 +17633,7 @@ func (c *Client) GetV1CryptocurrencyListingsHistorical(ctx context.Context, para
 //	- Professional
 //	- Enterprise
 //
-// **Cache / Update frequency:** Every 60 seconds.
+// **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 // **Plan credit use:** 1 call credit per 200 cryptocurrencies returned (rounded up) and 1 call credit per `convert` option beyond the first.
 // **CMC equivalent pages:** Our latest cryptocurrency listing and ranking pages like [coinmarketcap.com/all/views/all/](https://coinmarketcap.com/all/views/all/), [coinmarketcap.com/tokens/](https://coinmarketcap.com/tokens/), [coinmarketcap.com/gainers-losers/](https://coinmarketcap.com/gainers-losers/), [coinmarketcap.com/new/](https://coinmarketcap.com/new/).
 //
@@ -17231,7 +17662,7 @@ func (c *Client) GetV1CryptocurrencyListingsLatest(ctx context.Context, params *
 //	- Professional
 //	- Enterprise
 //
-// **Cache / Update frequency:** Every 15 seconds for quotes. Newly added cryptocurrencies usually appear in the list within 10 minutes.
+// **Cache / Update frequency:** Every 5 seconds for the quotes of the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others. Newly added cryptocurrencies usually appear in the list within 10 minutes.
 // **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up) and 1 call credit per `convert` option beyond the first.
 // **CMC equivalent pages:** Our "new" cryptocurrency page [coinmarketcap.com/new/](https://coinmarketcap.com/new)
 //
@@ -17412,7 +17843,7 @@ func (c *Client) GetV1CryptocurrencyOhlcvHistorical(ctx context.Context, params 
 //	- Professional
 //	- Enterprise
 //
-//	**Cache / Update frequency:** Every 10 minutes. Additional OHLCV intervals and 1 minute updates will be available in the future.
+//	**Cache / Update frequency:** For `close`, every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others. Every 5 to 7 minutes for `open`, `high`, `low`, and `volume`. Additional OHLCV intervals and 1 minute updates will be available in the future.
 //	**Plan credit use:** 1 call credit per 100 OHLCV values returned (rounded up) and 1 call credit per `convert` option beyond the first.
 //	**CMC equivalent pages:** No equivalent, this data is only available via API.
 //
@@ -17529,7 +17960,7 @@ func (c *Client) GetV1CryptocurrencyQuotesHistorical(ctx context.Context, params
 // - Professional
 // - Enterprise
 //
-// **Cache / Update frequency:** Every 60 seconds.
+// **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 // **Plan credit use:** 1 call credit per 100 cryptocurrencies returned (rounded up) and 1 call credit per `convert` option beyond the first.
 // **CMC equivalent pages:** Latest market data pages for specific cryptocurrencies like [coinmarketcap.com/currencies/bitcoin/](https://coinmarketcap.com/currencies/bitcoin/).
 //
@@ -18481,7 +18912,7 @@ func (c *Client) GetV1ExchangeInfo(ctx context.Context, params *GetV1ExchangeInf
 //   - Professional
 //   - Enterprise
 //
-// **Cache / Update frequency:** Every 1 minute.
+// **Cache / Update frequency:** Every 1 minute. When `convert` or `convert_id` is a cryptocurrency, its conversion rate updates every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others.
 // **Plan credit use:** 1 call credit per 250 exchanges returned (rounded up) and 1 call credit per `convert` option beyond the first.
 // **CMC equivalent pages:** Our latest exchange listing and ranking pages like [coinmarketcap.com/rankings/exchanges/](https://coinmarketcap.com/rankings/exchanges/).
 //
@@ -18634,7 +19065,7 @@ func (c *Client) GetV1ExchangeQuotesHistorical(ctx context.Context, params *GetV
 // - Professional
 // - Enterprise
 //
-// **Cache / Update frequency:** Every 60 seconds.
+// **Cache / Update frequency:** Every 60 seconds. When `convert` or `convert_id` is a cryptocurrency, its conversion rate updates every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others.
 // **Plan credit use:** 1 call credit per 250 exchanges returned (rounded up) and 1 call credit per `convert` option beyond the first.
 // **CMC equivalent pages:** Latest market data summary for specific exchanges like [coinmarketcap.com/rankings/exchanges/](https://coinmarketcap.com/rankings/exchanges/).
 //
@@ -18751,7 +19182,7 @@ func (c *Client) GetV1GlobalmetricsQuotesHistorical(ctx context.Context, params 
 //
 // <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/global-metrics/quotes/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
 //
-// **Cache / Update frequency:** Every 5 minute.
+// **Cache / Update frequency:** Every 5 minutes. When `convert` or `convert_id` is a cryptocurrency, its conversion rate updates every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others.
 // **Plan credit use:** 1 call credit per call and 1 call credit per `convert` option beyond the first.
 // **CMC equivalent pages:** The latest aggregate global market stats ticker across all CMC pages like [coinmarketcap.com](https://coinmarketcap.com/).
 //
@@ -19017,7 +19448,7 @@ func (c *Client) GetV1ToolsPostman(ctx context.Context, reqEditors ...RequestEdi
 // - Professional (Latest market price conversions + 12 months historical)
 // - Enterprise (Latest market price conversions + up to 6 years historical)
 //
-// **Cache / Update frequency:** Every 60 seconds for the lastest cryptocurrency and fiat currency rates.
+// **Cache / Update frequency:** Every 5 seconds for the rates of the top 500 cryptocurrencies (`cmc_rank` 1 to 500), every 15 seconds for other cryptocurrencies, and every 60 seconds for fiat currency rates.
 // **Plan credit use:** 1 call credit per call and 1 call credit per `convert` option beyond the first.
 // **CMC equivalent pages:** Our cryptocurrency conversion page at [coinmarketcap.com/converter/](https://coinmarketcap.com/converter/).
 //
@@ -19176,7 +19607,7 @@ func (c *Client) GetV2CryptocurrencyOhlcvHistorical(ctx context.Context, params 
 //	- Professional
 //	- Enterprise
 //
-//	**Cache / Update frequency:** Every 15 to 25 seconds for `close`, and every 5 to 7 minutes for `open`, `high`, `low`, and `volume`. Additional OHLCV intervals and 1 minute updates will be available in the future.
+//	**Cache / Update frequency:** For `close`, every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others. Every 5 to 7 minutes for `open`, `high`, `low`, and `volume`. Additional OHLCV intervals and 1 minute updates will be available in the future.
 //	**Plan credit use:** 1 call credit per 250 OHLCV values returned (rounded up) and 1 call credit per `convert` option beyond the first.
 //	**CMC equivalent pages:** No equivalent, this data is only available via API.
 //
@@ -19299,7 +19730,7 @@ func (c *Client) GetV2CryptocurrencyQuotesHistorical(ctx context.Context, params
 // - Professional
 // - Enterprise
 //
-// **Cache / Update frequency:** Every 60 seconds.
+// **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 // **Plan credit use:** 1 call credit per 100 cryptocurrencies returned (rounded up) and 1 call credit per `convert` option beyond the first.
 // **CMC equivalent pages:** Latest market data pages for specific cryptocurrencies like [coinmarketcap.com/currencies/bitcoin/](https://coinmarketcap.com/currencies/bitcoin/).
 //
@@ -19357,7 +19788,7 @@ func (c *Client) GetV2DexMultiplier(ctx context.Context, params *GetV2DexMultipl
 //
 // <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v2/simple/price`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
 //
-// **Cache / Update frequency:** Every 15 to 25 seconds.
+// **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 // **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up), plus 1 credit per `convert` / `convert_id` option beyond the first. The `include_*` flags do not add credits.
 //
 // Corresponds with GET /v2/simple/price (the `GetV2SimplePrice` operationId).
@@ -19395,7 +19826,7 @@ func (c *Client) GetV2SimplePrice(ctx context.Context, params *GetV2SimplePriceP
 //
 // <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v2/tools/price-conversion`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
 //
-// **Cache / Update frequency:** Every 60 seconds for the lastest cryptocurrency and fiat currency rates.
+// **Cache / Update frequency:** Every 5 seconds for the rates of the top 500 cryptocurrencies (`cmc_rank` 1 to 500), every 15 seconds for other cryptocurrencies, and every 60 seconds for fiat currency rates.
 // **Plan credit use:** 1 call credit per call and 1 call credit per `convert` option beyond the first.
 // **CMC equivalent pages:** Our cryptocurrency conversion page at [coinmarketcap.com/converter/](https://coinmarketcap.com/converter/).
 //
@@ -19445,7 +19876,7 @@ func (c *Client) GetV2ToolsPriceconversion(ctx context.Context, params *GetV2Too
 //
 // <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/cryptocurrency/listings/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
 //
-// **Cache / Update frequency:** Every 15 seconds.
+// **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 // **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up) and 1 call credit per \`convert\` option beyond the first.
 // **CMC equivalent pages:** Our latest cryptocurrency listing and ranking pages like [coinmarketcap.com/all/views/all/](https://coinmarketcap.com/all/views/all/), [coinmarketcap.com/tokens/](https://coinmarketcap.com/tokens/), [coinmarketcap.com/gainers-losers/](https://coinmarketcap.com/gainers-losers/), [coinmarketcap.com/new/](https://coinmarketcap.com/new/).
 //
@@ -19539,7 +19970,7 @@ func (c *Client) GetV3CryptocurrencyQuotesHistorical(ctx context.Context, params
 //
 // <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/cryptocurrency/quotes/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
 //
-// **Cache / Update frequency:** Every 15 to 25 seconds.
+// **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 // **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up) and 1 call credit per \`convert\` option beyond the first.
 // **CMC equivalent pages:** Latest market data pages for specific cryptocurrencies like [coinmarketcap.com/currencies/bitcoin/](https://coinmarketcap.com/currencies/bitcoin/).
 //
@@ -20057,13 +20488,6 @@ func (c *Client) GetV5CryptocurrencyDerivativesMarketPairsListLatest(ctx context
 //
 // Returns historical OHLCV (open, high, low, close, volume) candles for one cryptocurrency, together with the market cap and the times of the high and the low in each candle. Each candle is a compact row of 10 values instead of a nested object, so long histories stay small and load straight into charting and analysis tools.
 //
-// Compared with the deprecated [/v2/cryptocurrency/ohlcv/historical](/pro-api-reference/deprecated#ohlcv-historical-v2-deprecated), this endpoint:
-//
-// - returns one cryptocurrency per request, by `id` or `slug`, in one currency set with `convert_id`.
-// - uses the interval names `15m`, `1h`, `4h`, `1d`, `1w` and `1M`. `1w` is a calendar week starting on Monday and `1M` is a calendar month.
-// - uses `time_start` and `count` when you send `time_start`, `time_end` and `count` together, instead of working out `count` from the time range.
-// - rejects parameters it does not support, such as `symbol`, `convert`, `time_period` and `skip_invalid`, with a `400` error instead of ignoring them.
-//
 // **Candle rows**
 //
 // `data` is an array of candles, oldest first. Each candle is an array of 10 values in this fixed order, so read the values by position:
@@ -20074,11 +20498,11 @@ func (c *Client) GetV5CryptocurrencyDerivativesMarketPairsListLatest(ctx context
 // | 1 | `highPrice` | number | High price: the highest price in the period. |
 // | 2 | `lowPrice` | number | Low price: the lowest price in the period. |
 // | 3 | `closePrice` | number | Close price: the last price in the period. |
-// | 4 | `volume` | number | Trading volume in the period. |
+// | 4 | `volume` | number | Trading volume in the period for `1d`, `1w` and `1M`. For `1m`, `15m`, `1h` and `4h`, the rolling 24-hour volume at the close of the period. |
 // | 5 | `marketcap` | number | Market cap at the close of the period. |
 // | 6 | `openTime` | string | Start of the period (ISO 8601, UTC). |
-// | 7 | `highTime` | string | Time of the high price (ISO 8601, UTC). |
-// | 8 | `lowTime` | string | Time of the low price (ISO 8601, UTC). |
+// | 7 | `highTime` | string | Time of the high price, to the minute (ISO 8601, UTC). `null` for `1m`. |
+// | 8 | `lowTime` | string | Time of the low price, to the minute (ISO 8601, UTC). `null` for `1m`. |
 // | 9 | `closeTime` | string | End of the period (ISO 8601, UTC), for example `2025-01-02T23:59:59.999Z`. |
 //
 // Prices, volume and market cap are in the currency set by `convert_id`. A value that is not available is returned as `null` in its position. Periods with no data, future periods and the period that is still open are left out, so a request with no data returns an empty `data` array.
@@ -20101,17 +20525,116 @@ func (c *Client) GetV5CryptocurrencyDerivativesMarketPairsListLatest(ctx context
 //	- Startup (intraday: 1 month, daily: from 2010)
 //	- Growth (intraday: 3 months, daily: from 2010)
 //	- Professional (intraday: 12 months, daily: from 2010)
-//	- Enterprise (intraday: from 2010, daily: from 2010)
+//	- Enterprise (1m: from 2024, 15m-4h: from 2010, daily: from 2010)
 //
-// **Note:** Intraday = `15m`, `1h` and `4h` intervals, Daily = `1d`, `1w` and `1M` intervals
+// **Note:**
 //
-// **Cache / Update frequency:** Each candle is returned once its period has closed.
+// - Intraday = `1m`, `15m`, `1h` and `4h` intervals, Daily = `1d`, `1w` and `1M` intervals.
+// - `1m` history starts at 2024-01-09 14:45 UTC.
+// - For `1m`, `highTime` and `lowTime` are `null`.
+//
+// **Cache / Update frequency:** Each candle is returned once its period has closed. A `1m` candle appears about 20 seconds after its minute ends: to poll the latest one, request `count=2` and use the newest row.
 // **Plan credit use:** 1 call credit per 100 candles returned (rounded up). A request that returns no candles costs 0 credits.
 // **CMC equivalent pages:** Our historical cryptocurrency data pages like [coinmarketcap.com/currencies/bitcoin/historical-data/](https://coinmarketcap.com/currencies/bitcoin/historical-data/).
 //
 // Corresponds with GET /v5/cryptocurrency/ohlcv/historical (the `GetV5CryptocurrencyOhlcvHistorical` operationId).
 func (c *Client) GetV5CryptocurrencyOhlcvHistorical(ctx context.Context, params *GetV5CryptocurrencyOhlcvHistoricalParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewGetV5CryptocurrencyOhlcvHistoricalRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// GetV5CryptocurrencyTokenUnlocksAllocations Token Unlock Allocations
+//
+// Returns how each cryptocurrency's supply is split between its allocations, for example Investors, Team or Treasury, and how much of each allocation has unlocked so far. This is the **Allocation** chart on a coin page's Token Unlocks tab. Coins are returned in the order you requested and allocations in the project's own order. You can pass up to 100 identifiers per request.
+//
+// `total_percentage` and `unlocked_percentage` are percentage points of the coin's max supply, so they match the project's published tokenomics. `unlock_progress` is the exception: it is the share of the allocation's own total that has unlocked, so `100` means the allocation is fully vested. Allocation names are the project's own labels and are not normalised across projects. The totals always count every unlock, small ones included.
+//
+// This endpoint returns no prices, so it takes no `convert` or `convert_id`. For the next unlock and its value, use [/v5/cryptocurrency/token-unlocks/latest](/pro-api-reference/cryptocurrency#token-unlocks-latest).
+//
+//	**This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+//	- Startup
+//	- Growth
+//	- Professional
+//	- Enterprise
+//
+// **Cache / Update frequency:** Every 60 seconds or faster. `schedule_last_updated` shows when CoinMarketCap last updated a coin's unlock schedule.
+// **Plan credit use:** 1 call credit per 100 cryptocurrencies returned (rounded up).
+// **CMC equivalent page:** the Allocation chart on a coin page's Token Unlocks tab, e.g. [coinmarketcap.com/currencies/arbitrum/#token_unlocks](https://coinmarketcap.com/currencies/arbitrum/#token_unlocks)
+//
+// Corresponds with GET /v5/cryptocurrency/token-unlocks/allocations (the `GetV5CryptocurrencyTokenUnlocksAllocations` operationId).
+func (c *Client) GetV5CryptocurrencyTokenUnlocksAllocations(ctx context.Context, params *GetV5CryptocurrencyTokenUnlocksAllocationsParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewGetV5CryptocurrencyTokenUnlocksAllocationsRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// GetV5CryptocurrencyTokenUnlocksLatest Token Unlocks Latest
+//
+// Returns the current token unlock state of the cryptocurrencies you pass by `crypto_id`, `crypto_slug` or `symbol`: unlocked, locked and untracked supply, the unlocked market cap, the next unlock, and whether the project reported the schedule itself. This is the summary at the top of the **Token Unlocks** tab on a coin page. Each coin is the same object that [/v5/cryptocurrency/token-unlocks/list](/pro-api-reference/cryptocurrency#token-unlocks-list) returns, in the order you requested, without paging or sorting. Inactive coins are returned too. You can pass up to 100 identifiers per request.
+//
+// By default `next_unlock` skips small unlocks: it is the coin's next unlock that isn't small, or `null` if there is none, for example after vesting has finished. Pass `include_small_unlocks=true` to get the very next unlock, small or not. This setting never leaves a coin out.
+//
+// Every `*_amount` field is a number of tokens, and every `*_percentage` field is percentage points of the coin's max supply. Prices and values are in `quotes[]`, one entry per convert currency.
+//
+//	**This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+//	- Startup
+//	- Growth
+//	- Professional
+//	- Enterprise
+//
+// **Cache / Update frequency:** Every 60 seconds or faster. `schedule_last_updated` shows when CoinMarketCap last updated a coin's unlock schedule.
+// **Plan credit use:** 1 call credit per 100 cryptocurrencies returned (rounded up), plus 1 credit per `convert` / `convert_id` option beyond the first.
+// **CMC equivalent page:** the summary on a coin page's Token Unlocks tab, e.g. [coinmarketcap.com/currencies/arbitrum/#token_unlocks](https://coinmarketcap.com/currencies/arbitrum/#token_unlocks)
+//
+// Corresponds with GET /v5/cryptocurrency/token-unlocks/latest (the `GetV5CryptocurrencyTokenUnlocksLatest` operationId).
+func (c *Client) GetV5CryptocurrencyTokenUnlocksLatest(ctx context.Context, params *GetV5CryptocurrencyTokenUnlocksLatestParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewGetV5CryptocurrencyTokenUnlocksLatestRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// GetV5CryptocurrencyTokenUnlocksList Token Unlocks List
+//
+// Returns a paginated list of every active cryptocurrency with a token unlock (vesting) schedule that CoinMarketCap tracks. Each coin shows how much of its max supply is unlocked, still locked and not covered by the schedule, and the date, size and value of its next unlock. This is the table on the [CoinMarketCap Token Unlocks page](https://coinmarketcap.com/token-unlocks/). When you call it without any filters, it returns coins sorted by their next unlock date, soonest first.
+//
+// By default, the list leaves out coins whose next unlock is a small unlock and coins with no upcoming unlock, like the website with its **Small Unlocks** toggle switched off. Pass `include_small_unlocks=true` to include them. `total_size` counts the coins after this filter.
+//
+// Every `*_amount` field is a number of tokens, and every `*_percentage` field is percentage points of the coin's max supply (`41.8721` means 41.8721%). Prices and values are in `quotes[]`, one entry per convert currency: `unlocked_market_cap` is `price` × `unlocked_amount`, and `next_unlock_value` is `price` × `next_unlock.amount`.
+//
+// To look up specific coins without paging or sorting, including inactive coins, use [/v5/cryptocurrency/token-unlocks/latest](/pro-api-reference/cryptocurrency#token-unlocks-latest). For how each coin's supply is split between holder groups, use [/v5/cryptocurrency/token-unlocks/allocations](/pro-api-reference/cryptocurrency#token-unlock-allocations).
+//
+//	**This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+//	- Startup
+//	- Growth
+//	- Professional
+//	- Enterprise
+//
+// **Cache / Update frequency:** Every 60 seconds or faster. `schedule_last_updated` shows when CoinMarketCap last updated a coin's unlock schedule.
+// **Plan credit use:** 1 call credit per 100 cryptocurrencies returned (rounded up), plus 1 credit per `convert` / `convert_id` option beyond the first.
+// **CMC equivalent page:** [coinmarketcap.com/token-unlocks/](https://coinmarketcap.com/token-unlocks/)
+//
+// Corresponds with GET /v5/cryptocurrency/token-unlocks/list (the `GetV5CryptocurrencyTokenUnlocksList` operationId).
+func (c *Client) GetV5CryptocurrencyTokenUnlocksList(ctx context.Context, params *GetV5CryptocurrencyTokenUnlocksListParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewGetV5CryptocurrencyTokenUnlocksListRequest(c.Server, params)
 	if err != nil {
 		return nil, err
 	}
@@ -20293,7 +20816,7 @@ func (c *Client) GetV5ExchangeDerivativesMarketPairsListLatest(ctx context.Conte
 //	- Professional
 //	- Enterprise
 //
-// **Cache / Update frequency:** Every 1 minute.
+// **Cache / Update frequency:** Every 1 minute. When `convert` or `convert_id` is a cryptocurrency, its conversion rate updates every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others.
 // **Plan credit use:** 1 call credit per 250 RWA assets returned (rounded up), plus 1 credit per `convert`/`convert_id` beyond the first.
 //
 // Corresponds with GET /v5/real-world-assets/assets/list (the `GetV5RealWorldAssetsAssetsList` operationId).
@@ -20518,7 +21041,7 @@ func (c *Client) GetV5RealWorldAssetsQuotesHistorical(ctx context.Context, param
 //	- Professional
 //	- Enterprise
 //
-// **Cache / Update frequency:** Every 60 seconds.
+// **Cache / Update frequency:** Every 60 seconds. When `convert` or `convert_id` is a cryptocurrency, its conversion rate updates every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others.
 // **Plan credit use:** 1 call credit per 250 RWA assets returned (rounded up), plus 1 credit per `convert`/`convert_id` beyond the first.
 //
 // Corresponds with GET /v5/real-world-assets/quotes/latest (the `GetV5RealWorldAssetsQuotesLatest` operationId).
@@ -31279,6 +31802,396 @@ func NewGetV5CryptocurrencyOhlcvHistoricalRequest(server string, params *GetV5Cr
 	return req, nil
 }
 
+// NewGetV5CryptocurrencyTokenUnlocksAllocationsRequest constructs an http.Request for the GetV5CryptocurrencyTokenUnlocksAllocations method
+func NewGetV5CryptocurrencyTokenUnlocksAllocationsRequest(server string, params *GetV5CryptocurrencyTokenUnlocksAllocationsParams) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v5/cryptocurrency/token-unlocks/allocations")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		// queryValues collects non-styled parameters (passthrough, JSON)
+		// that are safe to round-trip through url.Values.Encode().
+		queryValues := queryURL.Query()
+		// rawQueryFragments collects pre-encoded query fragments from
+		// styled parameters, preserving literal commas as delimiters
+		// per the OpenAPI spec (e.g. "color=blue,black,brown").
+		var rawQueryFragments []string
+
+		if params.CryptoID != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "crypto_id", *params.CryptoID, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.CryptoSlug != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "crypto_slug", *params.CryptoSlug, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.Symbol != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "symbol", *params.Symbol, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.SkipInvalid != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "skip_invalid", *params.SkipInvalid, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "boolean", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if encoded := queryValues.Encode(); encoded != "" {
+			rawQueryFragments = append(rawQueryFragments, encoded)
+		}
+		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewGetV5CryptocurrencyTokenUnlocksLatestRequest constructs an http.Request for the GetV5CryptocurrencyTokenUnlocksLatest method
+func NewGetV5CryptocurrencyTokenUnlocksLatestRequest(server string, params *GetV5CryptocurrencyTokenUnlocksLatestParams) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v5/cryptocurrency/token-unlocks/latest")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		// queryValues collects non-styled parameters (passthrough, JSON)
+		// that are safe to round-trip through url.Values.Encode().
+		queryValues := queryURL.Query()
+		// rawQueryFragments collects pre-encoded query fragments from
+		// styled parameters, preserving literal commas as delimiters
+		// per the OpenAPI spec (e.g. "color=blue,black,brown").
+		var rawQueryFragments []string
+
+		if params.CryptoID != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "crypto_id", *params.CryptoID, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.CryptoSlug != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "crypto_slug", *params.CryptoSlug, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.Symbol != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "symbol", *params.Symbol, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.SkipInvalid != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "skip_invalid", *params.SkipInvalid, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "boolean", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.IncludeSmallUnlocks != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "include_small_unlocks", *params.IncludeSmallUnlocks, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "boolean", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.Convert != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "convert", *params.Convert, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.ConvertID != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "convert_id", *params.ConvertID, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if encoded := queryValues.Encode(); encoded != "" {
+			rawQueryFragments = append(rawQueryFragments, encoded)
+		}
+		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewGetV5CryptocurrencyTokenUnlocksListRequest constructs an http.Request for the GetV5CryptocurrencyTokenUnlocksList method
+func NewGetV5CryptocurrencyTokenUnlocksListRequest(server string, params *GetV5CryptocurrencyTokenUnlocksListParams) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v5/cryptocurrency/token-unlocks/list")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		// queryValues collects non-styled parameters (passthrough, JSON)
+		// that are safe to round-trip through url.Values.Encode().
+		queryValues := queryURL.Query()
+		// rawQueryFragments collects pre-encoded query fragments from
+		// styled parameters, preserving literal commas as delimiters
+		// per the OpenAPI spec (e.g. "color=blue,black,brown").
+		var rawQueryFragments []string
+
+		if params.CryptoID != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "crypto_id", *params.CryptoID, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.CryptoSlug != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "crypto_slug", *params.CryptoSlug, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.Symbol != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "symbol", *params.Symbol, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.SkipInvalid != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "skip_invalid", *params.SkipInvalid, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "boolean", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.IncludeSmallUnlocks != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "include_small_unlocks", *params.IncludeSmallUnlocks, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "boolean", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.Sort != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "sort", *params.Sort, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.SortDir != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "sort_dir", *params.SortDir, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.Start != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "start", *params.Start, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.Limit != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.Convert != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "convert", *params.Convert, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.ConvertID != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "convert_id", *params.ConvertID, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if encoded := queryValues.Encode(); encoded != "" {
+			rawQueryFragments = append(rawQueryFragments, encoded)
+		}
+		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
 // NewGetV5DerivativesLiquidationsCryptocurrencyListLatestRequest constructs an http.Request for the GetV5DerivativesLiquidationsCryptocurrencyListLatest method
 func NewGetV5DerivativesLiquidationsCryptocurrencyListLatestRequest(server string, params *GetV5DerivativesLiquidationsCryptocurrencyListLatestParams) (*http.Request, error) {
 	var err error
@@ -33221,7 +34134,7 @@ type ClientWithResponsesInterface interface {
 	//
 	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/cryptocurrency/category`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
 	//
-	// **Cache / Update frequency:** Every 15 seconds for cryptocurrency quotes, and every 5 to 15 minutes for category statistics.
+	// **Cache / Update frequency:** For cryptocurrency quotes, every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others. Every 5 to 15 minutes for category statistics.
 	// **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up) and 1 call credit per `convert` option beyond the first.
 	// **CMC equivalent pages:** Our Cryptocurrency Category page [coinmarketcap.com/cryptocurrency-category/](https://coinmarketcap.com/cryptocurrency-category/).
 	//
@@ -33329,7 +34242,7 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// **Cache / Update frequency:** Every 60 seconds.
+	// **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 	// **Plan credit use:** 1 call credit per 200 cryptocurrencies returned (rounded up) and 1 call credit per `convert` option beyond the first.
 	// **CMC equivalent pages:** Our latest cryptocurrency listing and ranking pages like [coinmarketcap.com/all/views/all/](https://coinmarketcap.com/all/views/all/), [coinmarketcap.com/tokens/](https://coinmarketcap.com/tokens/), [coinmarketcap.com/gainers-losers/](https://coinmarketcap.com/gainers-losers/), [coinmarketcap.com/new/](https://coinmarketcap.com/new/).
 	//
@@ -33351,7 +34264,7 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// **Cache / Update frequency:** Every 15 seconds for quotes. Newly added cryptocurrencies usually appear in the list within 10 minutes.
+	// **Cache / Update frequency:** Every 5 seconds for the quotes of the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others. Newly added cryptocurrencies usually appear in the list within 10 minutes.
 	// **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up) and 1 call credit per `convert` option beyond the first.
 	// **CMC equivalent pages:** Our "new" cryptocurrency page [coinmarketcap.com/new/](https://coinmarketcap.com/new)
 	//
@@ -33496,7 +34409,7 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	//   **Cache / Update frequency:** Every 10 minutes. Additional OHLCV intervals and 1 minute updates will be available in the future.
+	//   **Cache / Update frequency:** For `close`, every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others. Every 5 to 7 minutes for `open`, `high`, `low`, and `volume`. Additional OHLCV intervals and 1 minute updates will be available in the future.
 	//   **Plan credit use:** 1 call credit per 100 OHLCV values returned (rounded up) and 1 call credit per `convert` option beyond the first.
 	//   **CMC equivalent pages:** No equivalent, this data is only available via API.
 	//
@@ -33593,7 +34506,7 @@ type ClientWithResponsesInterface interface {
 	// - Professional
 	// - Enterprise
 	//
-	// **Cache / Update frequency:** Every 60 seconds.
+	// **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 	// **Plan credit use:** 1 call credit per 100 cryptocurrencies returned (rounded up) and 1 call credit per `convert` option beyond the first.
 	// **CMC equivalent pages:** Latest market data pages for specific cryptocurrencies like [coinmarketcap.com/currencies/bitcoin/](https://coinmarketcap.com/currencies/bitcoin/).
 	//
@@ -34232,7 +35145,7 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// **Cache / Update frequency:** Every 1 minute.
+	// **Cache / Update frequency:** Every 1 minute. When `convert` or `convert_id` is a cryptocurrency, its conversion rate updates every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others.
 	// **Plan credit use:** 1 call credit per 250 exchanges returned (rounded up) and 1 call credit per `convert` option beyond the first.
 	// **CMC equivalent pages:** Our latest exchange listing and ranking pages like [coinmarketcap.com/rankings/exchanges/](https://coinmarketcap.com/rankings/exchanges/).
 	//
@@ -34353,7 +35266,7 @@ type ClientWithResponsesInterface interface {
 	// - Professional
 	// - Enterprise
 	//
-	// **Cache / Update frequency:** Every 60 seconds.
+	// **Cache / Update frequency:** Every 60 seconds. When `convert` or `convert_id` is a cryptocurrency, its conversion rate updates every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others.
 	// **Plan credit use:** 1 call credit per 250 exchanges returned (rounded up) and 1 call credit per `convert` option beyond the first.
 	// **CMC equivalent pages:** Latest market data summary for specific exchanges like [coinmarketcap.com/rankings/exchanges/](https://coinmarketcap.com/rankings/exchanges/).
 	//
@@ -34446,7 +35359,7 @@ type ClientWithResponsesInterface interface {
 	//
 	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/global-metrics/quotes/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
 	//
-	// **Cache / Update frequency:** Every 5 minute.
+	// **Cache / Update frequency:** Every 5 minutes. When `convert` or `convert_id` is a cryptocurrency, its conversion rate updates every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others.
 	// **Plan credit use:** 1 call credit per call and 1 call credit per `convert` option beyond the first.
 	// **CMC equivalent pages:** The latest aggregate global market stats ticker across all CMC pages like [coinmarketcap.com](https://coinmarketcap.com/).
 	//
@@ -34654,7 +35567,7 @@ type ClientWithResponsesInterface interface {
 	// - Professional (Latest market price conversions + 12 months historical)
 	// - Enterprise (Latest market price conversions + up to 6 years historical)
 	//
-	// **Cache / Update frequency:** Every 60 seconds for the lastest cryptocurrency and fiat currency rates.
+	// **Cache / Update frequency:** Every 5 seconds for the rates of the top 500 cryptocurrencies (`cmc_rank` 1 to 500), every 15 seconds for other cryptocurrencies, and every 60 seconds for fiat currency rates.
 	// **Plan credit use:** 1 call credit per call and 1 call credit per `convert` option beyond the first.
 	// **CMC equivalent pages:** Our cryptocurrency conversion page at [coinmarketcap.com/converter/](https://coinmarketcap.com/converter/).
 	//
@@ -34786,7 +35699,7 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	//   **Cache / Update frequency:** Every 15 to 25 seconds for `close`, and every 5 to 7 minutes for `open`, `high`, `low`, and `volume`. Additional OHLCV intervals and 1 minute updates will be available in the future.
+	//   **Cache / Update frequency:** For `close`, every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others. Every 5 to 7 minutes for `open`, `high`, `low`, and `volume`. Additional OHLCV intervals and 1 minute updates will be available in the future.
 	//   **Plan credit use:** 1 call credit per 250 OHLCV values returned (rounded up) and 1 call credit per `convert` option beyond the first.
 	//   **CMC equivalent pages:** No equivalent, this data is only available via API.
 	//
@@ -34889,7 +35802,7 @@ type ClientWithResponsesInterface interface {
 	// - Professional
 	// - Enterprise
 	//
-	// **Cache / Update frequency:** Every 60 seconds.
+	// **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 	// **Plan credit use:** 1 call credit per 100 cryptocurrencies returned (rounded up) and 1 call credit per `convert` option beyond the first.
 	// **CMC equivalent pages:** Latest market data pages for specific cryptocurrencies like [coinmarketcap.com/currencies/bitcoin/](https://coinmarketcap.com/currencies/bitcoin/).
 	//
@@ -34931,7 +35844,7 @@ type ClientWithResponsesInterface interface {
 	//
 	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v2/simple/price`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
 	//
-	// **Cache / Update frequency:** Every 15 to 25 seconds.
+	// **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 	// **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up), plus 1 credit per `convert` / `convert_id` option beyond the first. The `include_*` flags do not add credits.
 	//
 	// Returns a wrapper object for the known response body format(s).
@@ -34962,7 +35875,7 @@ type ClientWithResponsesInterface interface {
 	//
 	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v2/tools/price-conversion`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
 	//
-	// **Cache / Update frequency:** Every 60 seconds for the lastest cryptocurrency and fiat currency rates.
+	// **Cache / Update frequency:** Every 5 seconds for the rates of the top 500 cryptocurrencies (`cmc_rank` 1 to 500), every 15 seconds for other cryptocurrencies, and every 60 seconds for fiat currency rates.
 	// **Plan credit use:** 1 call credit per call and 1 call credit per `convert` option beyond the first.
 	// **CMC equivalent pages:** Our cryptocurrency conversion page at [coinmarketcap.com/converter/](https://coinmarketcap.com/converter/).
 	//
@@ -35005,7 +35918,7 @@ type ClientWithResponsesInterface interface {
 	//
 	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/cryptocurrency/listings/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
 	//
-	// **Cache / Update frequency:** Every 15 seconds.
+	// **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 	// **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up) and 1 call credit per \`convert\` option beyond the first.
 	// **CMC equivalent pages:** Our latest cryptocurrency listing and ranking pages like [coinmarketcap.com/all/views/all/](https://coinmarketcap.com/all/views/all/), [coinmarketcap.com/tokens/](https://coinmarketcap.com/tokens/), [coinmarketcap.com/gainers-losers/](https://coinmarketcap.com/gainers-losers/), [coinmarketcap.com/new/](https://coinmarketcap.com/new/).
 	//
@@ -35085,7 +35998,7 @@ type ClientWithResponsesInterface interface {
 	//
 	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/cryptocurrency/quotes/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
 	//
-	// **Cache / Update frequency:** Every 15 to 25 seconds.
+	// **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 	// **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up) and 1 call credit per \`convert\` option beyond the first.
 	// **CMC equivalent pages:** Latest market data pages for specific cryptocurrencies like [coinmarketcap.com/currencies/bitcoin/](https://coinmarketcap.com/currencies/bitcoin/).
 	//
@@ -35463,13 +36376,6 @@ type ClientWithResponsesInterface interface {
 	//
 	// Returns historical OHLCV (open, high, low, close, volume) candles for one cryptocurrency, together with the market cap and the times of the high and the low in each candle. Each candle is a compact row of 10 values instead of a nested object, so long histories stay small and load straight into charting and analysis tools.
 	//
-	// Compared with the deprecated [/v2/cryptocurrency/ohlcv/historical](/pro-api-reference/deprecated#ohlcv-historical-v2-deprecated), this endpoint:
-	//
-	// - returns one cryptocurrency per request, by `id` or `slug`, in one currency set with `convert_id`.
-	// - uses the interval names `15m`, `1h`, `4h`, `1d`, `1w` and `1M`. `1w` is a calendar week starting on Monday and `1M` is a calendar month.
-	// - uses `time_start` and `count` when you send `time_start`, `time_end` and `count` together, instead of working out `count` from the time range.
-	// - rejects parameters it does not support, such as `symbol`, `convert`, `time_period` and `skip_invalid`, with a `400` error instead of ignoring them.
-	//
 	// **Candle rows**
 	//
 	// `data` is an array of candles, oldest first. Each candle is an array of 10 values in this fixed order, so read the values by position:
@@ -35480,11 +36386,11 @@ type ClientWithResponsesInterface interface {
 	// | 1 | `highPrice` | number | High price: the highest price in the period. |
 	// | 2 | `lowPrice` | number | Low price: the lowest price in the period. |
 	// | 3 | `closePrice` | number | Close price: the last price in the period. |
-	// | 4 | `volume` | number | Trading volume in the period. |
+	// | 4 | `volume` | number | Trading volume in the period for `1d`, `1w` and `1M`. For `1m`, `15m`, `1h` and `4h`, the rolling 24-hour volume at the close of the period. |
 	// | 5 | `marketcap` | number | Market cap at the close of the period. |
 	// | 6 | `openTime` | string | Start of the period (ISO 8601, UTC). |
-	// | 7 | `highTime` | string | Time of the high price (ISO 8601, UTC). |
-	// | 8 | `lowTime` | string | Time of the low price (ISO 8601, UTC). |
+	// | 7 | `highTime` | string | Time of the high price, to the minute (ISO 8601, UTC). `null` for `1m`. |
+	// | 8 | `lowTime` | string | Time of the low price, to the minute (ISO 8601, UTC). `null` for `1m`. |
 	// | 9 | `closeTime` | string | End of the period (ISO 8601, UTC), for example `2025-01-02T23:59:59.999Z`. |
 	//
 	// Prices, volume and market cap are in the currency set by `convert_id`. A value that is not available is returned as `null` in its position. Periods with no data, future periods and the period that is still open are left out, so a request with no data returns an empty `data` array.
@@ -35507,11 +36413,15 @@ type ClientWithResponsesInterface interface {
 	//   - Startup (intraday: 1 month, daily: from 2010)
 	//   - Growth (intraday: 3 months, daily: from 2010)
 	//   - Professional (intraday: 12 months, daily: from 2010)
-	//   - Enterprise (intraday: from 2010, daily: from 2010)
+	//   - Enterprise (1m: from 2024, 15m-4h: from 2010, daily: from 2010)
 	//
-	// **Note:** Intraday = `15m`, `1h` and `4h` intervals, Daily = `1d`, `1w` and `1M` intervals
+	// **Note:**
 	//
-	// **Cache / Update frequency:** Each candle is returned once its period has closed.
+	// - Intraday = `1m`, `15m`, `1h` and `4h` intervals, Daily = `1d`, `1w` and `1M` intervals.
+	// - `1m` history starts at 2024-01-09 14:45 UTC.
+	// - For `1m`, `highTime` and `lowTime` are `null`.
+	//
+	// **Cache / Update frequency:** Each candle is returned once its period has closed. A `1m` candle appears about 20 seconds after its minute ends: to poll the latest one, request `count=2` and use the newest row.
 	// **Plan credit use:** 1 call credit per 100 candles returned (rounded up). A request that returns no candles costs 0 credits.
 	// **CMC equivalent pages:** Our historical cryptocurrency data pages like [coinmarketcap.com/currencies/bitcoin/historical-data/](https://coinmarketcap.com/currencies/bitcoin/historical-data/).
 	//
@@ -35519,6 +36429,77 @@ type ClientWithResponsesInterface interface {
 	//
 	// Corresponds with GET /v5/cryptocurrency/ohlcv/historical (the `GetV5CryptocurrencyOhlcvHistorical` operationId).
 	GetV5CryptocurrencyOhlcvHistoricalWithResponse(ctx context.Context, params *GetV5CryptocurrencyOhlcvHistoricalParams, reqEditors ...RequestEditorFn) (*GetV5CryptocurrencyOhlcvHistoricalResponse, error)
+
+	// GetV5CryptocurrencyTokenUnlocksAllocationsWithResponse Token Unlock Allocations
+	//
+	// Returns how each cryptocurrency's supply is split between its allocations, for example Investors, Team or Treasury, and how much of each allocation has unlocked so far. This is the **Allocation** chart on a coin page's Token Unlocks tab. Coins are returned in the order you requested and allocations in the project's own order. You can pass up to 100 identifiers per request.
+	//
+	// `total_percentage` and `unlocked_percentage` are percentage points of the coin's max supply, so they match the project's published tokenomics. `unlock_progress` is the exception: it is the share of the allocation's own total that has unlocked, so `100` means the allocation is fully vested. Allocation names are the project's own labels and are not normalised across projects. The totals always count every unlock, small ones included.
+	//
+	// This endpoint returns no prices, so it takes no `convert` or `convert_id`. For the next unlock and its value, use [/v5/cryptocurrency/token-unlocks/latest](/pro-api-reference/cryptocurrency#token-unlocks-latest).
+	//
+	//   **This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+	//   - Startup
+	//   - Growth
+	//   - Professional
+	//   - Enterprise
+	//
+	// **Cache / Update frequency:** Every 60 seconds or faster. `schedule_last_updated` shows when CoinMarketCap last updated a coin's unlock schedule.
+	// **Plan credit use:** 1 call credit per 100 cryptocurrencies returned (rounded up).
+	// **CMC equivalent page:** the Allocation chart on a coin page's Token Unlocks tab, e.g. [coinmarketcap.com/currencies/arbitrum/#token_unlocks](https://coinmarketcap.com/currencies/arbitrum/#token_unlocks)
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /v5/cryptocurrency/token-unlocks/allocations (the `GetV5CryptocurrencyTokenUnlocksAllocations` operationId).
+	GetV5CryptocurrencyTokenUnlocksAllocationsWithResponse(ctx context.Context, params *GetV5CryptocurrencyTokenUnlocksAllocationsParams, reqEditors ...RequestEditorFn) (*GetV5CryptocurrencyTokenUnlocksAllocationsResponse, error)
+
+	// GetV5CryptocurrencyTokenUnlocksLatestWithResponse Token Unlocks Latest
+	//
+	// Returns the current token unlock state of the cryptocurrencies you pass by `crypto_id`, `crypto_slug` or `symbol`: unlocked, locked and untracked supply, the unlocked market cap, the next unlock, and whether the project reported the schedule itself. This is the summary at the top of the **Token Unlocks** tab on a coin page. Each coin is the same object that [/v5/cryptocurrency/token-unlocks/list](/pro-api-reference/cryptocurrency#token-unlocks-list) returns, in the order you requested, without paging or sorting. Inactive coins are returned too. You can pass up to 100 identifiers per request.
+	//
+	// By default `next_unlock` skips small unlocks: it is the coin's next unlock that isn't small, or `null` if there is none, for example after vesting has finished. Pass `include_small_unlocks=true` to get the very next unlock, small or not. This setting never leaves a coin out.
+	//
+	// Every `*_amount` field is a number of tokens, and every `*_percentage` field is percentage points of the coin's max supply. Prices and values are in `quotes[]`, one entry per convert currency.
+	//
+	//   **This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+	//   - Startup
+	//   - Growth
+	//   - Professional
+	//   - Enterprise
+	//
+	// **Cache / Update frequency:** Every 60 seconds or faster. `schedule_last_updated` shows when CoinMarketCap last updated a coin's unlock schedule.
+	// **Plan credit use:** 1 call credit per 100 cryptocurrencies returned (rounded up), plus 1 credit per `convert` / `convert_id` option beyond the first.
+	// **CMC equivalent page:** the summary on a coin page's Token Unlocks tab, e.g. [coinmarketcap.com/currencies/arbitrum/#token_unlocks](https://coinmarketcap.com/currencies/arbitrum/#token_unlocks)
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /v5/cryptocurrency/token-unlocks/latest (the `GetV5CryptocurrencyTokenUnlocksLatest` operationId).
+	GetV5CryptocurrencyTokenUnlocksLatestWithResponse(ctx context.Context, params *GetV5CryptocurrencyTokenUnlocksLatestParams, reqEditors ...RequestEditorFn) (*GetV5CryptocurrencyTokenUnlocksLatestResponse, error)
+
+	// GetV5CryptocurrencyTokenUnlocksListWithResponse Token Unlocks List
+	//
+	// Returns a paginated list of every active cryptocurrency with a token unlock (vesting) schedule that CoinMarketCap tracks. Each coin shows how much of its max supply is unlocked, still locked and not covered by the schedule, and the date, size and value of its next unlock. This is the table on the [CoinMarketCap Token Unlocks page](https://coinmarketcap.com/token-unlocks/). When you call it without any filters, it returns coins sorted by their next unlock date, soonest first.
+	//
+	// By default, the list leaves out coins whose next unlock is a small unlock and coins with no upcoming unlock, like the website with its **Small Unlocks** toggle switched off. Pass `include_small_unlocks=true` to include them. `total_size` counts the coins after this filter.
+	//
+	// Every `*_amount` field is a number of tokens, and every `*_percentage` field is percentage points of the coin's max supply (`41.8721` means 41.8721%). Prices and values are in `quotes[]`, one entry per convert currency: `unlocked_market_cap` is `price` × `unlocked_amount`, and `next_unlock_value` is `price` × `next_unlock.amount`.
+	//
+	// To look up specific coins without paging or sorting, including inactive coins, use [/v5/cryptocurrency/token-unlocks/latest](/pro-api-reference/cryptocurrency#token-unlocks-latest). For how each coin's supply is split between holder groups, use [/v5/cryptocurrency/token-unlocks/allocations](/pro-api-reference/cryptocurrency#token-unlock-allocations).
+	//
+	//   **This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+	//   - Startup
+	//   - Growth
+	//   - Professional
+	//   - Enterprise
+	//
+	// **Cache / Update frequency:** Every 60 seconds or faster. `schedule_last_updated` shows when CoinMarketCap last updated a coin's unlock schedule.
+	// **Plan credit use:** 1 call credit per 100 cryptocurrencies returned (rounded up), plus 1 credit per `convert` / `convert_id` option beyond the first.
+	// **CMC equivalent page:** [coinmarketcap.com/token-unlocks/](https://coinmarketcap.com/token-unlocks/)
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /v5/cryptocurrency/token-unlocks/list (the `GetV5CryptocurrencyTokenUnlocksList` operationId).
+	GetV5CryptocurrencyTokenUnlocksListWithResponse(ctx context.Context, params *GetV5CryptocurrencyTokenUnlocksListParams, reqEditors ...RequestEditorFn) (*GetV5CryptocurrencyTokenUnlocksListResponse, error)
 
 	// GetV5DerivativesLiquidationsCryptocurrencyListLatestWithResponse Latest Liquidations by Cryptocurrency
 	//
@@ -35651,7 +36632,7 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// **Cache / Update frequency:** Every 1 minute.
+	// **Cache / Update frequency:** Every 1 minute. When `convert` or `convert_id` is a cryptocurrency, its conversion rate updates every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others.
 	// **Plan credit use:** 1 call credit per 250 RWA assets returned (rounded up), plus 1 credit per `convert`/`convert_id` beyond the first.
 	//
 	// Returns a wrapper object for the known response body format(s).
@@ -35820,7 +36801,7 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// **Cache / Update frequency:** Every 60 seconds.
+	// **Cache / Update frequency:** Every 60 seconds. When `convert` or `convert_id` is a cryptocurrency, its conversion rate updates every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others.
 	// **Plan credit use:** 1 call credit per 250 RWA assets returned (rounded up), plus 1 credit per `convert`/`convert_id` beyond the first.
 	//
 	// Returns a wrapper object for the known response body format(s).
@@ -42198,6 +43179,234 @@ func (r GetV5CryptocurrencyOhlcvHistoricalResponse) ContentType() string {
 	return ""
 }
 
+type GetV5CryptocurrencyTokenUnlocksAllocationsResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *TokenUnlockAllocationsResponseModel
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *HTTPStatus400ErrorObject
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *HTTPStatus401ErrorObject
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *HTTPStatus403ErrorObject
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *HTTPStatus429ErrorObject
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *HTTPStatus500ErrorObject
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r GetV5CryptocurrencyTokenUnlocksAllocationsResponse) GetJSON200() *TokenUnlockAllocationsResponseModel {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r GetV5CryptocurrencyTokenUnlocksAllocationsResponse) GetJSON400() *HTTPStatus400ErrorObject {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r GetV5CryptocurrencyTokenUnlocksAllocationsResponse) GetJSON401() *HTTPStatus401ErrorObject {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r GetV5CryptocurrencyTokenUnlocksAllocationsResponse) GetJSON403() *HTTPStatus403ErrorObject {
+	return r.JSON403
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r GetV5CryptocurrencyTokenUnlocksAllocationsResponse) GetJSON429() *HTTPStatus429ErrorObject {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r GetV5CryptocurrencyTokenUnlocksAllocationsResponse) GetJSON500() *HTTPStatus500ErrorObject {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r GetV5CryptocurrencyTokenUnlocksAllocationsResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r GetV5CryptocurrencyTokenUnlocksAllocationsResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r GetV5CryptocurrencyTokenUnlocksAllocationsResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r GetV5CryptocurrencyTokenUnlocksAllocationsResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type GetV5CryptocurrencyTokenUnlocksLatestResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *TokenUnlocksLatestResponseModel
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *HTTPStatus400ErrorObject
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *HTTPStatus401ErrorObject
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *HTTPStatus403ErrorObject
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *HTTPStatus429ErrorObject
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *HTTPStatus500ErrorObject
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r GetV5CryptocurrencyTokenUnlocksLatestResponse) GetJSON200() *TokenUnlocksLatestResponseModel {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r GetV5CryptocurrencyTokenUnlocksLatestResponse) GetJSON400() *HTTPStatus400ErrorObject {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r GetV5CryptocurrencyTokenUnlocksLatestResponse) GetJSON401() *HTTPStatus401ErrorObject {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r GetV5CryptocurrencyTokenUnlocksLatestResponse) GetJSON403() *HTTPStatus403ErrorObject {
+	return r.JSON403
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r GetV5CryptocurrencyTokenUnlocksLatestResponse) GetJSON429() *HTTPStatus429ErrorObject {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r GetV5CryptocurrencyTokenUnlocksLatestResponse) GetJSON500() *HTTPStatus500ErrorObject {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r GetV5CryptocurrencyTokenUnlocksLatestResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r GetV5CryptocurrencyTokenUnlocksLatestResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r GetV5CryptocurrencyTokenUnlocksLatestResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r GetV5CryptocurrencyTokenUnlocksLatestResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type GetV5CryptocurrencyTokenUnlocksListResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *TokenUnlocksListResponseModel
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *HTTPStatus400ErrorObject
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *HTTPStatus401ErrorObject
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *HTTPStatus403ErrorObject
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *HTTPStatus429ErrorObject
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *HTTPStatus500ErrorObject
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r GetV5CryptocurrencyTokenUnlocksListResponse) GetJSON200() *TokenUnlocksListResponseModel {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r GetV5CryptocurrencyTokenUnlocksListResponse) GetJSON400() *HTTPStatus400ErrorObject {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r GetV5CryptocurrencyTokenUnlocksListResponse) GetJSON401() *HTTPStatus401ErrorObject {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r GetV5CryptocurrencyTokenUnlocksListResponse) GetJSON403() *HTTPStatus403ErrorObject {
+	return r.JSON403
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r GetV5CryptocurrencyTokenUnlocksListResponse) GetJSON429() *HTTPStatus429ErrorObject {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r GetV5CryptocurrencyTokenUnlocksListResponse) GetJSON500() *HTTPStatus500ErrorObject {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r GetV5CryptocurrencyTokenUnlocksListResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r GetV5CryptocurrencyTokenUnlocksListResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r GetV5CryptocurrencyTokenUnlocksListResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r GetV5CryptocurrencyTokenUnlocksListResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
 type GetV5DerivativesLiquidationsCryptocurrencyListLatestResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -43502,7 +44711,7 @@ func (c *ClientWithResponses) GetV1CryptocurrencyCategoriesWithResponse(ctx cont
 //
 // <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/cryptocurrency/category`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
 //
-// **Cache / Update frequency:** Every 15 seconds for cryptocurrency quotes, and every 5 to 15 minutes for category statistics.
+// **Cache / Update frequency:** For cryptocurrency quotes, every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others. Every 5 to 15 minutes for category statistics.
 // **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up) and 1 call credit per `convert` option beyond the first.
 // **CMC equivalent pages:** Our Cryptocurrency Category page [coinmarketcap.com/cryptocurrency-category/](https://coinmarketcap.com/cryptocurrency-category/).
 //
@@ -43624,7 +44833,7 @@ func (c *ClientWithResponses) GetV1CryptocurrencyListingsHistoricalWithResponse(
 //	- Professional
 //	- Enterprise
 //
-// **Cache / Update frequency:** Every 60 seconds.
+// **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 // **Plan credit use:** 1 call credit per 200 cryptocurrencies returned (rounded up) and 1 call credit per `convert` option beyond the first.
 // **CMC equivalent pages:** Our latest cryptocurrency listing and ranking pages like [coinmarketcap.com/all/views/all/](https://coinmarketcap.com/all/views/all/), [coinmarketcap.com/tokens/](https://coinmarketcap.com/tokens/), [coinmarketcap.com/gainers-losers/](https://coinmarketcap.com/gainers-losers/), [coinmarketcap.com/new/](https://coinmarketcap.com/new/).
 //
@@ -43651,7 +44860,7 @@ func (c *ClientWithResponses) GetV1CryptocurrencyListingsLatestWithResponse(ctx 
 //	- Professional
 //	- Enterprise
 //
-// **Cache / Update frequency:** Every 15 seconds for quotes. Newly added cryptocurrencies usually appear in the list within 10 minutes.
+// **Cache / Update frequency:** Every 5 seconds for the quotes of the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others. Newly added cryptocurrencies usually appear in the list within 10 minutes.
 // **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up) and 1 call credit per `convert` option beyond the first.
 // **CMC equivalent pages:** Our "new" cryptocurrency page [coinmarketcap.com/new/](https://coinmarketcap.com/new)
 //
@@ -43822,7 +45031,7 @@ func (c *ClientWithResponses) GetV1CryptocurrencyOhlcvHistoricalWithResponse(ctx
 //	- Professional
 //	- Enterprise
 //
-//	**Cache / Update frequency:** Every 10 minutes. Additional OHLCV intervals and 1 minute updates will be available in the future.
+//	**Cache / Update frequency:** For `close`, every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others. Every 5 to 7 minutes for `open`, `high`, `low`, and `volume`. Additional OHLCV intervals and 1 minute updates will be available in the future.
 //	**Plan credit use:** 1 call credit per 100 OHLCV values returned (rounded up) and 1 call credit per `convert` option beyond the first.
 //	**CMC equivalent pages:** No equivalent, this data is only available via API.
 //
@@ -43933,7 +45142,7 @@ func (c *ClientWithResponses) GetV1CryptocurrencyQuotesHistoricalWithResponse(ct
 // - Professional
 // - Enterprise
 //
-// **Cache / Update frequency:** Every 60 seconds.
+// **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 // **Plan credit use:** 1 call credit per 100 cryptocurrencies returned (rounded up) and 1 call credit per `convert` option beyond the first.
 // **CMC equivalent pages:** Latest market data pages for specific cryptocurrencies like [coinmarketcap.com/currencies/bitcoin/](https://coinmarketcap.com/currencies/bitcoin/).
 //
@@ -44783,7 +45992,7 @@ func (c *ClientWithResponses) GetV1ExchangeInfoWithResponse(ctx context.Context,
 //   - Professional
 //   - Enterprise
 //
-// **Cache / Update frequency:** Every 1 minute.
+// **Cache / Update frequency:** Every 1 minute. When `convert` or `convert_id` is a cryptocurrency, its conversion rate updates every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others.
 // **Plan credit use:** 1 call credit per 250 exchanges returned (rounded up) and 1 call credit per `convert` option beyond the first.
 // **CMC equivalent pages:** Our latest exchange listing and ranking pages like [coinmarketcap.com/rankings/exchanges/](https://coinmarketcap.com/rankings/exchanges/).
 //
@@ -44928,7 +46137,7 @@ func (c *ClientWithResponses) GetV1ExchangeQuotesHistoricalWithResponse(ctx cont
 // - Professional
 // - Enterprise
 //
-// **Cache / Update frequency:** Every 60 seconds.
+// **Cache / Update frequency:** Every 60 seconds. When `convert` or `convert_id` is a cryptocurrency, its conversion rate updates every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others.
 // **Plan credit use:** 1 call credit per 250 exchanges returned (rounded up) and 1 call credit per `convert` option beyond the first.
 // **CMC equivalent pages:** Latest market data summary for specific exchanges like [coinmarketcap.com/rankings/exchanges/](https://coinmarketcap.com/rankings/exchanges/).
 //
@@ -45039,7 +46248,7 @@ func (c *ClientWithResponses) GetV1GlobalmetricsQuotesHistoricalWithResponse(ctx
 //
 // <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/global-metrics/quotes/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
 //
-// **Cache / Update frequency:** Every 5 minute.
+// **Cache / Update frequency:** Every 5 minutes. When `convert` or `convert_id` is a cryptocurrency, its conversion rate updates every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others.
 // **Plan credit use:** 1 call credit per call and 1 call credit per `convert` option beyond the first.
 // **CMC equivalent pages:** The latest aggregate global market stats ticker across all CMC pages like [coinmarketcap.com](https://coinmarketcap.com/).
 //
@@ -45289,7 +46498,7 @@ func (c *ClientWithResponses) GetV1ToolsPostmanWithResponse(ctx context.Context,
 // - Professional (Latest market price conversions + 12 months historical)
 // - Enterprise (Latest market price conversions + up to 6 years historical)
 //
-// **Cache / Update frequency:** Every 60 seconds for the lastest cryptocurrency and fiat currency rates.
+// **Cache / Update frequency:** Every 5 seconds for the rates of the top 500 cryptocurrencies (`cmc_rank` 1 to 500), every 15 seconds for other cryptocurrencies, and every 60 seconds for fiat currency rates.
 // **Plan credit use:** 1 call credit per call and 1 call credit per `convert` option beyond the first.
 // **CMC equivalent pages:** Our cryptocurrency conversion page at [coinmarketcap.com/converter/](https://coinmarketcap.com/converter/).
 //
@@ -45440,7 +46649,7 @@ func (c *ClientWithResponses) GetV2CryptocurrencyOhlcvHistoricalWithResponse(ctx
 //	- Professional
 //	- Enterprise
 //
-//	**Cache / Update frequency:** Every 15 to 25 seconds for `close`, and every 5 to 7 minutes for `open`, `high`, `low`, and `volume`. Additional OHLCV intervals and 1 minute updates will be available in the future.
+//	**Cache / Update frequency:** For `close`, every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others. Every 5 to 7 minutes for `open`, `high`, `low`, and `volume`. Additional OHLCV intervals and 1 minute updates will be available in the future.
 //	**Plan credit use:** 1 call credit per 250 OHLCV values returned (rounded up) and 1 call credit per `convert` option beyond the first.
 //	**CMC equivalent pages:** No equivalent, this data is only available via API.
 //
@@ -45557,7 +46766,7 @@ func (c *ClientWithResponses) GetV2CryptocurrencyQuotesHistoricalWithResponse(ct
 // - Professional
 // - Enterprise
 //
-// **Cache / Update frequency:** Every 60 seconds.
+// **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 // **Plan credit use:** 1 call credit per 100 cryptocurrencies returned (rounded up) and 1 call credit per `convert` option beyond the first.
 // **CMC equivalent pages:** Latest market data pages for specific cryptocurrencies like [coinmarketcap.com/currencies/bitcoin/](https://coinmarketcap.com/currencies/bitcoin/).
 //
@@ -45611,7 +46820,7 @@ func (c *ClientWithResponses) GetV2DexMultiplierWithResponse(ctx context.Context
 //
 // <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v2/simple/price`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
 //
-// **Cache / Update frequency:** Every 15 to 25 seconds.
+// **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 // **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up), plus 1 credit per `convert` / `convert_id` option beyond the first. The `include_*` flags do not add credits.
 //
 // Returns a wrapper object for the known response body format(s).
@@ -45647,7 +46856,7 @@ func (c *ClientWithResponses) GetV2SimplePriceWithResponse(ctx context.Context, 
 //
 // <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v2/tools/price-conversion`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
 //
-// **Cache / Update frequency:** Every 60 seconds for the lastest cryptocurrency and fiat currency rates.
+// **Cache / Update frequency:** Every 5 seconds for the rates of the top 500 cryptocurrencies (`cmc_rank` 1 to 500), every 15 seconds for other cryptocurrencies, and every 60 seconds for fiat currency rates.
 // **Plan credit use:** 1 call credit per call and 1 call credit per `convert` option beyond the first.
 // **CMC equivalent pages:** Our cryptocurrency conversion page at [coinmarketcap.com/converter/](https://coinmarketcap.com/converter/).
 //
@@ -45695,7 +46904,7 @@ func (c *ClientWithResponses) GetV2ToolsPriceconversionWithResponse(ctx context.
 //
 // <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/cryptocurrency/listings/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
 //
-// **Cache / Update frequency:** Every 15 seconds.
+// **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 // **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up) and 1 call credit per \`convert\` option beyond the first.
 // **CMC equivalent pages:** Our latest cryptocurrency listing and ranking pages like [coinmarketcap.com/all/views/all/](https://coinmarketcap.com/all/views/all/), [coinmarketcap.com/tokens/](https://coinmarketcap.com/tokens/), [coinmarketcap.com/gainers-losers/](https://coinmarketcap.com/gainers-losers/), [coinmarketcap.com/new/](https://coinmarketcap.com/new/).
 //
@@ -45785,7 +46994,7 @@ func (c *ClientWithResponses) GetV3CryptocurrencyQuotesHistoricalWithResponse(ct
 //
 // <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/cryptocurrency/quotes/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
 //
-// **Cache / Update frequency:** Every 15 to 25 seconds.
+// **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 // **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up) and 1 call credit per \`convert\` option beyond the first.
 // **CMC equivalent pages:** Latest market data pages for specific cryptocurrencies like [coinmarketcap.com/currencies/bitcoin/](https://coinmarketcap.com/currencies/bitcoin/).
 //
@@ -46265,13 +47474,6 @@ func (c *ClientWithResponses) GetV5CryptocurrencyDerivativesMarketPairsListLates
 //
 // Returns historical OHLCV (open, high, low, close, volume) candles for one cryptocurrency, together with the market cap and the times of the high and the low in each candle. Each candle is a compact row of 10 values instead of a nested object, so long histories stay small and load straight into charting and analysis tools.
 //
-// Compared with the deprecated [/v2/cryptocurrency/ohlcv/historical](/pro-api-reference/deprecated#ohlcv-historical-v2-deprecated), this endpoint:
-//
-// - returns one cryptocurrency per request, by `id` or `slug`, in one currency set with `convert_id`.
-// - uses the interval names `15m`, `1h`, `4h`, `1d`, `1w` and `1M`. `1w` is a calendar week starting on Monday and `1M` is a calendar month.
-// - uses `time_start` and `count` when you send `time_start`, `time_end` and `count` together, instead of working out `count` from the time range.
-// - rejects parameters it does not support, such as `symbol`, `convert`, `time_period` and `skip_invalid`, with a `400` error instead of ignoring them.
-//
 // **Candle rows**
 //
 // `data` is an array of candles, oldest first. Each candle is an array of 10 values in this fixed order, so read the values by position:
@@ -46282,11 +47484,11 @@ func (c *ClientWithResponses) GetV5CryptocurrencyDerivativesMarketPairsListLates
 // | 1 | `highPrice` | number | High price: the highest price in the period. |
 // | 2 | `lowPrice` | number | Low price: the lowest price in the period. |
 // | 3 | `closePrice` | number | Close price: the last price in the period. |
-// | 4 | `volume` | number | Trading volume in the period. |
+// | 4 | `volume` | number | Trading volume in the period for `1d`, `1w` and `1M`. For `1m`, `15m`, `1h` and `4h`, the rolling 24-hour volume at the close of the period. |
 // | 5 | `marketcap` | number | Market cap at the close of the period. |
 // | 6 | `openTime` | string | Start of the period (ISO 8601, UTC). |
-// | 7 | `highTime` | string | Time of the high price (ISO 8601, UTC). |
-// | 8 | `lowTime` | string | Time of the low price (ISO 8601, UTC). |
+// | 7 | `highTime` | string | Time of the high price, to the minute (ISO 8601, UTC). `null` for `1m`. |
+// | 8 | `lowTime` | string | Time of the low price, to the minute (ISO 8601, UTC). `null` for `1m`. |
 // | 9 | `closeTime` | string | End of the period (ISO 8601, UTC), for example `2025-01-02T23:59:59.999Z`. |
 //
 // Prices, volume and market cap are in the currency set by `convert_id`. A value that is not available is returned as `null` in its position. Periods with no data, future periods and the period that is still open are left out, so a request with no data returns an empty `data` array.
@@ -46309,11 +47511,15 @@ func (c *ClientWithResponses) GetV5CryptocurrencyDerivativesMarketPairsListLates
 //	- Startup (intraday: 1 month, daily: from 2010)
 //	- Growth (intraday: 3 months, daily: from 2010)
 //	- Professional (intraday: 12 months, daily: from 2010)
-//	- Enterprise (intraday: from 2010, daily: from 2010)
+//	- Enterprise (1m: from 2024, 15m-4h: from 2010, daily: from 2010)
 //
-// **Note:** Intraday = `15m`, `1h` and `4h` intervals, Daily = `1d`, `1w` and `1M` intervals
+// **Note:**
 //
-// **Cache / Update frequency:** Each candle is returned once its period has closed.
+// - Intraday = `1m`, `15m`, `1h` and `4h` intervals, Daily = `1d`, `1w` and `1M` intervals.
+// - `1m` history starts at 2024-01-09 14:45 UTC.
+// - For `1m`, `highTime` and `lowTime` are `null`.
+//
+// **Cache / Update frequency:** Each candle is returned once its period has closed. A `1m` candle appears about 20 seconds after its minute ends: to poll the latest one, request `count=2` and use the newest row.
 // **Plan credit use:** 1 call credit per 100 candles returned (rounded up). A request that returns no candles costs 0 credits.
 // **CMC equivalent pages:** Our historical cryptocurrency data pages like [coinmarketcap.com/currencies/bitcoin/historical-data/](https://coinmarketcap.com/currencies/bitcoin/historical-data/).
 //
@@ -46326,6 +47532,95 @@ func (c *ClientWithResponses) GetV5CryptocurrencyOhlcvHistoricalWithResponse(ctx
 		return nil, err
 	}
 	return ParseGetV5CryptocurrencyOhlcvHistoricalResponse(rsp)
+}
+
+// GetV5CryptocurrencyTokenUnlocksAllocationsWithResponse Token Unlock Allocations
+//
+// Returns how each cryptocurrency's supply is split between its allocations, for example Investors, Team or Treasury, and how much of each allocation has unlocked so far. This is the **Allocation** chart on a coin page's Token Unlocks tab. Coins are returned in the order you requested and allocations in the project's own order. You can pass up to 100 identifiers per request.
+//
+// `total_percentage` and `unlocked_percentage` are percentage points of the coin's max supply, so they match the project's published tokenomics. `unlock_progress` is the exception: it is the share of the allocation's own total that has unlocked, so `100` means the allocation is fully vested. Allocation names are the project's own labels and are not normalised across projects. The totals always count every unlock, small ones included.
+//
+// This endpoint returns no prices, so it takes no `convert` or `convert_id`. For the next unlock and its value, use [/v5/cryptocurrency/token-unlocks/latest](/pro-api-reference/cryptocurrency#token-unlocks-latest).
+//
+//	**This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+//	- Startup
+//	- Growth
+//	- Professional
+//	- Enterprise
+//
+// **Cache / Update frequency:** Every 60 seconds or faster. `schedule_last_updated` shows when CoinMarketCap last updated a coin's unlock schedule.
+// **Plan credit use:** 1 call credit per 100 cryptocurrencies returned (rounded up).
+// **CMC equivalent page:** the Allocation chart on a coin page's Token Unlocks tab, e.g. [coinmarketcap.com/currencies/arbitrum/#token_unlocks](https://coinmarketcap.com/currencies/arbitrum/#token_unlocks)
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v5/cryptocurrency/token-unlocks/allocations (the `GetV5CryptocurrencyTokenUnlocksAllocations` operationId).
+func (c *ClientWithResponses) GetV5CryptocurrencyTokenUnlocksAllocationsWithResponse(ctx context.Context, params *GetV5CryptocurrencyTokenUnlocksAllocationsParams, reqEditors ...RequestEditorFn) (*GetV5CryptocurrencyTokenUnlocksAllocationsResponse, error) {
+	rsp, err := c.GetV5CryptocurrencyTokenUnlocksAllocations(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseGetV5CryptocurrencyTokenUnlocksAllocationsResponse(rsp)
+}
+
+// GetV5CryptocurrencyTokenUnlocksLatestWithResponse Token Unlocks Latest
+//
+// Returns the current token unlock state of the cryptocurrencies you pass by `crypto_id`, `crypto_slug` or `symbol`: unlocked, locked and untracked supply, the unlocked market cap, the next unlock, and whether the project reported the schedule itself. This is the summary at the top of the **Token Unlocks** tab on a coin page. Each coin is the same object that [/v5/cryptocurrency/token-unlocks/list](/pro-api-reference/cryptocurrency#token-unlocks-list) returns, in the order you requested, without paging or sorting. Inactive coins are returned too. You can pass up to 100 identifiers per request.
+//
+// By default `next_unlock` skips small unlocks: it is the coin's next unlock that isn't small, or `null` if there is none, for example after vesting has finished. Pass `include_small_unlocks=true` to get the very next unlock, small or not. This setting never leaves a coin out.
+//
+// Every `*_amount` field is a number of tokens, and every `*_percentage` field is percentage points of the coin's max supply. Prices and values are in `quotes[]`, one entry per convert currency.
+//
+//	**This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+//	- Startup
+//	- Growth
+//	- Professional
+//	- Enterprise
+//
+// **Cache / Update frequency:** Every 60 seconds or faster. `schedule_last_updated` shows when CoinMarketCap last updated a coin's unlock schedule.
+// **Plan credit use:** 1 call credit per 100 cryptocurrencies returned (rounded up), plus 1 credit per `convert` / `convert_id` option beyond the first.
+// **CMC equivalent page:** the summary on a coin page's Token Unlocks tab, e.g. [coinmarketcap.com/currencies/arbitrum/#token_unlocks](https://coinmarketcap.com/currencies/arbitrum/#token_unlocks)
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v5/cryptocurrency/token-unlocks/latest (the `GetV5CryptocurrencyTokenUnlocksLatest` operationId).
+func (c *ClientWithResponses) GetV5CryptocurrencyTokenUnlocksLatestWithResponse(ctx context.Context, params *GetV5CryptocurrencyTokenUnlocksLatestParams, reqEditors ...RequestEditorFn) (*GetV5CryptocurrencyTokenUnlocksLatestResponse, error) {
+	rsp, err := c.GetV5CryptocurrencyTokenUnlocksLatest(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseGetV5CryptocurrencyTokenUnlocksLatestResponse(rsp)
+}
+
+// GetV5CryptocurrencyTokenUnlocksListWithResponse Token Unlocks List
+//
+// Returns a paginated list of every active cryptocurrency with a token unlock (vesting) schedule that CoinMarketCap tracks. Each coin shows how much of its max supply is unlocked, still locked and not covered by the schedule, and the date, size and value of its next unlock. This is the table on the [CoinMarketCap Token Unlocks page](https://coinmarketcap.com/token-unlocks/). When you call it without any filters, it returns coins sorted by their next unlock date, soonest first.
+//
+// By default, the list leaves out coins whose next unlock is a small unlock and coins with no upcoming unlock, like the website with its **Small Unlocks** toggle switched off. Pass `include_small_unlocks=true` to include them. `total_size` counts the coins after this filter.
+//
+// Every `*_amount` field is a number of tokens, and every `*_percentage` field is percentage points of the coin's max supply (`41.8721` means 41.8721%). Prices and values are in `quotes[]`, one entry per convert currency: `unlocked_market_cap` is `price` × `unlocked_amount`, and `next_unlock_value` is `price` × `next_unlock.amount`.
+//
+// To look up specific coins without paging or sorting, including inactive coins, use [/v5/cryptocurrency/token-unlocks/latest](/pro-api-reference/cryptocurrency#token-unlocks-latest). For how each coin's supply is split between holder groups, use [/v5/cryptocurrency/token-unlocks/allocations](/pro-api-reference/cryptocurrency#token-unlock-allocations).
+//
+//	**This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+//	- Startup
+//	- Growth
+//	- Professional
+//	- Enterprise
+//
+// **Cache / Update frequency:** Every 60 seconds or faster. `schedule_last_updated` shows when CoinMarketCap last updated a coin's unlock schedule.
+// **Plan credit use:** 1 call credit per 100 cryptocurrencies returned (rounded up), plus 1 credit per `convert` / `convert_id` option beyond the first.
+// **CMC equivalent page:** [coinmarketcap.com/token-unlocks/](https://coinmarketcap.com/token-unlocks/)
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v5/cryptocurrency/token-unlocks/list (the `GetV5CryptocurrencyTokenUnlocksList` operationId).
+func (c *ClientWithResponses) GetV5CryptocurrencyTokenUnlocksListWithResponse(ctx context.Context, params *GetV5CryptocurrencyTokenUnlocksListParams, reqEditors ...RequestEditorFn) (*GetV5CryptocurrencyTokenUnlocksListResponse, error) {
+	rsp, err := c.GetV5CryptocurrencyTokenUnlocksList(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseGetV5CryptocurrencyTokenUnlocksListResponse(rsp)
 }
 
 // GetV5DerivativesLiquidationsCryptocurrencyListLatestWithResponse Latest Liquidations by Cryptocurrency
@@ -46489,7 +47784,7 @@ func (c *ClientWithResponses) GetV5ExchangeDerivativesMarketPairsListLatestWithR
 //	- Professional
 //	- Enterprise
 //
-// **Cache / Update frequency:** Every 1 minute.
+// **Cache / Update frequency:** Every 1 minute. When `convert` or `convert_id` is a cryptocurrency, its conversion rate updates every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others.
 // **Plan credit use:** 1 call credit per 250 RWA assets returned (rounded up), plus 1 credit per `convert`/`convert_id` beyond the first.
 //
 // Returns a wrapper object for the known response body format(s).
@@ -46700,7 +47995,7 @@ func (c *ClientWithResponses) GetV5RealWorldAssetsQuotesHistoricalWithResponse(c
 //	- Professional
 //	- Enterprise
 //
-// **Cache / Update frequency:** Every 60 seconds.
+// **Cache / Update frequency:** Every 60 seconds. When `convert` or `convert_id` is a cryptocurrency, its conversion rate updates every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others.
 // **Plan credit use:** 1 call credit per 250 RWA assets returned (rounded up), plus 1 credit per `convert`/`convert_id` beyond the first.
 //
 // Returns a wrapper object for the known response body format(s).
@@ -51553,6 +52848,189 @@ func ParseGetV5CryptocurrencyOhlcvHistoricalResponse(rsp *http.Response) (*GetV5
 	switch {
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
 		var dest CryptocurrencyOHLCVHistoricalV5ResponseModel
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest HTTPStatus400ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest HTTPStatus401ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest HTTPStatus403ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest HTTPStatus429ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest HTTPStatus500ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseGetV5CryptocurrencyTokenUnlocksAllocationsResponse parses an HTTP response from a GetV5CryptocurrencyTokenUnlocksAllocationsWithResponse call
+func ParseGetV5CryptocurrencyTokenUnlocksAllocationsResponse(rsp *http.Response) (*GetV5CryptocurrencyTokenUnlocksAllocationsResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &GetV5CryptocurrencyTokenUnlocksAllocationsResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest TokenUnlockAllocationsResponseModel
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest HTTPStatus400ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest HTTPStatus401ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest HTTPStatus403ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest HTTPStatus429ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest HTTPStatus500ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseGetV5CryptocurrencyTokenUnlocksLatestResponse parses an HTTP response from a GetV5CryptocurrencyTokenUnlocksLatestWithResponse call
+func ParseGetV5CryptocurrencyTokenUnlocksLatestResponse(rsp *http.Response) (*GetV5CryptocurrencyTokenUnlocksLatestResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &GetV5CryptocurrencyTokenUnlocksLatestResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest TokenUnlocksLatestResponseModel
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest HTTPStatus400ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest HTTPStatus401ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest HTTPStatus403ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest HTTPStatus429ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest HTTPStatus500ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseGetV5CryptocurrencyTokenUnlocksListResponse parses an HTTP response from a GetV5CryptocurrencyTokenUnlocksListWithResponse call
+func ParseGetV5CryptocurrencyTokenUnlocksListResponse(rsp *http.Response) (*GetV5CryptocurrencyTokenUnlocksListResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &GetV5CryptocurrencyTokenUnlocksListResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest TokenUnlocksListResponseModel
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
 		}
