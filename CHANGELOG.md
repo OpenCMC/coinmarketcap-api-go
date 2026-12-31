@@ -6,6 +6,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 The Go, TypeScript and Python SDKs share one version number (see Versioning in the README).
 
+## [Unreleased]
+
+### Fixed
+
+- A timeout or network error while reading the response body is now retried, as the README
+  describes. If every attempt times out, the method returns `*APITimeoutError` instead of a plain
+  `*APIConnectionError`.
+- Cancelling the context while the body is being read returns the context's error, no longer
+  wrapped in `*APIConnectionError`.
+
 ## [7.0.0] - 2026-12-31
 
 Rebuilt from the OpenAPI spec of API docs v3.1.3 (spec version `3.0.3`,
