@@ -2,7 +2,7 @@
 
 package coinmarketcap
 
-import "github.com/OpenCMC/coinmarketcap-api-go/v6/internal/generated"
+import "github.com/OpenCMC/coinmarketcap-api-go/v7/internal/generated"
 
 // RawClient is the generated low-level client. Client.Raw returns one that
 // shares the SDK's authentication, retries and timeout.
@@ -37,6 +37,11 @@ type (
 	BlockchainStatisticsLatestBlockchainObject                                                                                                       = generated.BlockchainStatisticsLatestBlockchainObject
 	BlockchainStatisticsLatestResponseModel                                                                                                          = generated.BlockchainStatisticsLatestResponseModel
 	BlockchainStatisticsLatestResultsMap                                                                                                             = generated.BlockchainStatisticsLatestResultsMap
+	BlockchainStatisticsLatestV5ResponseModel                                                                                                        = generated.BlockchainStatisticsLatestV5ResponseModel
+	BlockchainStatisticsLatestV5ResultsObject                                                                                                        = generated.BlockchainStatisticsLatestV5ResultsObject
+	BlockchainStatisticsLatestV5ResultsObjectBlockchainsConsensusMechanism                                                                           = generated.BlockchainStatisticsLatestV5ResultsObjectBlockchainsConsensusMechanism
+	BlockchainStatisticsLatestV5ResultsObject_Blockchains                                                                                            = generated.BlockchainStatisticsLatestV5ResultsObject_Blockchains
+	BlockchainStatisticsLatestV5ResultsObject_Blockchains_Platform                                                                                   = generated.BlockchainStatisticsLatestV5ResultsObject_Blockchains_Platform
 	Blog                                                                                                                                             = generated.Blog
 	BnSecurityExtraInfoDTO                                                                                                                           = generated.BnSecurityExtraInfoDTO
 	CMC20IndexDetailDTO                                                                                                                              = generated.CMC20IndexDetailDTO
@@ -216,26 +221,15 @@ type (
 	DerivativesMarketPairsListLatestResultsObject_MarketPairs_MarketPairBase                                                                         = generated.DerivativesMarketPairsListLatestResultsObject_MarketPairs_MarketPairBase
 	DerivativesMarketPairsListLatestResultsObject_MarketPairs_MarketPairQuote                                                                        = generated.DerivativesMarketPairsListLatestResultsObject_MarketPairs_MarketPairQuote
 	DerivativesMarketPairsListLatestResultsObject_MarketPairs_Quotes                                                                                 = generated.DerivativesMarketPairsListLatestResultsObject_MarketPairs_Quotes
-	DexCommonInfoDTO                                                                                                                                 = generated.DexCommonInfoDTO
-	DexInfoDTO                                                                                                                                       = generated.DexInfoDTO
-	DexInfoQuote                                                                                                                                     = generated.DexInfoQuote
 	DexMultiplierDataObject                                                                                                                          = generated.DexMultiplierDataObject
 	DexMultiplierItemObject                                                                                                                          = generated.DexMultiplierItemObject
 	DexMultiplierResponseModel                                                                                                                       = generated.DexMultiplierResponseModel
 	DexMultiplierValidationErrorObject                                                                                                               = generated.DexMultiplierValidationErrorObject
 	DexMultiplierValidationStatusObject                                                                                                              = generated.DexMultiplierValidationStatusObject
-	DexOhlcvQuote                                                                                                                                    = generated.DexOhlcvQuote
-	DexPairsOhlcvDTO                                                                                                                                 = generated.DexPairsOhlcvDTO
-	DexPairsOhlcvHistoricalDTO                                                                                                                       = generated.DexPairsOhlcvHistoricalDTO
-	DexPairsOhlcvHistoricalQuotes                                                                                                                    = generated.DexPairsOhlcvHistoricalQuotes
-	DexPairsTradeDTO                                                                                                                                 = generated.DexPairsTradeDTO
 	DexParisQuotesDTO                                                                                                                                = generated.DexParisQuotesDTO
 	DexQuoteDTO                                                                                                                                      = generated.DexQuoteDTO
 	DexSpotPairDTO                                                                                                                                   = generated.DexSpotPairDTO
 	DexTokenSignalDTO                                                                                                                                = generated.DexTokenSignalDTO
-	DexTransactionDTO                                                                                                                                = generated.DexTransactionDTO
-	DexTransactionQuoteDTO                                                                                                                           = generated.DexTransactionQuoteDTO
-	DexUrls                                                                                                                                          = generated.DexUrls
 	DisplayItem                                                                                                                                      = generated.DisplayItem
 	DqueryBatchPriceRequestDTO                                                                                                                       = generated.DqueryBatchPriceRequestDTO
 	DqueryBatchTokenRequestDTO                                                                                                                       = generated.DqueryBatchTokenRequestDTO
@@ -318,26 +312,14 @@ type (
 	GetKlineCandlesResponse                                                                                                                          = generated.GetKlineCandlesResponse
 	GetKlinePointsParams                                                                                                                             = generated.GetKlinePointsParams
 	GetKlinePointsResponse                                                                                                                           = generated.GetKlinePointsResponse
-	GetLatestListingsParams                                                                                                                          = generated.GetLatestListingsParams
-	GetLatestListingsResponse                                                                                                                        = generated.GetLatestListingsResponse
 	GetLatestPairsQuotesParams                                                                                                                       = generated.GetLatestPairsQuotesParams
 	GetLatestPairsQuotesResponse                                                                                                                     = generated.GetLatestPairsQuotesResponse
 	GetLiquidityChangeListParams                                                                                                                     = generated.GetLiquidityChangeListParams
 	GetLiquidityChangeListResponse                                                                                                                   = generated.GetLiquidityChangeListResponse
-	GetListingsInfoParams                                                                                                                            = generated.GetListingsInfoParams
-	GetListingsInfoResponse                                                                                                                          = generated.GetListingsInfoResponse
 	GetMemeListJSONRequestBody                                                                                                                       = generated.GetMemeListJSONRequestBody
 	GetMemeListResponse                                                                                                                              = generated.GetMemeListResponse
-	GetNetworksParams                                                                                                                                = generated.GetNetworksParams
-	GetNetworksResponse                                                                                                                              = generated.GetNetworksResponse
 	GetNewListJSONRequestBody                                                                                                                        = generated.GetNewListJSONRequestBody
 	GetNewListResponse                                                                                                                               = generated.GetNewListResponse
-	GetPairsHistoricalOHLCVParams                                                                                                                    = generated.GetPairsHistoricalOHLCVParams
-	GetPairsHistoricalOHLCVResponse                                                                                                                  = generated.GetPairsHistoricalOHLCVResponse
-	GetPairsLatestOHLCVParams                                                                                                                        = generated.GetPairsLatestOHLCVParams
-	GetPairsLatestOHLCVResponse                                                                                                                      = generated.GetPairsLatestOHLCVResponse
-	GetPairsLatestTradeParams                                                                                                                        = generated.GetPairsLatestTradeParams
-	GetPairsLatestTradeResponse                                                                                                                      = generated.GetPairsLatestTradeResponse
 	GetPlatformDetailParams                                                                                                                          = generated.GetPlatformDetailParams
 	GetPlatformDetailResponse                                                                                                                        = generated.GetPlatformDetailResponse
 	GetPlatformListResponse                                                                                                                          = generated.GetPlatformListResponse
@@ -518,6 +500,8 @@ type (
 	GetV3IndexCMC20HistoricalParams                                                                                                                  = generated.GetV3IndexCMC20HistoricalParams
 	GetV3IndexCMC20HistoricalResponse                                                                                                                = generated.GetV3IndexCMC20HistoricalResponse
 	GetV3IndexCMC20LatestResponse                                                                                                                    = generated.GetV3IndexCMC20LatestResponse
+	GetV5BlockchainStatisticsLatestParams                                                                                                            = generated.GetV5BlockchainStatisticsLatestParams
+	GetV5BlockchainStatisticsLatestResponse                                                                                                          = generated.GetV5BlockchainStatisticsLatestResponse
 	GetV5CmcAiCoinsLatestParams                                                                                                                      = generated.GetV5CmcAiCoinsLatestParams
 	GetV5CmcAiCoinsLatestResponse                                                                                                                    = generated.GetV5CmcAiCoinsLatestResponse
 	GetV5CmcAiCoinsMapParams                                                                                                                         = generated.GetV5CmcAiCoinsMapParams
@@ -537,12 +521,18 @@ type (
 	GetV5CryptocurrencyOhlcvHistoricalResponse                                                                                                       = generated.GetV5CryptocurrencyOhlcvHistoricalResponse
 	GetV5CryptocurrencyTokenUnlocksAllocationsParams                                                                                                 = generated.GetV5CryptocurrencyTokenUnlocksAllocationsParams
 	GetV5CryptocurrencyTokenUnlocksAllocationsResponse                                                                                               = generated.GetV5CryptocurrencyTokenUnlocksAllocationsResponse
+	GetV5CryptocurrencyTokenUnlocksEventsParams                                                                                                      = generated.GetV5CryptocurrencyTokenUnlocksEventsParams
+	GetV5CryptocurrencyTokenUnlocksEventsParamsType                                                                                                  = generated.GetV5CryptocurrencyTokenUnlocksEventsParamsType
+	GetV5CryptocurrencyTokenUnlocksEventsResponse                                                                                                    = generated.GetV5CryptocurrencyTokenUnlocksEventsResponse
 	GetV5CryptocurrencyTokenUnlocksLatestParams                                                                                                      = generated.GetV5CryptocurrencyTokenUnlocksLatestParams
 	GetV5CryptocurrencyTokenUnlocksLatestResponse                                                                                                    = generated.GetV5CryptocurrencyTokenUnlocksLatestResponse
 	GetV5CryptocurrencyTokenUnlocksListParams                                                                                                        = generated.GetV5CryptocurrencyTokenUnlocksListParams
 	GetV5CryptocurrencyTokenUnlocksListParamsSort                                                                                                    = generated.GetV5CryptocurrencyTokenUnlocksListParamsSort
 	GetV5CryptocurrencyTokenUnlocksListParamsSortDir                                                                                                 = generated.GetV5CryptocurrencyTokenUnlocksListParamsSortDir
 	GetV5CryptocurrencyTokenUnlocksListResponse                                                                                                      = generated.GetV5CryptocurrencyTokenUnlocksListResponse
+	GetV5CryptocurrencyTokenUnlocksScheduleParams                                                                                                    = generated.GetV5CryptocurrencyTokenUnlocksScheduleParams
+	GetV5CryptocurrencyTokenUnlocksScheduleParamsInterval                                                                                            = generated.GetV5CryptocurrencyTokenUnlocksScheduleParamsInterval
+	GetV5CryptocurrencyTokenUnlocksScheduleResponse                                                                                                  = generated.GetV5CryptocurrencyTokenUnlocksScheduleResponse
 	GetV5DerivativesLiquidationsCryptocurrencyListLatestParams                                                                                       = generated.GetV5DerivativesLiquidationsCryptocurrencyListLatestParams
 	GetV5DerivativesLiquidationsCryptocurrencyListLatestParamsSort                                                                                   = generated.GetV5DerivativesLiquidationsCryptocurrencyListLatestParamsSort
 	GetV5DerivativesLiquidationsCryptocurrencyListLatestParamsSortDir                                                                                = generated.GetV5DerivativesLiquidationsCryptocurrencyListLatestParamsSortDir
@@ -551,6 +541,15 @@ type (
 	GetV5DerivativesLiquidationsExchangeListLatestParamsSort                                                                                         = generated.GetV5DerivativesLiquidationsExchangeListLatestParamsSort
 	GetV5DerivativesLiquidationsExchangeListLatestParamsSortDir                                                                                      = generated.GetV5DerivativesLiquidationsExchangeListLatestParamsSortDir
 	GetV5DerivativesLiquidationsExchangeListLatestResponse                                                                                           = generated.GetV5DerivativesLiquidationsExchangeListLatestResponse
+	GetV5DerivativesLiquidationsMapCryptocurrencyListParams                                                                                          = generated.GetV5DerivativesLiquidationsMapCryptocurrencyListParams
+	GetV5DerivativesLiquidationsMapCryptocurrencyListParamsMethod                                                                                    = generated.GetV5DerivativesLiquidationsMapCryptocurrencyListParamsMethod
+	GetV5DerivativesLiquidationsMapCryptocurrencyListResponse                                                                                        = generated.GetV5DerivativesLiquidationsMapCryptocurrencyListResponse
+	GetV5DerivativesLiquidationsMapLatestParams                                                                                                      = generated.GetV5DerivativesLiquidationsMapLatestParams
+	GetV5DerivativesLiquidationsMapLatestParamsMethod                                                                                                = generated.GetV5DerivativesLiquidationsMapLatestParamsMethod
+	GetV5DerivativesLiquidationsMapLatestResponse                                                                                                    = generated.GetV5DerivativesLiquidationsMapLatestResponse
+	GetV5DerivativesLiquidationsMapMarketPairsListParams                                                                                             = generated.GetV5DerivativesLiquidationsMapMarketPairsListParams
+	GetV5DerivativesLiquidationsMapMarketPairsListParamsMethod                                                                                       = generated.GetV5DerivativesLiquidationsMapMarketPairsListParamsMethod
+	GetV5DerivativesLiquidationsMapMarketPairsListResponse                                                                                           = generated.GetV5DerivativesLiquidationsMapMarketPairsListResponse
 	GetV5DerivativesLiquidationsQuotesLatestParams                                                                                                   = generated.GetV5DerivativesLiquidationsQuotesLatestParams
 	GetV5DerivativesLiquidationsQuotesLatestResponse                                                                                                 = generated.GetV5DerivativesLiquidationsQuotesLatestResponse
 	GetV5ExchangeDerivativesListParams                                                                                                               = generated.GetV5ExchangeDerivativesListParams
@@ -615,6 +614,30 @@ type (
 	IndexLatestDTO                                                                                                                                   = generated.IndexLatestDTO
 	LeaderboardFilterDTO                                                                                                                             = generated.LeaderboardFilterDTO
 	LeaderboardFilterDTOBoostType                                                                                                                    = generated.LeaderboardFilterDTOBoostType
+	LiquidationMapCryptocurrencyListResponseModel                                                                                                    = generated.LiquidationMapCryptocurrencyListResponseModel
+	LiquidationMapCryptocurrencyListResultsObject                                                                                                    = generated.LiquidationMapCryptocurrencyListResultsObject
+	LiquidationMapCryptocurrencyListResultsObject_Cryptocurrencies                                                                                   = generated.LiquidationMapCryptocurrencyListResultsObject_Cryptocurrencies
+	LiquidationMapCryptocurrencyListResultsObject_Cryptocurrencies_Methods                                                                           = generated.LiquidationMapCryptocurrencyListResultsObject_Cryptocurrencies_Methods
+	LiquidationMapLatestResponseModel                                                                                                                = generated.LiquidationMapLatestResponseModel
+	LiquidationMapLatestResultsObject                                                                                                                = generated.LiquidationMapLatestResultsObject
+	LiquidationMapLatestResultsObjectMarketPairCategory                                                                                              = generated.LiquidationMapLatestResultsObjectMarketPairCategory
+	LiquidationMapLatestResultsObjectMarketPairMarketPairBaseCurrencyType                                                                            = generated.LiquidationMapLatestResultsObjectMarketPairMarketPairBaseCurrencyType
+	LiquidationMapLatestResultsObjectMarketPairMarketPairQuoteCurrencyType                                                                           = generated.LiquidationMapLatestResultsObjectMarketPairMarketPairQuoteCurrencyType
+	LiquidationMapLatestResultsObject_Currency                                                                                                       = generated.LiquidationMapLatestResultsObject_Currency
+	LiquidationMapLatestResultsObject_MarketPair                                                                                                     = generated.LiquidationMapLatestResultsObject_MarketPair
+	LiquidationMapLatestResultsObject_MarketPair_Exchange                                                                                            = generated.LiquidationMapLatestResultsObject_MarketPair_Exchange
+	LiquidationMapLatestResultsObject_MarketPair_MarketPairBase                                                                                      = generated.LiquidationMapLatestResultsObject_MarketPair_MarketPairBase
+	LiquidationMapLatestResultsObject_MarketPair_MarketPairQuote                                                                                     = generated.LiquidationMapLatestResultsObject_MarketPair_MarketPairQuote
+	LiquidationMapLevelObject                                                                                                                        = generated.LiquidationMapLevelObject
+	LiquidationMapMarketPairsListResponseModel                                                                                                       = generated.LiquidationMapMarketPairsListResponseModel
+	LiquidationMapMarketPairsListResultsObject                                                                                                       = generated.LiquidationMapMarketPairsListResultsObject
+	LiquidationMapMarketPairsListResultsObjectMarketPairsCategory                                                                                    = generated.LiquidationMapMarketPairsListResultsObjectMarketPairsCategory
+	LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairBaseCurrencyType                                                                  = generated.LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairBaseCurrencyType
+	LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairQuoteCurrencyType                                                                 = generated.LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairQuoteCurrencyType
+	LiquidationMapMarketPairsListResultsObject_MarketPairs                                                                                           = generated.LiquidationMapMarketPairsListResultsObject_MarketPairs
+	LiquidationMapMarketPairsListResultsObject_MarketPairs_Exchange                                                                                  = generated.LiquidationMapMarketPairsListResultsObject_MarketPairs_Exchange
+	LiquidationMapMarketPairsListResultsObject_MarketPairs_MarketPairBase                                                                            = generated.LiquidationMapMarketPairsListResultsObject_MarketPairs_MarketPairBase
+	LiquidationMapMarketPairsListResultsObject_MarketPairs_MarketPairQuote                                                                           = generated.LiquidationMapMarketPairsListResultsObject_MarketPairs_MarketPairQuote
 	LiquidationsByCryptocurrencyResponseModel                                                                                                        = generated.LiquidationsByCryptocurrencyResponseModel
 	LiquidationsByCryptocurrencyResultsObject                                                                                                        = generated.LiquidationsByCryptocurrencyResultsObject
 	LiquidationsByCryptocurrencyResultsObject_Cryptocurrencies                                                                                       = generated.LiquidationsByCryptocurrencyResultsObject_Cryptocurrencies
@@ -637,7 +660,6 @@ type (
 	Model2                                                                                                                                           = generated.Model2
 	Model3                                                                                                                                           = generated.Model3
 	Model4                                                                                                                                           = generated.Model4
-	NetworkInfoDTO                                                                                                                                   = generated.NetworkInfoDTO
 	NewTokenLeaderBoardResponseDTO                                                                                                                   = generated.NewTokenLeaderBoardResponseDTO
 	Owner                                                                                                                                            = generated.Owner
 	Photos                                                                                                                                           = generated.Photos
@@ -733,6 +755,15 @@ type (
 	TokenUnlockAllocationsResultsObject                                                                                                              = generated.TokenUnlockAllocationsResultsObject
 	TokenUnlockAllocationsResultsObject_Cryptocurrencies                                                                                             = generated.TokenUnlockAllocationsResultsObject_Cryptocurrencies
 	TokenUnlockAllocationsResultsObject_Cryptocurrencies_Allocations                                                                                 = generated.TokenUnlockAllocationsResultsObject_Cryptocurrencies_Allocations
+	TokenUnlockEventsResponseModel                                                                                                                   = generated.TokenUnlockEventsResponseModel
+	TokenUnlockEventsResultsObject                                                                                                                   = generated.TokenUnlockEventsResultsObject
+	TokenUnlockEventsResultsObject_Events                                                                                                            = generated.TokenUnlockEventsResultsObject_Events
+	TokenUnlockEventsResultsObject_Events_Allocations                                                                                                = generated.TokenUnlockEventsResultsObject_Events_Allocations
+	TokenUnlockEventsResultsObject_Events_Quotes                                                                                                     = generated.TokenUnlockEventsResultsObject_Events_Quotes
+	TokenUnlockScheduleResponseModel                                                                                                                 = generated.TokenUnlockScheduleResponseModel
+	TokenUnlockScheduleResultsObject                                                                                                                 = generated.TokenUnlockScheduleResultsObject
+	TokenUnlockScheduleResultsObject_Points                                                                                                          = generated.TokenUnlockScheduleResultsObject_Points
+	TokenUnlockScheduleResultsObject_Points_Allocations                                                                                              = generated.TokenUnlockScheduleResultsObject_Points_Allocations
 	TokenUnlocksCryptocurrencyObject                                                                                                                 = generated.TokenUnlocksCryptocurrencyObject
 	TokenUnlocksCryptocurrencyObjectNextUnlockAllocationsVestingType                                                                                 = generated.TokenUnlocksCryptocurrencyObjectNextUnlockAllocationsVestingType
 	TokenUnlocksCryptocurrencyObject_NextUnlock                                                                                                      = generated.TokenUnlocksCryptocurrencyObject_NextUnlock
@@ -742,6 +773,7 @@ type (
 	TokenUnlocksLatestResultsObject                                                                                                                  = generated.TokenUnlocksLatestResultsObject
 	TokenUnlocksListResponseModel                                                                                                                    = generated.TokenUnlocksListResponseModel
 	TokenUnlocksListResultsObject                                                                                                                    = generated.TokenUnlocksListResultsObject
+	ToolsPostmanCollectionObject                                                                                                                     = generated.ToolsPostmanCollectionObject
 	ToolsPriceConversionQuoteObject                                                                                                                  = generated.ToolsPriceConversionQuoteObject
 	ToolsPriceConversionQuotesMapPleaseNoteThisWillBeWrappedInAnArrayIfYouRequestBySymbolUsingTheV2Endpoint                                          = generated.ToolsPriceConversionQuotesMapPleaseNoteThisWillBeWrappedInAnArrayIfYouRequestBySymbolUsingTheV2Endpoint
 	ToolsPriceConversionResponseModel                                                                                                                = generated.ToolsPriceConversionResponseModel
@@ -778,13 +810,7 @@ type (
 	V2SimplePriceItemObject_Quotes                                                                                                                   = generated.V2SimplePriceItemObject_Quotes
 	V2SimplePriceResponseModel                                                                                                                       = generated.V2SimplePriceResponseModel
 	V3CryptocurrencyQuotesLatestResponseModel                                                                                                        = generated.V3CryptocurrencyQuotesLatestResponseModel
-	V4DEXListingsInfoResponseModel                                                                                                                   = generated.V4DEXListingsInfoResponseModel
-	V4DEXListingsQuotesResponseModel                                                                                                                 = generated.V4DEXListingsQuotesResponseModel
-	V4DEXNetworksListResponseModel                                                                                                                   = generated.V4DEXNetworksListResponseModel
-	V4DEXPairsOhlcvHistoricalResponseModel                                                                                                           = generated.V4DEXPairsOhlcvHistoricalResponseModel
-	V4DEXPairsOhlcvLatestResponseModel                                                                                                               = generated.V4DEXPairsOhlcvLatestResponseModel
 	V4DEXPairsQuotesLatestResponseModel                                                                                                              = generated.V4DEXPairsQuotesLatestResponseModel
-	V4DEXPairsTradeLatestResponseModel                                                                                                               = generated.V4DEXPairsTradeLatestResponseModel
 	V4DEXSpotPairsLatestResponseModel                                                                                                                = generated.V4DEXSpotPairsLatestResponseModel
 	Website                                                                                                                                          = generated.Website
 	Website1                                                                                                                                         = generated.Website1
@@ -816,6 +842,8 @@ const (
 	CMCAIInsightObjectQuestionKeySentiment                                                                                          = generated.CMCAIInsightObjectQuestionKeySentiment
 	CMCAIInsightObjectQuestionKeyTrendingNarratives                                                                                 = generated.CMCAIInsightObjectQuestionKeyTrendingNarratives
 	CMCAIInsightObjectQuestionKeyUpcomingEvents                                                                                     = generated.CMCAIInsightObjectQuestionKeyUpcomingEvents
+	ConsensusMechanismProofOfStake                                                                                                  = generated.ConsensusMechanismProofOfStake
+	ConsensusMechanismProofOfWork                                                                                                   = generated.ConsensusMechanismProofOfWork
 	CryptocurrenciesInfoCryptocurrencyObjectPleaseNoteThisWillBeWrappedInAnArrayIfYouRequestBySymbolUsingTheV2EndpointCategoryCoin  = generated.CryptocurrenciesInfoCryptocurrencyObjectPleaseNoteThisWillBeWrappedInAnArrayIfYouRequestBySymbolUsingTheV2EndpointCategoryCoin
 	CryptocurrenciesInfoCryptocurrencyObjectPleaseNoteThisWillBeWrappedInAnArrayIfYouRequestBySymbolUsingTheV2EndpointCategoryToken = generated.CryptocurrenciesInfoCryptocurrencyObjectPleaseNoteThisWillBeWrappedInAnArrayIfYouRequestBySymbolUsingTheV2EndpointCategoryToken
 	CryptocurrencyMapCryotocurrencyObjectStatusActive                                                                               = generated.CryptocurrencyMapCryotocurrencyObjectStatusActive
@@ -1231,6 +1259,8 @@ const (
 	GetV5CryptocurrencyTokenUnlocksListParamsSortNextUnlockAmountPercentage                                                         = generated.GetV5CryptocurrencyTokenUnlocksListParamsSortNextUnlockAmountPercentage
 	GetV5CryptocurrencyTokenUnlocksListParamsSortNextUnlockDate                                                                     = generated.GetV5CryptocurrencyTokenUnlocksListParamsSortNextUnlockDate
 	GetV5CryptocurrencyTokenUnlocksListParamsSortUnlockedPercentage                                                                 = generated.GetV5CryptocurrencyTokenUnlocksListParamsSortUnlockedPercentage
+	GetV5CryptocurrencyTokenUnlocksScheduleParamsIntervalN1D                                                                        = generated.GetV5CryptocurrencyTokenUnlocksScheduleParamsIntervalN1D
+	GetV5CryptocurrencyTokenUnlocksScheduleParamsIntervalN1W                                                                        = generated.GetV5CryptocurrencyTokenUnlocksScheduleParamsIntervalN1W
 	GetV5DerivativesLiquidationsCryptocurrencyListLatestParamsSortDirAsc                                                            = generated.GetV5DerivativesLiquidationsCryptocurrencyListLatestParamsSortDirAsc
 	GetV5DerivativesLiquidationsCryptocurrencyListLatestParamsSortDirDesc                                                           = generated.GetV5DerivativesLiquidationsCryptocurrencyListLatestParamsSortDirDesc
 	GetV5DerivativesLiquidationsCryptocurrencyListLatestParamsSortTotalLiquidations1H                                               = generated.GetV5DerivativesLiquidationsCryptocurrencyListLatestParamsSortTotalLiquidations1H
@@ -1241,6 +1271,11 @@ const (
 	GetV5DerivativesLiquidationsExchangeListLatestParamsSortTotalLiquidations1H                                                     = generated.GetV5DerivativesLiquidationsExchangeListLatestParamsSortTotalLiquidations1H
 	GetV5DerivativesLiquidationsExchangeListLatestParamsSortTotalLiquidations24H                                                    = generated.GetV5DerivativesLiquidationsExchangeListLatestParamsSortTotalLiquidations24H
 	GetV5DerivativesLiquidationsExchangeListLatestParamsSortTotalLiquidations4H                                                     = generated.GetV5DerivativesLiquidationsExchangeListLatestParamsSortTotalLiquidations4H
+	GetV5DerivativesLiquidationsMapCryptocurrencyListParamsMethodAll                                                                = generated.GetV5DerivativesLiquidationsMapCryptocurrencyListParamsMethodAll
+	GetV5DerivativesLiquidationsMapCryptocurrencyListParamsMethodExact                                                              = generated.GetV5DerivativesLiquidationsMapCryptocurrencyListParamsMethodExact
+	GetV5DerivativesLiquidationsMapLatestParamsMethodExact                                                                          = generated.GetV5DerivativesLiquidationsMapLatestParamsMethodExact
+	GetV5DerivativesLiquidationsMapMarketPairsListParamsMethodAll                                                                   = generated.GetV5DerivativesLiquidationsMapMarketPairsListParamsMethodAll
+	GetV5DerivativesLiquidationsMapMarketPairsListParamsMethodExact                                                                 = generated.GetV5DerivativesLiquidationsMapMarketPairsListParamsMethodExact
 	GetV5ExchangeDerivativesListParamsSortDirAsc                                                                                    = generated.GetV5ExchangeDerivativesListParamsSortDirAsc
 	GetV5ExchangeDerivativesListParamsSortDirDesc                                                                                   = generated.GetV5ExchangeDerivativesListParamsSortDirDesc
 	GetV5ExchangeDerivativesListParamsSortExchangeScore                                                                             = generated.GetV5ExchangeDerivativesListParamsSortExchangeScore
@@ -1313,6 +1348,18 @@ const (
 	GetV5RealWorldAssetsQuotesHistoricalParamsIntervalN90D                                                                          = generated.GetV5RealWorldAssetsQuotesHistoricalParamsIntervalN90D
 	GetV5RealWorldAssetsQuotesHistoricalParamsIntervalWeekly                                                                        = generated.GetV5RealWorldAssetsQuotesHistoricalParamsIntervalWeekly
 	GetV5RealWorldAssetsQuotesHistoricalParamsIntervalYearly                                                                        = generated.GetV5RealWorldAssetsQuotesHistoricalParamsIntervalYearly
+	LiquidationMapLatestResultsObjectMarketPairCategoryFutures                                                                      = generated.LiquidationMapLatestResultsObjectMarketPairCategoryFutures
+	LiquidationMapLatestResultsObjectMarketPairCategoryPerpetual                                                                    = generated.LiquidationMapLatestResultsObjectMarketPairCategoryPerpetual
+	LiquidationMapLatestResultsObjectMarketPairMarketPairBaseCurrencyTypeCryptocurrency                                             = generated.LiquidationMapLatestResultsObjectMarketPairMarketPairBaseCurrencyTypeCryptocurrency
+	LiquidationMapLatestResultsObjectMarketPairMarketPairBaseCurrencyTypeFiat                                                       = generated.LiquidationMapLatestResultsObjectMarketPairMarketPairBaseCurrencyTypeFiat
+	LiquidationMapLatestResultsObjectMarketPairMarketPairQuoteCurrencyTypeCryptocurrency                                            = generated.LiquidationMapLatestResultsObjectMarketPairMarketPairQuoteCurrencyTypeCryptocurrency
+	LiquidationMapLatestResultsObjectMarketPairMarketPairQuoteCurrencyTypeFiat                                                      = generated.LiquidationMapLatestResultsObjectMarketPairMarketPairQuoteCurrencyTypeFiat
+	LiquidationMapMarketPairsListResultsObjectMarketPairsCategoryFutures                                                            = generated.LiquidationMapMarketPairsListResultsObjectMarketPairsCategoryFutures
+	LiquidationMapMarketPairsListResultsObjectMarketPairsCategoryPerpetual                                                          = generated.LiquidationMapMarketPairsListResultsObjectMarketPairsCategoryPerpetual
+	LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairBaseCurrencyTypeCryptocurrency                                   = generated.LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairBaseCurrencyTypeCryptocurrency
+	LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairBaseCurrencyTypeFiat                                             = generated.LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairBaseCurrencyTypeFiat
+	LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairQuoteCurrencyTypeCryptocurrency                                  = generated.LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairQuoteCurrencyTypeCryptocurrency
+	LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairQuoteCurrencyTypeFiat                                            = generated.LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairQuoteCurrencyTypeFiat
 	N500                                                                                                                            = generated.N500
 	ONGOING                                                                                                                         = generated.ONGOING
 	RWAAssetListResultsObjectRwaAssetsAssetTypeCommodity                                                                            = generated.RWAAssetListResultsObjectRwaAssetsAssetTypeCommodity
@@ -1360,6 +1407,8 @@ const (
 	TopNews                                                                                                                         = generated.TopNews
 	TrendingQuestion                                                                                                                = generated.TrendingQuestion
 	UPCOMING                                                                                                                        = generated.UPCOMING
+	UnlockEventsPast                                                                                                                = generated.UnlockEventsPast
+	UnlockEventsUpcoming                                                                                                            = generated.UnlockEventsUpcoming
 	VestingTypeCliff                                                                                                                = generated.VestingTypeCliff
 	VestingTypeDeflationary                                                                                                         = generated.VestingTypeDeflationary
 	VestingTypeInflationary                                                                                                         = generated.VestingTypeInflationary

@@ -4,6 +4,9 @@ import (
 	"context"
 	"encoding/json"
 	"errors"
+	"io"
+	"net/http"
+	"strings"
 	"testing"
 )
 
@@ -102,15 +105,33 @@ func TestInvalidJSONIsADecodeError(t *testing.T) {
 	}
 }
 
-func TestRawEndpointReturnsBody(t *testing.T) {
-	srv := newTestServer(t, reply{status: 200, body: `{"info":{"name":"collection"}}`})
+func TestPostmanCollectionIsTyped(t *testing.T) {
+	srv := newTestServer(t, reply{status: 200, body: `{"info":{"name":"collection"},"item":[{"name":"Cryptocurrency"}]}`})
 	cmc := mustNew(t, WithAPIKey("key"), WithBaseURL(srv.URL))
 
-	raw, err := cmc.Tools.Postman(context.Background())
+	res, err := cmc.Tools.Postman(context.Background())
 	if err != nil {
 		t.Fatal(err)
 	}
-	if string(raw) != `{"info":{"name":"collection"}}` {
+	if res.Info == nil || (*res.Info)["name"] != "collection" {
+		t.Errorf("Info = %v", res.Info)
+	}
+	if res.Item == nil || len(*res.Item) != 1 {
+		t.Errorf("Item = %v", res.Item)
+	}
+}
+
+// Every endpoint has a typed response today. The generator still uses
+// decodeRaw for an endpoint whose spec has no JSON 200 schema.
+func TestDecodeRawReturnsBody(t *testing.T) {
+	const body = `{"info":{"name":"collection"}}`
+	resp := &http.Response{StatusCode: 200, Body: io.NopCloser(strings.NewReader(body))}
+
+	raw, err := decodeRaw(resp, nil)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if string(raw) != body {
 		t.Errorf("raw = %s", raw)
 	}
 }

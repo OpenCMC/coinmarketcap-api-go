@@ -1,4 +1,4 @@
-module github.com/OpenCMC/coinmarketcap-api-go/v6
+module github.com/OpenCMC/coinmarketcap-api-go/v7
 
 go 1.24.0
 
