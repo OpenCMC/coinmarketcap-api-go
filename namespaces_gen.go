@@ -4,7 +4,6 @@ package coinmarketcap
 
 import (
 	"context"
-	"encoding/json"
 )
 
 // Services groups the API's endpoints by category. Client embeds it, so
@@ -167,9 +166,9 @@ type CryptoOthersService struct {
 	client *Client
 }
 
-// BlockchainStatisticsLatest calls GET /v1/blockchain/statistics/latest (Statistics Latest).
-func (s *CryptoOthersService) BlockchainStatisticsLatest(ctx context.Context, params *CryptoOthersBlockchainStatisticsLatestParams, reqEditors ...RequestEditorFn) (*BlockchainStatisticsLatestResponseModel, error) {
-	return decode[BlockchainStatisticsLatestResponseModel](s.client.raw.GetV1BlockchainStatisticsLatest(ctx, params, reqEditors...))
+// BlockchainStatisticsLatest calls GET /v5/blockchain/statistics/latest (Blockchain Statistics Latest).
+func (s *CryptoOthersService) BlockchainStatisticsLatest(ctx context.Context, params *CryptoOthersBlockchainStatisticsLatestParams, reqEditors ...RequestEditorFn) (*BlockchainStatisticsLatestV5ResponseModel, error) {
+	return decode[BlockchainStatisticsLatestV5ResponseModel](s.client.raw.GetV5BlockchainStatisticsLatest(ctx, params, reqEditors...))
 }
 
 // CryptocurrencyService calls the Cryptocurrency endpoints.
@@ -308,6 +307,16 @@ func (s *CryptocurrencyService) TokenUnlocksAllocations(ctx context.Context, par
 	return decode[TokenUnlockAllocationsResponseModel](s.client.raw.GetV5CryptocurrencyTokenUnlocksAllocations(ctx, params, reqEditors...))
 }
 
+// TokenUnlocksEvents calls GET /v5/cryptocurrency/token-unlocks/events (Token Unlock Events).
+func (s *CryptocurrencyService) TokenUnlocksEvents(ctx context.Context, params *CryptocurrencyTokenUnlocksEventsParams, reqEditors ...RequestEditorFn) (*TokenUnlockEventsResponseModel, error) {
+	return decode[TokenUnlockEventsResponseModel](s.client.raw.GetV5CryptocurrencyTokenUnlocksEvents(ctx, params, reqEditors...))
+}
+
+// TokenUnlocksSchedule calls GET /v5/cryptocurrency/token-unlocks/schedule (Token Unlock Schedule).
+func (s *CryptocurrencyService) TokenUnlocksSchedule(ctx context.Context, params *CryptocurrencyTokenUnlocksScheduleParams, reqEditors ...RequestEditorFn) (*TokenUnlockScheduleResponseModel, error) {
+	return decode[TokenUnlockScheduleResponseModel](s.client.raw.GetV5CryptocurrencyTokenUnlocksSchedule(ctx, params, reqEditors...))
+}
+
 // DeprecatedService calls the Deprecated endpoints.
 type DeprecatedService struct {
 	client *Client
@@ -339,6 +348,13 @@ func (s *DeprecatedService) CryptocurrencyInfo(ctx context.Context, params *Depr
 // Deprecated: the API has a newer version of this endpoint.
 func (s *DeprecatedService) ToolsPriceconversion(ctx context.Context, params *DeprecatedToolsPriceconversionParams, reqEditors ...RequestEditorFn) (*ToolsPriceConversionResponseModel, error) {
 	return decode[ToolsPriceConversionResponseModel](s.client.raw.GetV1ToolsPriceconversion(ctx, params, reqEditors...))
+}
+
+// BlockchainStatisticsLatest calls GET /v1/blockchain/statistics/latest (Statistics Latest v1 (deprecated)).
+//
+// Deprecated: the API has a newer version of this endpoint.
+func (s *DeprecatedService) BlockchainStatisticsLatest(ctx context.Context, params *DeprecatedBlockchainStatisticsLatestParams, reqEditors ...RequestEditorFn) (*BlockchainStatisticsLatestResponseModel, error) {
+	return decode[BlockchainStatisticsLatestResponseModel](s.client.raw.GetV1BlockchainStatisticsLatest(ctx, params, reqEditors...))
 }
 
 // CryptocurrencyListingsLatest calls GET /v1/cryptocurrency/listings/latest (Listings Latest v1 (deprecated)).
@@ -432,48 +448,6 @@ func (s *DeprecatedService) DexMultiplier(ctx context.Context, params *Deprecate
 	return decode[DexMultiplierResponseModel](s.client.raw.GetV2DexMultiplier(ctx, params, reqEditors...))
 }
 
-// PairsLatestTrade calls GET /v4/dex/pairs/trade/latest (Trades Latest).
-//
-// Deprecated: the API has a newer version of this endpoint.
-func (s *DeprecatedService) PairsLatestTrade(ctx context.Context, params *DeprecatedPairsLatestTradeParams, reqEditors ...RequestEditorFn) (*V4DEXPairsTradeLatestResponseModel, error) {
-	return decode[V4DEXPairsTradeLatestResponseModel](s.client.raw.GetPairsLatestTrade(ctx, params, reqEditors...))
-}
-
-// PairsLatestOHLCV calls GET /v4/dex/pairs/ohlcv/latest (OHLCV Latest).
-//
-// Deprecated: the API has a newer version of this endpoint.
-func (s *DeprecatedService) PairsLatestOHLCV(ctx context.Context, params *DeprecatedPairsLatestOHLCVParams, reqEditors ...RequestEditorFn) (*V4DEXPairsOhlcvLatestResponseModel, error) {
-	return decode[V4DEXPairsOhlcvLatestResponseModel](s.client.raw.GetPairsLatestOHLCV(ctx, params, reqEditors...))
-}
-
-// PairsHistoricalOHLCV calls GET /v4/dex/pairs/ohlcv/historical (OHLCV Historical).
-//
-// Deprecated: the API has a newer version of this endpoint.
-func (s *DeprecatedService) PairsHistoricalOHLCV(ctx context.Context, params *DeprecatedPairsHistoricalOHLCVParams, reqEditors ...RequestEditorFn) (*V4DEXPairsOhlcvHistoricalResponseModel, error) {
-	return decode[V4DEXPairsOhlcvHistoricalResponseModel](s.client.raw.GetPairsHistoricalOHLCV(ctx, params, reqEditors...))
-}
-
-// Networks calls GET /v4/dex/networks/list (CoinMarketCap ID Map).
-//
-// Deprecated: the API has a newer version of this endpoint.
-func (s *DeprecatedService) Networks(ctx context.Context, params *DeprecatedNetworksParams, reqEditors ...RequestEditorFn) (*V4DEXNetworksListResponseModel, error) {
-	return decode[V4DEXNetworksListResponseModel](s.client.raw.GetNetworks(ctx, params, reqEditors...))
-}
-
-// LatestListings calls GET /v4/dex/listings/quotes (DEX Listings Latest).
-//
-// Deprecated: the API has a newer version of this endpoint.
-func (s *DeprecatedService) LatestListings(ctx context.Context, params *DeprecatedLatestListingsParams, reqEditors ...RequestEditorFn) (*V4DEXListingsQuotesResponseModel, error) {
-	return decode[V4DEXListingsQuotesResponseModel](s.client.raw.GetLatestListings(ctx, params, reqEditors...))
-}
-
-// ListingsInfo calls GET /v4/dex/listings/info (DEX Metadata).
-//
-// Deprecated: the API has a newer version of this endpoint.
-func (s *DeprecatedService) ListingsInfo(ctx context.Context, params *DeprecatedListingsInfoParams, reqEditors ...RequestEditorFn) (*V4DEXListingsInfoResponseModel, error) {
-	return decode[V4DEXListingsInfoResponseModel](s.client.raw.GetListingsInfo(ctx, params, reqEditors...))
-}
-
 // DerivativesService calls the Derivatives endpoints.
 type DerivativesService struct {
 	client *Client
@@ -507,6 +481,27 @@ func (s *DerivativesService) LiquidationsExchangeListLatest(ctx context.Context,
 // LiquidationsCryptocurrencyListLatest calls GET /v5/derivatives/liquidations/cryptocurrency/list/latest (Latest Liquidations by Cryptocurrency).
 func (s *DerivativesService) LiquidationsCryptocurrencyListLatest(ctx context.Context, params *DerivativesLiquidationsCryptocurrencyListLatestParams, reqEditors ...RequestEditorFn) (*LiquidationsByCryptocurrencyResponseModel, error) {
 	return decode[LiquidationsByCryptocurrencyResponseModel](s.client.raw.GetV5DerivativesLiquidationsCryptocurrencyListLatest(ctx, params, reqEditors...))
+}
+
+// LiquidationsMapCryptocurrencyList calls GET /v5/derivatives/liquidations-map/cryptocurrency/list (Liquidation Map Cryptocurrency List).
+//
+// Also available without an API key: create the client with
+// WithEnvironment(EnvironmentPublic).
+func (s *DerivativesService) LiquidationsMapCryptocurrencyList(ctx context.Context, params *DerivativesLiquidationsMapCryptocurrencyListParams, reqEditors ...RequestEditorFn) (*LiquidationMapCryptocurrencyListResponseModel, error) {
+	return decode[LiquidationMapCryptocurrencyListResponseModel](s.client.raw.GetV5DerivativesLiquidationsMapCryptocurrencyList(ctx, params, reqEditors...))
+}
+
+// LiquidationsMapMarketPairsList calls GET /v5/derivatives/liquidations-map/market-pairs/list (Liquidation Map Market Pairs List).
+//
+// Also available without an API key: create the client with
+// WithEnvironment(EnvironmentPublic).
+func (s *DerivativesService) LiquidationsMapMarketPairsList(ctx context.Context, params *DerivativesLiquidationsMapMarketPairsListParams, reqEditors ...RequestEditorFn) (*LiquidationMapMarketPairsListResponseModel, error) {
+	return decode[LiquidationMapMarketPairsListResponseModel](s.client.raw.GetV5DerivativesLiquidationsMapMarketPairsList(ctx, params, reqEditors...))
+}
+
+// LiquidationsMapLatest calls GET /v5/derivatives/liquidations-map/latest (Liquidation Map Latest).
+func (s *DerivativesService) LiquidationsMapLatest(ctx context.Context, params *DerivativesLiquidationsMapLatestParams, reqEditors ...RequestEditorFn) (*LiquidationMapLatestResponseModel, error) {
+	return decode[LiquidationMapLatestResponseModel](s.client.raw.GetV5DerivativesLiquidationsMapLatest(ctx, params, reqEditors...))
 }
 
 // ExchangeService calls the Exchange endpoints.
@@ -858,12 +853,12 @@ func (s *ToolsService) KeyInfo(ctx context.Context, reqEditors ...RequestEditorF
 	return decode[AccountInfoResponseModel](s.client.raw.GetV1KeyInfo(ctx, reqEditors...))
 }
 
-// Postman calls GET /v1/tools/postman (Postman Conversion v1).
-func (s *ToolsService) Postman(ctx context.Context, reqEditors ...RequestEditorFn) (json.RawMessage, error) {
-	return decodeRaw(s.client.raw.GetV1ToolsPostman(ctx, reqEditors...))
+// Postman calls GET /v1/tools/postman (Postman Collection).
+func (s *ToolsService) Postman(ctx context.Context, reqEditors ...RequestEditorFn) (*ToolsPostmanCollectionObject, error) {
+	return decode[ToolsPostmanCollectionObject](s.client.raw.GetV1ToolsPostman(ctx, reqEditors...))
 }
 
-// Priceconversion calls GET /v2/tools/price-conversion (Price Conversion v2).
+// Priceconversion calls GET /v2/tools/price-conversion (Price Conversion).
 //
 // Also available without an API key: create the client with
 // WithEnvironment(EnvironmentPublic).
@@ -884,7 +879,7 @@ type (
 	ContentPostsCommentsParams                                      = GetV1ContentPostsCommentsParams
 	ContentPostsLatestParams                                        = GetV1ContentPostsLatestParams
 	ContentPostsTopParams                                           = GetV1ContentPostsTopParams
-	CryptoOthersBlockchainStatisticsLatestParams                    = GetV1BlockchainStatisticsLatestParams
+	CryptoOthersBlockchainStatisticsLatestParams                    = GetV5BlockchainStatisticsLatestParams
 	CryptocurrencyMapParams                                         = GetV1CryptocurrencyMapParams
 	CryptocurrencyListingsLatestParams                              = GetV3CryptocurrencyListingsLatestParams
 	CryptocurrencyListingsNewParams                                 = GetV1CryptocurrencyListingsNewParams
@@ -907,10 +902,13 @@ type (
 	CryptocurrencyTokenUnlocksListParams                            = GetV5CryptocurrencyTokenUnlocksListParams
 	CryptocurrencyTokenUnlocksLatestParams                          = GetV5CryptocurrencyTokenUnlocksLatestParams
 	CryptocurrencyTokenUnlocksAllocationsParams                     = GetV5CryptocurrencyTokenUnlocksAllocationsParams
+	CryptocurrencyTokenUnlocksEventsParams                          = GetV5CryptocurrencyTokenUnlocksEventsParams
+	CryptocurrencyTokenUnlocksScheduleParams                        = GetV5CryptocurrencyTokenUnlocksScheduleParams
 	DeprecatedSimplePriceParams                                     = GetV1SimplePriceParams
 	DeprecatedCryptocurrencyMultiplierParams                        = GetV1CryptocurrencyMultiplierParams
 	DeprecatedCryptocurrencyInfoParams                              = GetV1CryptocurrencyInfoParams
 	DeprecatedToolsPriceconversionParams                            = GetV1ToolsPriceconversionParams
+	DeprecatedBlockchainStatisticsLatestParams                      = GetV1BlockchainStatisticsLatestParams
 	DeprecatedCryptocurrencyListingsLatestParams                    = GetV1CryptocurrencyListingsLatestParams
 	DeprecatedCryptocurrencyMarketpairsLatestParams                 = GetV1CryptocurrencyMarketpairsLatestParams
 	DeprecatedCryptocurrencyOhlcvHistoricalParams                   = GetV1CryptocurrencyOhlcvHistoricalParams
@@ -924,18 +922,15 @@ type (
 	DeprecatedPartnersFlipsidecryptoFcasListingsLatestParams        = GetV1PartnersFlipsidecryptoFcasListingsLatestParams
 	DeprecatedPartnersFlipsidecryptoFcasQuotesLatestParams          = GetV1PartnersFlipsidecryptoFcasQuotesLatestParams
 	DeprecatedDexMultiplierParams                                   = GetV2DexMultiplierParams
-	DeprecatedPairsLatestTradeParams                                = GetPairsLatestTradeParams
-	DeprecatedPairsLatestOHLCVParams                                = GetPairsLatestOHLCVParams
-	DeprecatedPairsHistoricalOHLCVParams                            = GetPairsHistoricalOHLCVParams
-	DeprecatedNetworksParams                                        = GetNetworksParams
-	DeprecatedLatestListingsParams                                  = GetLatestListingsParams
-	DeprecatedListingsInfoParams                                    = GetListingsInfoParams
 	DerivativesExchangeDerivativesListParams                        = GetV5ExchangeDerivativesListParams
 	DerivativesExchangeDerivativesMarketPairsListLatestParams       = GetV5ExchangeDerivativesMarketPairsListLatestParams
 	DerivativesCryptocurrencyDerivativesMarketPairsListLatestParams = GetV5CryptocurrencyDerivativesMarketPairsListLatestParams
 	DerivativesLiquidationsQuotesLatestParams                       = GetV5DerivativesLiquidationsQuotesLatestParams
 	DerivativesLiquidationsExchangeListLatestParams                 = GetV5DerivativesLiquidationsExchangeListLatestParams
 	DerivativesLiquidationsCryptocurrencyListLatestParams           = GetV5DerivativesLiquidationsCryptocurrencyListLatestParams
+	DerivativesLiquidationsMapCryptocurrencyListParams              = GetV5DerivativesLiquidationsMapCryptocurrencyListParams
+	DerivativesLiquidationsMapMarketPairsListParams                 = GetV5DerivativesLiquidationsMapMarketPairsListParams
+	DerivativesLiquidationsMapLatestParams                          = GetV5DerivativesLiquidationsMapLatestParams
 	ExchangeMapParams                                               = GetV1ExchangeMapParams
 	ExchangeListingsLatestParams                                    = GetV1ExchangeListingsLatestParams
 	ExchangeQuotesLatestParams                                      = GetV1ExchangeQuotesLatestParams
@@ -998,7 +993,7 @@ var operationIndex = []operationInfo{
 	{"Content", "PostsComments", "GET", "/v1/content/posts/comments", "getV1ContentPostsComments", false},
 	{"Content", "PostsLatest", "GET", "/v1/content/posts/latest", "getV1ContentPostsLatest", false},
 	{"Content", "PostsTop", "GET", "/v1/content/posts/top", "getV1ContentPostsTop", false},
-	{"CryptoOthers", "BlockchainStatisticsLatest", "GET", "/v1/blockchain/statistics/latest", "getV1BlockchainStatisticsLatest", false},
+	{"CryptoOthers", "BlockchainStatisticsLatest", "GET", "/v5/blockchain/statistics/latest", "getV5BlockchainStatisticsLatest", false},
 	{"Cryptocurrency", "Map", "GET", "/v1/cryptocurrency/map", "getV1CryptocurrencyMap", true},
 	{"Cryptocurrency", "ListingsLatest", "GET", "/v3/cryptocurrency/listings/latest", "getV3CryptocurrencyListingsLatest", true},
 	{"Cryptocurrency", "ListingsNew", "GET", "/v1/cryptocurrency/listings/new", "getV1CryptocurrencyListingsNew", false},
@@ -1021,10 +1016,13 @@ var operationIndex = []operationInfo{
 	{"Cryptocurrency", "TokenUnlocksList", "GET", "/v5/cryptocurrency/token-unlocks/list", "getV5CryptocurrencyTokenUnlocksList", false},
 	{"Cryptocurrency", "TokenUnlocksLatest", "GET", "/v5/cryptocurrency/token-unlocks/latest", "getV5CryptocurrencyTokenUnlocksLatest", false},
 	{"Cryptocurrency", "TokenUnlocksAllocations", "GET", "/v5/cryptocurrency/token-unlocks/allocations", "getV5CryptocurrencyTokenUnlocksAllocations", false},
+	{"Cryptocurrency", "TokenUnlocksEvents", "GET", "/v5/cryptocurrency/token-unlocks/events", "getV5CryptocurrencyTokenUnlocksEvents", false},
+	{"Cryptocurrency", "TokenUnlocksSchedule", "GET", "/v5/cryptocurrency/token-unlocks/schedule", "getV5CryptocurrencyTokenUnlocksSchedule", false},
 	{"Deprecated", "SimplePrice", "GET", "/v1/simple/price", "getV1SimplePrice", false},
 	{"Deprecated", "CryptocurrencyMultiplier", "GET", "/v1/cryptocurrency/multiplier", "getV1CryptocurrencyMultiplier", false},
 	{"Deprecated", "CryptocurrencyInfo", "GET", "/v1/cryptocurrency/info", "getV1CryptocurrencyInfo", false},
 	{"Deprecated", "ToolsPriceconversion", "GET", "/v1/tools/price-conversion", "getV1ToolsPriceconversion", false},
+	{"Deprecated", "BlockchainStatisticsLatest", "GET", "/v1/blockchain/statistics/latest", "getV1BlockchainStatisticsLatest", false},
 	{"Deprecated", "CryptocurrencyListingsLatest", "GET", "/v1/cryptocurrency/listings/latest", "getV1CryptocurrencyListingsLatest", false},
 	{"Deprecated", "CryptocurrencyMarketpairsLatest", "GET", "/v1/cryptocurrency/market-pairs/latest", "getV1CryptocurrencyMarketpairsLatest", false},
 	{"Deprecated", "CryptocurrencyOhlcvHistorical", "GET", "/v1/cryptocurrency/ohlcv/historical", "getV1CryptocurrencyOhlcvHistorical", false},
@@ -1038,18 +1036,15 @@ var operationIndex = []operationInfo{
 	{"Deprecated", "PartnersFlipsidecryptoFcasListingsLatest", "GET", "/v1/partners/flipside-crypto/fcas/listings/latest", "getV1PartnersFlipsidecryptoFcasListingsLatest", false},
 	{"Deprecated", "PartnersFlipsidecryptoFcasQuotesLatest", "GET", "/v1/partners/flipside-crypto/fcas/quotes/latest", "getV1PartnersFlipsidecryptoFcasQuotesLatest", false},
 	{"Deprecated", "DexMultiplier", "GET", "/v2/dex/multiplier", "getV2DexMultiplier", false},
-	{"Deprecated", "PairsLatestTrade", "GET", "/v4/dex/pairs/trade/latest", "getPairsLatestTrade", false},
-	{"Deprecated", "PairsLatestOHLCV", "GET", "/v4/dex/pairs/ohlcv/latest", "getPairsLatestOHLCV", false},
-	{"Deprecated", "PairsHistoricalOHLCV", "GET", "/v4/dex/pairs/ohlcv/historical", "getPairsHistoricalOHLCV", false},
-	{"Deprecated", "Networks", "GET", "/v4/dex/networks/list", "getNetworks", false},
-	{"Deprecated", "LatestListings", "GET", "/v4/dex/listings/quotes", "getLatestListings", false},
-	{"Deprecated", "ListingsInfo", "GET", "/v4/dex/listings/info", "getListingsInfo", false},
 	{"Derivatives", "ExchangeDerivativesList", "GET", "/v5/exchange/derivatives/list", "getV5ExchangeDerivativesList", false},
 	{"Derivatives", "ExchangeDerivativesMarketPairsListLatest", "GET", "/v5/exchange/derivatives/market-pairs/list/latest", "getV5ExchangeDerivativesMarketPairsListLatest", false},
 	{"Derivatives", "CryptocurrencyDerivativesMarketPairsListLatest", "GET", "/v5/cryptocurrency/derivatives/market-pairs/list/latest", "getV5CryptocurrencyDerivativesMarketPairsListLatest", false},
 	{"Derivatives", "LiquidationsQuotesLatest", "GET", "/v5/derivatives/liquidations/quotes/latest", "getV5DerivativesLiquidationsQuotesLatest", false},
 	{"Derivatives", "LiquidationsExchangeListLatest", "GET", "/v5/derivatives/liquidations/exchange/list/latest", "getV5DerivativesLiquidationsExchangeListLatest", false},
 	{"Derivatives", "LiquidationsCryptocurrencyListLatest", "GET", "/v5/derivatives/liquidations/cryptocurrency/list/latest", "getV5DerivativesLiquidationsCryptocurrencyListLatest", false},
+	{"Derivatives", "LiquidationsMapCryptocurrencyList", "GET", "/v5/derivatives/liquidations-map/cryptocurrency/list", "getV5DerivativesLiquidationsMapCryptocurrencyList", true},
+	{"Derivatives", "LiquidationsMapMarketPairsList", "GET", "/v5/derivatives/liquidations-map/market-pairs/list", "getV5DerivativesLiquidationsMapMarketPairsList", true},
+	{"Derivatives", "LiquidationsMapLatest", "GET", "/v5/derivatives/liquidations-map/latest", "getV5DerivativesLiquidationsMapLatest", false},
 	{"Exchange", "Map", "GET", "/v1/exchange/map", "getV1ExchangeMap", true},
 	{"Exchange", "ListingsLatest", "GET", "/v1/exchange/listings/latest", "getV1ExchangeListingsLatest", false},
 	{"Exchange", "QuotesLatest", "GET", "/v1/exchange/quotes/latest", "getV1ExchangeQuotesLatest", false},

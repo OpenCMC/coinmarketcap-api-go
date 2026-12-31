@@ -17,6 +17,24 @@ import (
 	"github.com/oapi-codegen/runtime"
 )
 
+// Defines values for BlockchainStatisticsLatestV5ResultsObjectBlockchainsConsensusMechanism.
+const (
+	ConsensusMechanismProofOfStake BlockchainStatisticsLatestV5ResultsObjectBlockchainsConsensusMechanism = "proof_of_stake"
+	ConsensusMechanismProofOfWork  BlockchainStatisticsLatestV5ResultsObjectBlockchainsConsensusMechanism = "proof_of_work"
+)
+
+// Valid indicates whether the value is a known member of the BlockchainStatisticsLatestV5ResultsObjectBlockchainsConsensusMechanism enum.
+func (e BlockchainStatisticsLatestV5ResultsObjectBlockchainsConsensusMechanism) Valid() bool {
+	switch e {
+	case ConsensusMechanismProofOfStake:
+		return true
+	case ConsensusMechanismProofOfWork:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for CMCAICoverageCoinObjectAvailableQuestionKeys.
 const (
 	CMCAICoverageCoinObjectAvailableQuestionKeysCodebase    CMCAICoverageCoinObjectAvailableQuestionKeys = "codebase"
@@ -518,6 +536,114 @@ const (
 func (e LeaderboardFilterDTOBoostType) Valid() bool {
 	switch e {
 	case AllOnlyBoostHideBoost:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiquidationMapLatestResultsObjectMarketPairCategory.
+const (
+	LiquidationMapLatestResultsObjectMarketPairCategoryFutures   LiquidationMapLatestResultsObjectMarketPairCategory = "futures"
+	LiquidationMapLatestResultsObjectMarketPairCategoryPerpetual LiquidationMapLatestResultsObjectMarketPairCategory = "perpetual"
+)
+
+// Valid indicates whether the value is a known member of the LiquidationMapLatestResultsObjectMarketPairCategory enum.
+func (e LiquidationMapLatestResultsObjectMarketPairCategory) Valid() bool {
+	switch e {
+	case LiquidationMapLatestResultsObjectMarketPairCategoryFutures:
+		return true
+	case LiquidationMapLatestResultsObjectMarketPairCategoryPerpetual:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiquidationMapLatestResultsObjectMarketPairMarketPairBaseCurrencyType.
+const (
+	LiquidationMapLatestResultsObjectMarketPairMarketPairBaseCurrencyTypeCryptocurrency LiquidationMapLatestResultsObjectMarketPairMarketPairBaseCurrencyType = "cryptocurrency"
+	LiquidationMapLatestResultsObjectMarketPairMarketPairBaseCurrencyTypeFiat           LiquidationMapLatestResultsObjectMarketPairMarketPairBaseCurrencyType = "fiat"
+)
+
+// Valid indicates whether the value is a known member of the LiquidationMapLatestResultsObjectMarketPairMarketPairBaseCurrencyType enum.
+func (e LiquidationMapLatestResultsObjectMarketPairMarketPairBaseCurrencyType) Valid() bool {
+	switch e {
+	case LiquidationMapLatestResultsObjectMarketPairMarketPairBaseCurrencyTypeCryptocurrency:
+		return true
+	case LiquidationMapLatestResultsObjectMarketPairMarketPairBaseCurrencyTypeFiat:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiquidationMapLatestResultsObjectMarketPairMarketPairQuoteCurrencyType.
+const (
+	LiquidationMapLatestResultsObjectMarketPairMarketPairQuoteCurrencyTypeCryptocurrency LiquidationMapLatestResultsObjectMarketPairMarketPairQuoteCurrencyType = "cryptocurrency"
+	LiquidationMapLatestResultsObjectMarketPairMarketPairQuoteCurrencyTypeFiat           LiquidationMapLatestResultsObjectMarketPairMarketPairQuoteCurrencyType = "fiat"
+)
+
+// Valid indicates whether the value is a known member of the LiquidationMapLatestResultsObjectMarketPairMarketPairQuoteCurrencyType enum.
+func (e LiquidationMapLatestResultsObjectMarketPairMarketPairQuoteCurrencyType) Valid() bool {
+	switch e {
+	case LiquidationMapLatestResultsObjectMarketPairMarketPairQuoteCurrencyTypeCryptocurrency:
+		return true
+	case LiquidationMapLatestResultsObjectMarketPairMarketPairQuoteCurrencyTypeFiat:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiquidationMapMarketPairsListResultsObjectMarketPairsCategory.
+const (
+	LiquidationMapMarketPairsListResultsObjectMarketPairsCategoryFutures   LiquidationMapMarketPairsListResultsObjectMarketPairsCategory = "futures"
+	LiquidationMapMarketPairsListResultsObjectMarketPairsCategoryPerpetual LiquidationMapMarketPairsListResultsObjectMarketPairsCategory = "perpetual"
+)
+
+// Valid indicates whether the value is a known member of the LiquidationMapMarketPairsListResultsObjectMarketPairsCategory enum.
+func (e LiquidationMapMarketPairsListResultsObjectMarketPairsCategory) Valid() bool {
+	switch e {
+	case LiquidationMapMarketPairsListResultsObjectMarketPairsCategoryFutures:
+		return true
+	case LiquidationMapMarketPairsListResultsObjectMarketPairsCategoryPerpetual:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairBaseCurrencyType.
+const (
+	LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairBaseCurrencyTypeCryptocurrency LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairBaseCurrencyType = "cryptocurrency"
+	LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairBaseCurrencyTypeFiat           LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairBaseCurrencyType = "fiat"
+)
+
+// Valid indicates whether the value is a known member of the LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairBaseCurrencyType enum.
+func (e LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairBaseCurrencyType) Valid() bool {
+	switch e {
+	case LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairBaseCurrencyTypeCryptocurrency:
+		return true
+	case LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairBaseCurrencyTypeFiat:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairQuoteCurrencyType.
+const (
+	LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairQuoteCurrencyTypeCryptocurrency LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairQuoteCurrencyType = "cryptocurrency"
+	LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairQuoteCurrencyTypeFiat           LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairQuoteCurrencyType = "fiat"
+)
+
+// Valid indicates whether the value is a known member of the LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairQuoteCurrencyType enum.
+func (e LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairQuoteCurrencyType) Valid() bool {
+	switch e {
+	case LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairQuoteCurrencyTypeCryptocurrency:
+		return true
+	case LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairQuoteCurrencyTypeFiat:
 		return true
 	default:
 		return false
@@ -2471,6 +2597,24 @@ func (e GetV5CryptocurrencyOhlcvHistoricalParamsInterval) Valid() bool {
 	}
 }
 
+// Defines values for GetV5CryptocurrencyTokenUnlocksEventsParamsType.
+const (
+	UnlockEventsPast     GetV5CryptocurrencyTokenUnlocksEventsParamsType = "past"
+	UnlockEventsUpcoming GetV5CryptocurrencyTokenUnlocksEventsParamsType = "upcoming"
+)
+
+// Valid indicates whether the value is a known member of the GetV5CryptocurrencyTokenUnlocksEventsParamsType enum.
+func (e GetV5CryptocurrencyTokenUnlocksEventsParamsType) Valid() bool {
+	switch e {
+	case UnlockEventsPast:
+		return true
+	case UnlockEventsUpcoming:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for GetV5CryptocurrencyTokenUnlocksListParamsSort.
 const (
 	GetV5CryptocurrencyTokenUnlocksListParamsSortCmcRank                    GetV5CryptocurrencyTokenUnlocksListParamsSort = "cmc_rank"
@@ -2507,6 +2651,75 @@ func (e GetV5CryptocurrencyTokenUnlocksListParamsSortDir) Valid() bool {
 	case GetV5CryptocurrencyTokenUnlocksListParamsSortDirAsc:
 		return true
 	case GetV5CryptocurrencyTokenUnlocksListParamsSortDirDesc:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for GetV5CryptocurrencyTokenUnlocksScheduleParamsInterval.
+const (
+	GetV5CryptocurrencyTokenUnlocksScheduleParamsIntervalN1D GetV5CryptocurrencyTokenUnlocksScheduleParamsInterval = "1d"
+	GetV5CryptocurrencyTokenUnlocksScheduleParamsIntervalN1W GetV5CryptocurrencyTokenUnlocksScheduleParamsInterval = "1w"
+)
+
+// Valid indicates whether the value is a known member of the GetV5CryptocurrencyTokenUnlocksScheduleParamsInterval enum.
+func (e GetV5CryptocurrencyTokenUnlocksScheduleParamsInterval) Valid() bool {
+	switch e {
+	case GetV5CryptocurrencyTokenUnlocksScheduleParamsIntervalN1D:
+		return true
+	case GetV5CryptocurrencyTokenUnlocksScheduleParamsIntervalN1W:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for GetV5DerivativesLiquidationsMapCryptocurrencyListParamsMethod.
+const (
+	GetV5DerivativesLiquidationsMapCryptocurrencyListParamsMethodAll   GetV5DerivativesLiquidationsMapCryptocurrencyListParamsMethod = "all"
+	GetV5DerivativesLiquidationsMapCryptocurrencyListParamsMethodExact GetV5DerivativesLiquidationsMapCryptocurrencyListParamsMethod = "exact"
+)
+
+// Valid indicates whether the value is a known member of the GetV5DerivativesLiquidationsMapCryptocurrencyListParamsMethod enum.
+func (e GetV5DerivativesLiquidationsMapCryptocurrencyListParamsMethod) Valid() bool {
+	switch e {
+	case GetV5DerivativesLiquidationsMapCryptocurrencyListParamsMethodAll:
+		return true
+	case GetV5DerivativesLiquidationsMapCryptocurrencyListParamsMethodExact:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for GetV5DerivativesLiquidationsMapLatestParamsMethod.
+const (
+	GetV5DerivativesLiquidationsMapLatestParamsMethodExact GetV5DerivativesLiquidationsMapLatestParamsMethod = "exact"
+)
+
+// Valid indicates whether the value is a known member of the GetV5DerivativesLiquidationsMapLatestParamsMethod enum.
+func (e GetV5DerivativesLiquidationsMapLatestParamsMethod) Valid() bool {
+	switch e {
+	case GetV5DerivativesLiquidationsMapLatestParamsMethodExact:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for GetV5DerivativesLiquidationsMapMarketPairsListParamsMethod.
+const (
+	GetV5DerivativesLiquidationsMapMarketPairsListParamsMethodAll   GetV5DerivativesLiquidationsMapMarketPairsListParamsMethod = "all"
+	GetV5DerivativesLiquidationsMapMarketPairsListParamsMethodExact GetV5DerivativesLiquidationsMapMarketPairsListParamsMethod = "exact"
+)
+
+// Valid indicates whether the value is a known member of the GetV5DerivativesLiquidationsMapMarketPairsListParamsMethod enum.
+func (e GetV5DerivativesLiquidationsMapMarketPairsListParamsMethod) Valid() bool {
+	switch e {
+	case GetV5DerivativesLiquidationsMapMarketPairsListParamsMethodAll:
+		return true
+	case GetV5DerivativesLiquidationsMapMarketPairsListParamsMethodExact:
 		return true
 	default:
 		return false
@@ -2989,7 +3202,7 @@ type APIStatusObject struct {
 	// ErrorMessage An error message to go along with the error code.
 	ErrorMessage *string `json:"error_message"`
 
-	// Notice Optional notice about API key information.
+	// Notice A message about your API key or the request, for example a warning that needs your attention. Usually missing, `null` or empty.
 	Notice *string `json:"notice,omitempty"`
 
 	// Timestamp Current timestamp (ISO 8601) on the server.
@@ -3010,7 +3223,7 @@ type AccountInfoResponseModel struct {
 
 // AccountInfoResponseObject Details about your API key are returned in this object.
 type AccountInfoResponseObject struct {
-	// Plan Object containing rate limit and daily/monthly credit limit details for your API Key.
+	// Plan Object containing rate limit and monthly credit limit details for your API Key.
 	Plan Plan `json:"plan"`
 
 	// Usage Object containing live usage details about your API Key.
@@ -3244,6 +3457,99 @@ type BlockchainStatisticsLatestResponseModel struct {
 
 // BlockchainStatisticsLatestResultsMap A map of blockchain objects by ID, symbol, or slug (as used in query parameters).
 type BlockchainStatisticsLatestResultsMap map[string]BlockchainStatisticsLatestBlockchainObject
+
+// BlockchainStatisticsLatestV5ResponseModel defines model for Blockchain_Statistics_Latest_v5_-_Response_Model.
+type BlockchainStatisticsLatestV5ResponseModel struct {
+	// Data Results of your query returned as an object.
+	Data BlockchainStatisticsLatestV5ResultsObject `json:"data"`
+
+	// Status Standardized status object for API calls.
+	Status *APIStatusObject `json:"status,omitempty"`
+}
+
+// BlockchainStatisticsLatestV5ResultsObject Results of your query returned as an object.
+type BlockchainStatisticsLatestV5ResultsObject struct {
+	// Blockchains One object per requested blockchain, in request order.
+	Blockchains *[]BlockchainStatisticsLatestV5ResultsObject_Blockchains `json:"blockchains,omitempty"`
+}
+
+// BlockchainStatisticsLatestV5ResultsObjectBlockchainsConsensusMechanism How the chain agrees on new blocks.
+type BlockchainStatisticsLatestV5ResultsObjectBlockchainsConsensusMechanism string
+
+// BlockchainStatisticsLatestV5ResultsObject_Blockchains_Platform The same chain in the DEX endpoints. `null` for Bitcoin and Litecoin, which are not DEX platforms.
+type BlockchainStatisticsLatestV5ResultsObject_Blockchains_Platform struct {
+	// PlatformID DEX platform ID.
+	PlatformID *int `json:"platform_id,omitempty"`
+
+	// PlatformName DEX platform name.
+	PlatformName *string `json:"platform_name,omitempty"`
+
+	// PlatformSlug DEX platform slug.
+	PlatformSlug *string `json:"platform_slug,omitempty"`
+}
+
+// BlockchainStatisticsLatestV5ResultsObject_Blockchains defines model for BlockchainStatisticsLatestV5ResultsObject.Blockchains.
+type BlockchainStatisticsLatestV5ResultsObject_Blockchains struct {
+	// BlockRewardStatic Reward of the newest block in the native coin, without fees. `null` for proof-of-stake chains.
+	BlockRewardStatic *float64 `json:"block_reward_static,omitempty"`
+
+	// ConsensusMechanism How the chain agrees on new blocks.
+	ConsensusMechanism *BlockchainStatisticsLatestV5ResultsObjectBlockchainsConsensusMechanism `json:"consensus_mechanism,omitempty"`
+
+	// CryptoID CoinMarketCap ID of the chain's native coin.
+	CryptoID *int `json:"crypto_id,omitempty"`
+
+	// Difficulty Current mining difficulty. `null` for proof-of-stake chains.
+	Difficulty *float64 `json:"difficulty,omitempty"`
+
+	// FirstBlockTimestamp Time of the genesis block. For Ethereum, the time of block 1.
+	FirstBlockTimestamp *time.Time `json:"first_block_timestamp,omitempty"`
+
+	// HalvingIntervalBlocks Number of blocks between halvings. `null` for proof-of-stake chains.
+	HalvingIntervalBlocks *int `json:"halving_interval_blocks,omitempty"`
+
+	// Hashrate24H Average hashrate over the last 24 hours, in hashes per second. Returned as a string because it can be larger than the biggest integer many languages handle safely. `null` for proof-of-stake chains.
+	Hashrate24H *string `json:"hashrate_24h,omitempty"`
+
+	// LastUpdated When CoinMarketCap last refreshed this record.
+	LastUpdated *time.Time `json:"last_updated,omitempty"`
+
+	// LatestBlockHash Hash of the newest block.
+	LatestBlockHash *string `json:"latest_block_hash,omitempty"`
+
+	// LatestBlockHeight Height of the newest block. The genesis block is height `0`.
+	LatestBlockHeight *int `json:"latest_block_height,omitempty"`
+
+	// LatestBlockTimestamp Time in the header of the newest block.
+	LatestBlockTimestamp *time.Time `json:"latest_block_timestamp,omitempty"`
+
+	// Name Name of the chain's native coin.
+	Name *string `json:"name,omitempty"`
+
+	// NextHalvingBlockHeight Block height of the next halving. `null` for proof-of-stake chains.
+	NextHalvingBlockHeight *int `json:"next_halving_block_height,omitempty"`
+
+	// NumPendingTransactions Number of transactions waiting to be included in a block.
+	NumPendingTransactions *int `json:"num_pending_transactions,omitempty"`
+
+	// NumTransactions Number of transactions since the genesis block.
+	NumTransactions *int `json:"num_transactions,omitempty"`
+
+	// Platform The same chain in the DEX endpoints. `null` for Bitcoin and Litecoin, which are not DEX platforms.
+	Platform *BlockchainStatisticsLatestV5ResultsObject_Blockchains_Platform `json:"platform,omitempty"`
+
+	// ReductionRate How much each halving cuts the block reward, in percent (`50` means 50%). `null` for proof-of-stake chains.
+	ReductionRate *float64 `json:"reduction_rate,omitempty"`
+
+	// Slug Slug of the chain's native coin.
+	Slug *string `json:"slug,omitempty"`
+
+	// Symbol Symbol of the chain's native coin.
+	Symbol *string `json:"symbol,omitempty"`
+
+	// Tps24H Average transactions per second over the last 24 hours.
+	Tps24H *float64 `json:"tps_24h,omitempty"`
+}
 
 // BnSecurityExtraInfoDTO Extra security metadata provided by external vendors or on-chain analysis
 type BnSecurityExtraInfoDTO struct {
@@ -5839,486 +6145,6 @@ type DerivativesMarketPairsListLatestResultsObject_MarketPairs struct {
 	Quotes *[]DerivativesMarketPairsListLatestResultsObject_MarketPairs_Quotes `json:"quotes,omitempty"`
 }
 
-// DexCommonInfoDTO defines model for DexCommonInfoDTO.
-type DexCommonInfoDTO struct {
-	// DateLaunched Timestamp (ISO 8601) of the date this exchange launched. This field is only returned if requested through the aux request parameter.
-	DateLaunched *time.Time `json:"date_launched,omitempty"`
-
-	// Description A CoinMarketCap supplied brief description of this DEX pair. This field will return null if a description is not available.
-	Description *string `json:"description,omitempty"`
-
-	// ID The unique CoinMarketCap ID for this exchange.
-	ID *int32 `json:"id,omitempty"`
-
-	// Logo Link to a CoinMarketCap hosted logo png for this exchange. 64px is default size returned. Replace "64x64" in the image path with these alternative sizes: 16, 32, 64, 128, 200
-	Logo *string `json:"logo,omitempty"`
-
-	// Name The name of this exchange.
-	Name *string `json:"name,omitempty"`
-
-	// Notice A Markdown formatted message outlining a condition that is impacting the availability of the exchange's market data or the secure use of the exchange, otherwise null. This may include a maintenance event on the exchange's end or CoinMarketCap's end, an alert about reported issues with withdrawls from this exchange, or another condition that may be impacting the exchange and it's markets. If present, this notice is also displayed in an alert banner at the top of the exchange's page on coinmarketcap.com.
-	Notice *string `json:"notice,omitempty"`
-
-	// Slug The web URL friendly shorthand version of this exchange name.
-	Slug *string `json:"slug,omitempty"`
-
-	// Status Current status of the DEX. Can be "active" or "inactive".
-	Status *string `json:"status,omitempty"`
-
-	// Urls An object containing various resource URLs for this exchange.
-	Urls *DexUrls `json:"urls,omitempty"`
-}
-
-// DexInfoDTO defines model for DexInfoDTO.
-type DexInfoDTO struct {
-	// DateLaunched Timestamp (ISO 8601) of the date this exchange launched. This field is only returned if requested through the aux request parameter.
-	DateLaunched *time.Time `json:"date_launched,omitempty"`
-
-	// Description A CoinMarketCap supplied brief description of this DEX pair. This field will return null if a description is not available.
-	Description *string `json:"description,omitempty"`
-
-	// ID The unique CoinMarketCap ID for this exchange.
-	ID *int32 `json:"id,omitempty"`
-
-	// LastUpdated Timestamp (ISO 8601) of the last time this record was updated.
-	LastUpdated *string `json:"last_updated,omitempty"`
-
-	// Logo Link to a CoinMarketCap hosted logo png for this exchange. 64px is default size returned. Replace "64x64" in the image path with these alternative sizes: 16, 32, 64, 128, 200
-	Logo *string `json:"logo,omitempty"`
-
-	// MarketShare Percentage of DEX market share based on volume.
-	MarketShare *float64 `json:"market_share,omitempty"`
-
-	// Name The name of this exchange.
-	Name *string `json:"name,omitempty"`
-
-	// Notice A Markdown formatted message outlining a condition that is impacting the availability of the exchange's market data or the secure use of the exchange, otherwise null. This may include a maintenance event on the exchange's end or CoinMarketCap's end, an alert about reported issues with withdrawls from this exchange, or another condition that may be impacting the exchange and it's markets. If present, this notice is also displayed in an alert banner at the top of the exchange's page on coinmarketcap.com.
-	Notice *string `json:"notice,omitempty"`
-
-	// NumMarketPairs The number of trading pairs actively tracked on this exchange.
-	NumMarketPairs *string `json:"num_market_pairs,omitempty"`
-
-	// Quote A map of market quotes in different currency conversions. The default map included is USD.
-	Quote *[]DexInfoQuote `json:"quote,omitempty"`
-
-	// Slug The web URL friendly shorthand version of this exchange name.
-	Slug *string `json:"slug,omitempty"`
-
-	// Status Current status of the DEX. Can be "active" or "inactive".
-	Status *string `json:"status,omitempty"`
-
-	// Type The type of DEX this exchange is, such as, Orderbook, Swap, and Aggregator.
-	Type *string `json:"type,omitempty"`
-
-	// Urls An object containing various resource URLs for this exchange.
-	Urls *DexUrls `json:"urls,omitempty"`
-}
-
-// DexInfoQuote DEX exchange quote information
-type DexInfoQuote struct {
-	// ConvertID id of specified currency.
-	ConvertID *string `json:"convert_id,omitempty"`
-
-	// LastUpdated Timestamp (ISO 8601) of when the conversion currency's current value was referenced for this conversion.
-	LastUpdated *time.Time `json:"last_updated,omitempty"`
-
-	// MarketType Type of market data being returned, such as Spot, Perpetual, and Futures.
-	MarketType *string `json:"market_type,omitempty"`
-
-	// NumTransactions24H Total number of transactions in the past 24 hours. This field will return null if not available.
-	NumTransactions24H *float64 `json:"num_transactions_24h,omitempty"`
-
-	// PercentChangeVolume24H 24 hour volume change percentage in the specified currency. Only applicable for fiat conversions.
-	PercentChangeVolume24H *float64 `json:"percent_change_volume_24h,omitempty"`
-
-	// Volume24H Reported 24 hour volume in the specified currency.
-	Volume24H *float64 `json:"volume_24h,omitempty"`
-}
-
-// DexOhlcvQuote DEX OHLCV (Open, High, Low, Close, Volume) quote data
-type DexOhlcvQuote struct {
-	// N24HBuyVolume 24 hours buy volume of the asset
-	N24HBuyVolume *float64 `json:"24h_buy_volume,omitempty"`
-
-	// N24HSellVolume 24 hours sell volume of the asset
-	N24HSellVolume *float64 `json:"24h_sell_volume,omitempty"`
-
-	// Close Latest price today in UTC time for the convert option requested. This is not the final price during close as the current day period is not over.
-	Close *float64 `json:"close,omitempty"`
-
-	// ConvertID id of specified currency.
-	ConvertID *string `json:"convert_id,omitempty"`
-
-	// High Highest price so far today in UTC time for the convert option requested.
-	High *float64 `json:"high,omitempty"`
-
-	// LastUpdated Timestamp (ISO 8601) of when the conversion currency's current value was referenced for this conversion.
-	LastUpdated *string `json:"last_updated,omitempty"`
-
-	// Low Lowest price today in UTC time for the convert option requested.
-	Low *float64 `json:"low,omitempty"`
-
-	// Open Price from first datapoint of today in UTC time for the convert option requested.
-	Open *float64 `json:"open,omitempty"`
-
-	// Volume Adjusted volume for this time series interval.
-	Volume *float64 `json:"volume,omitempty"`
-}
-
-// DexPairsOhlcvDTO defines model for DexPairsOhlcvDTO.
-type DexPairsOhlcvDTO struct {
-	// N24HNoOfBuys Number of asset buys in the past 24 hours
-	N24HNoOfBuys *int64 `json:"24h_no_of_buys,omitempty"`
-
-	// N24HNoOfSells Number of asset sells in the past 24 hours
-	N24HNoOfSells *int64 `json:"24h_no_of_sells,omitempty"`
-
-	// N24HVolumeQuoteAsset 24 hours volume of the quote asset
-	N24HVolumeQuoteAsset *float64 `json:"24h_volume_quote_asset,omitempty"`
-
-	// BaseAssetContractAddress The contract addres of this base asset in the spot pair.
-	BaseAssetContractAddress *string `json:"base_asset_contract_address,omitempty"`
-
-	// BaseAssetID The id of this base asset in the spot pair.
-	BaseAssetID *string `json:"base_asset_id,omitempty"`
-
-	// BaseAssetName The name of this base asset in the spot pair.
-	BaseAssetName *string `json:"base_asset_name,omitempty"`
-
-	// BaseAssetSymbol The symbol of this base asset in the spot pair.
-	BaseAssetSymbol *string `json:"base_asset_symbol,omitempty"`
-
-	// BaseAssetUcid The ucid of this base asset in the spot pair.
-	BaseAssetUcid *string `json:"base_asset_ucid,omitempty"`
-
-	// BuyTax Buy tax on the asset
-	BuyTax *float64 `json:"buy_tax,omitempty"`
-
-	// ContractAddress The unique contract address for this spot pair.
-	ContractAddress *string `json:"contract_address,omitempty"`
-
-	// CreatedAt Timestamp (ISO 8601) when we started tracking this asset.
-	CreatedAt *time.Time `json:"created_at,omitempty"`
-
-	// DateLaunched Timestamp (ISO 8601) of the launch date for this exchange.
-	DateLaunched *time.Time `json:"date_launched,omitempty"`
-
-	// DexID The id of this dex the spot pair is on.
-	DexID *string `json:"dex_id,omitempty"`
-
-	// DexSlug The name of this dex the spot pair is on.
-	DexSlug *string `json:"dex_slug,omitempty"`
-
-	// Holders Number of holders of the asset
-	Holders *int64 `json:"holders,omitempty"`
-
-	// LastUpdated Timestamp (ISO 8601) of the last time this record was updated.
-	LastUpdated *time.Time `json:"last_updated,omitempty"`
-
-	// Name The name of this spot pair.
-	Name *string `json:"name,omitempty"`
-
-	// NetworkID The id of the network the spot pair is on.
-	NetworkID *string `json:"network_id,omitempty"`
-
-	// NetworkSlug The slug of the network the spot pair is on.
-	NetworkSlug *string `json:"network_slug,omitempty"`
-
-	// NumTransactions24H Number of transactions in past 24 hours
-	NumTransactions24H *int64 `json:"num_transactions_24h,omitempty"`
-
-	// PercentPooledBaseAsset Percentage of the base asset in the pool
-	PercentPooledBaseAsset *float64 `json:"percent_pooled_base_asset,omitempty"`
-
-	// PoolBaseAsset Base asset in the pool
-	PoolBaseAsset *float64 `json:"pool_base_asset,omitempty"`
-
-	// PoolCreated When the pool of the asset was created
-	PoolCreated *time.Time `json:"pool_created,omitempty"`
-
-	// PoolQuoteAsset Quote asset in the pool
-	PoolQuoteAsset *float64 `json:"pool_quote_asset,omitempty"`
-
-	// Quote A map of market quotes in different currency conversions. The default map included is USD.
-	Quote *[]DexOhlcvQuote `json:"quote,omitempty"`
-
-	// QuoteAssetContractAddress The contract addresss of this quote asset in the spot pair.
-	QuoteAssetContractAddress *string `json:"quote_asset_contract_address,omitempty"`
-
-	// QuoteAssetID The id of this quote asset in the spot pair.
-	QuoteAssetID *string `json:"quote_asset_id,omitempty"`
-
-	// QuoteAssetName The name of this quote asset in the spot pair.
-	QuoteAssetName *string `json:"quote_asset_name,omitempty"`
-
-	// QuoteAssetSymbol The symbol of this quote asset in the spot pair.
-	QuoteAssetSymbol *string `json:"quote_asset_symbol,omitempty"`
-
-	// QuoteAssetUcid The ucid of this quote asset in the spot pair.
-	QuoteAssetUcid *string `json:"quote_asset_ucid,omitempty"`
-
-	// SecurityScan Security scan by Go+.
-	//
-	//
-	// All infomation and data relating to contract detection are based on public third party information. CoinMarketCap does not confirm or verify the accuracy or timeliness of such information and data.
-	//
-	// CoinMarketCap shall have no responsibility or liability for the accuracy of data, nor have the duty to review, confirm, verify or otherwise perform any inquiry or investigation as to the completeness, accuracy, sufficiency, integrity, reliability or timeliness of any such information or data provided.
-	//
-	// Only returned if passed in aux.
-	SecurityScan *[]SecurityScanResult `json:"security_scan,omitempty"`
-
-	// SellTax Sell tax on the asset
-	SellTax *float64 `json:"sell_tax,omitempty"`
-
-	// TimeClose Timestamp (ISO 8601) of the end of this OHLCV period. Always null as the current day is incomplete. See last_updated for the last UTC time included in the current OHLCV calculation.
-	TimeClose *string `json:"time_close,omitempty"`
-
-	// TimeOpen Timestamp (ISO 8601) of the start of this OHLCV period.
-	TimeOpen *string `json:"time_open,omitempty"`
-
-	// TotalSupplyBaseAsset Total supply of the quote asset
-	TotalSupplyBaseAsset *float64 `json:"total_supply_base_asset,omitempty"`
-
-	// TotalSupplyQuoteAsset Total supply of the quote asset
-	TotalSupplyQuoteAsset *float64 `json:"total_supply_quote_asset,omitempty"`
-}
-
-// DexPairsOhlcvHistoricalDTO DEX pairs OHLCV historical data
-type DexPairsOhlcvHistoricalDTO struct {
-	// N24HNoOfBuys Number of asset buys in the past 24 hours
-	N24HNoOfBuys *int64 `json:"24h_no_of_buys,omitempty"`
-
-	// N24HNoOfSells Number of asset sells in the past 24 hours
-	N24HNoOfSells *int64 `json:"24h_no_of_sells,omitempty"`
-
-	// N24HVolumeQuoteAsset 24 hours volume of the quote asset
-	N24HVolumeQuoteAsset *float64 `json:"24h_volume_quote_asset,omitempty"`
-
-	// BaseAssetContractAddress The contract addres of this base asset in the spot pair.
-	BaseAssetContractAddress *string `json:"base_asset_contract_address,omitempty"`
-
-	// BaseAssetID The id of this base asset in the spot pair.
-	BaseAssetID *string `json:"base_asset_id,omitempty"`
-
-	// BaseAssetName The name of this base asset in the spot pair.
-	BaseAssetName *string `json:"base_asset_name,omitempty"`
-
-	// BaseAssetSymbol The symbol of this base asset in the spot pair.
-	BaseAssetSymbol *string `json:"base_asset_symbol,omitempty"`
-
-	// BaseAssetUcid The ucid of this base asset in the spot pair.
-	BaseAssetUcid *string `json:"base_asset_ucid,omitempty"`
-
-	// BuyTax Buy tax on the asset
-	BuyTax *float64 `json:"buy_tax,omitempty"`
-
-	// ContractAddress The unique contract address for this spot pair.
-	ContractAddress *string `json:"contract_address,omitempty"`
-
-	// CreatedAt Timestamp (ISO 8601) when we started tracking this asset.
-	CreatedAt *time.Time `json:"created_at,omitempty"`
-
-	// DateLaunched Timestamp (ISO 8601) of the launch date for this exchange.
-	DateLaunched *time.Time `json:"date_launched,omitempty"`
-
-	// DexID The id of this dex the spot pair is on.
-	DexID *string `json:"dex_id,omitempty"`
-
-	// DexSlug The name of this dex the spot pair is on.
-	DexSlug *string `json:"dex_slug,omitempty"`
-
-	// Holders Number of holders of the asset
-	Holders *int64 `json:"holders,omitempty"`
-
-	// LastUpdated Timestamp (ISO 8601) of the last time this record was updated.
-	LastUpdated *time.Time `json:"last_updated,omitempty"`
-
-	// Name The name of this spot pair.
-	Name *string `json:"name,omitempty"`
-
-	// NetworkID The id of the network the spot pair is on.
-	NetworkID *string `json:"network_id,omitempty"`
-
-	// NetworkSlug The slug of the network the spot pair is on.
-	NetworkSlug *string `json:"network_slug,omitempty"`
-
-	// NumTransactions24H Number of transactions in past 24 hours
-	NumTransactions24H *int64 `json:"num_transactions_24h,omitempty"`
-
-	// PercentPooledBaseAsset Percentage of the base asset in the pool
-	PercentPooledBaseAsset *float64 `json:"percent_pooled_base_asset,omitempty"`
-
-	// PoolBaseAsset Base asset in the pool
-	PoolBaseAsset *float64 `json:"pool_base_asset,omitempty"`
-
-	// PoolCreated When the pool of the asset was created
-	PoolCreated *time.Time `json:"pool_created,omitempty"`
-
-	// PoolQuoteAsset Quote asset in the pool
-	PoolQuoteAsset *float64 `json:"pool_quote_asset,omitempty"`
-
-	// QuoteAssetContractAddress The contract addresss of this quote asset in the spot pair.
-	QuoteAssetContractAddress *string `json:"quote_asset_contract_address,omitempty"`
-
-	// QuoteAssetID The id of this quote asset in the spot pair.
-	QuoteAssetID *string `json:"quote_asset_id,omitempty"`
-
-	// QuoteAssetName The name of this quote asset in the spot pair.
-	QuoteAssetName *string `json:"quote_asset_name,omitempty"`
-
-	// QuoteAssetSymbol The symbol of this quote asset in the spot pair.
-	QuoteAssetSymbol *string `json:"quote_asset_symbol,omitempty"`
-
-	// QuoteAssetUcid The ucid of this quote asset in the spot pair.
-	QuoteAssetUcid *string `json:"quote_asset_ucid,omitempty"`
-
-	// Quotes Collection of historical OHLCV quotes for the DEX pair
-	Quotes *[]DexPairsOhlcvHistoricalQuotes `json:"quotes,omitempty"`
-
-	// SecurityScan Security scan by Go+.
-	//
-	//
-	// All infomation and data relating to contract detection are based on public third party information. CoinMarketCap does not confirm or verify the accuracy or timeliness of such information and data.
-	//
-	// CoinMarketCap shall have no responsibility or liability for the accuracy of data, nor have the duty to review, confirm, verify or otherwise perform any inquiry or investigation as to the completeness, accuracy, sufficiency, integrity, reliability or timeliness of any such information or data provided.
-	//
-	// Only returned if passed in aux.
-	SecurityScan *[]SecurityScanResult `json:"security_scan,omitempty"`
-
-	// SellTax Sell tax on the asset
-	SellTax *float64 `json:"sell_tax,omitempty"`
-
-	// TotalSupplyBaseAsset Total supply of the quote asset
-	TotalSupplyBaseAsset *float64 `json:"total_supply_base_asset,omitempty"`
-
-	// TotalSupplyQuoteAsset Total supply of the quote asset
-	TotalSupplyQuoteAsset *float64 `json:"total_supply_quote_asset,omitempty"`
-}
-
-// DexPairsOhlcvHistoricalQuotes Historical OHLCV quotes data
-type DexPairsOhlcvHistoricalQuotes struct {
-	// Quote A map of market quotes in different currency conversions. The default map included is USD.
-	Quote *[]DexOhlcvQuote `json:"quote,omitempty"`
-
-	// TimeClose Timestamp (ISO 8601) of the end of this OHLCV period. Always null as the current day is incomplete. See last_updated for the last UTC time included in the current OHLCV calculation.
-	TimeClose *time.Time `json:"time_close,omitempty"`
-
-	// TimeOpen Timestamp (ISO 8601) of the start of this OHLCV period.
-	TimeOpen *time.Time `json:"time_open,omitempty"`
-}
-
-// DexPairsTradeDTO defines model for DexPairsTradeDTO.
-type DexPairsTradeDTO struct {
-	// N24HNoOfBuys Number of asset buys in the past 24 hours
-	N24HNoOfBuys *int64 `json:"24h_no_of_buys,omitempty"`
-
-	// N24HNoOfSells Number of asset sells in the past 24 hours
-	N24HNoOfSells *int64 `json:"24h_no_of_sells,omitempty"`
-
-	// N24HVolumeQuoteAsset 24 hours volume of the quote asset
-	N24HVolumeQuoteAsset *float64 `json:"24h_volume_quote_asset,omitempty"`
-
-	// BaseAssetContractAddress The contract addres of this base asset in the spot pair.
-	BaseAssetContractAddress *string `json:"base_asset_contract_address,omitempty"`
-
-	// BaseAssetID The id of this base asset in the spot pair.
-	BaseAssetID *string `json:"base_asset_id,omitempty"`
-
-	// BaseAssetName The name of this base asset in the spot pair.
-	BaseAssetName *string `json:"base_asset_name,omitempty"`
-
-	// BaseAssetSymbol The symbol of this base asset in the spot pair.
-	BaseAssetSymbol *string `json:"base_asset_symbol,omitempty"`
-
-	// BaseAssetUcid The ucid of this base asset in the spot pair.
-	BaseAssetUcid *string `json:"base_asset_ucid,omitempty"`
-
-	// BuyTax Buy tax on the asset
-	BuyTax *float64 `json:"buy_tax,omitempty"`
-
-	// ContractAddress The unique contract address for this spot pair.
-	ContractAddress *string `json:"contract_address,omitempty"`
-
-	// CreatedAt Timestamp (ISO 8601) when we started tracking this asset.
-	CreatedAt *time.Time `json:"created_at,omitempty"`
-
-	// DateLaunched Timestamp (ISO 8601) of the launch date for this exchange.
-	DateLaunched *time.Time `json:"date_launched,omitempty"`
-
-	// DexID The id of this dex the spot pair is on.
-	DexID *string `json:"dex_id,omitempty"`
-
-	// DexSlug The name of this dex the spot pair is on.
-	DexSlug *string `json:"dex_slug,omitempty"`
-
-	// Holders Number of holders of the asset
-	Holders *int64 `json:"holders,omitempty"`
-
-	// LastUpdated Timestamp (ISO 8601) of the last time this record was updated.
-	LastUpdated *time.Time `json:"last_updated,omitempty"`
-
-	// Name The name of this spot pair.
-	Name *string `json:"name,omitempty"`
-
-	// NetworkID The id of the network the spot pair is on.
-	NetworkID *string `json:"network_id,omitempty"`
-
-	// NetworkSlug The slug of the network the spot pair is on.
-	NetworkSlug *string `json:"network_slug,omitempty"`
-
-	// NumTransactions24H Number of transactions in past 24 hours
-	NumTransactions24H *int64 `json:"num_transactions_24h,omitempty"`
-
-	// PercentPooledBaseAsset Percentage of the base asset in the pool
-	PercentPooledBaseAsset *float64 `json:"percent_pooled_base_asset,omitempty"`
-
-	// PoolBaseAsset Base asset in the pool
-	PoolBaseAsset *float64 `json:"pool_base_asset,omitempty"`
-
-	// PoolCreated When the pool of the asset was created
-	PoolCreated *time.Time `json:"pool_created,omitempty"`
-
-	// PoolQuoteAsset Quote asset in the pool
-	PoolQuoteAsset *float64 `json:"pool_quote_asset,omitempty"`
-
-	// QuoteAssetContractAddress The contract addresss of this quote asset in the spot pair.
-	QuoteAssetContractAddress *string `json:"quote_asset_contract_address,omitempty"`
-
-	// QuoteAssetID The id of this quote asset in the spot pair.
-	QuoteAssetID *string `json:"quote_asset_id,omitempty"`
-
-	// QuoteAssetName The name of this quote asset in the spot pair.
-	QuoteAssetName *string `json:"quote_asset_name,omitempty"`
-
-	// QuoteAssetSymbol The symbol of this quote asset in the spot pair.
-	QuoteAssetSymbol *string `json:"quote_asset_symbol,omitempty"`
-
-	// QuoteAssetUcid The ucid of this quote asset in the spot pair.
-	QuoteAssetUcid *string `json:"quote_asset_ucid,omitempty"`
-
-	// SecurityScan Security scan by Go+.
-	//
-	//
-	// All infomation and data relating to contract detection are based on public third party information. CoinMarketCap does not confirm or verify the accuracy or timeliness of such information and data.
-	//
-	// CoinMarketCap shall have no responsibility or liability for the accuracy of data, nor have the duty to review, confirm, verify or otherwise perform any inquiry or investigation as to the completeness, accuracy, sufficiency, integrity, reliability or timeliness of any such information or data provided.
-	//
-	// Only returned if passed in aux.
-	SecurityScan *[]SecurityScanResult `json:"security_scan,omitempty"`
-
-	// SellTax Sell tax on the asset
-	SellTax *float64 `json:"sell_tax,omitempty"`
-
-	// TotalSupplyBaseAsset Total supply of the quote asset
-	TotalSupplyBaseAsset *float64 `json:"total_supply_base_asset,omitempty"`
-
-	// TotalSupplyQuoteAsset Total supply of the quote asset
-	TotalSupplyQuoteAsset *float64 `json:"total_supply_quote_asset,omitempty"`
-
-	// Trades A map of market quotes in different currency conversions. The default map included is USD.
-	Trades *[]DexTransactionDTO `json:"trades,omitempty"`
-}
-
 // DexParisQuotesDTO DEX pairs quotes data
 type DexParisQuotesDTO struct {
 	// N24HNoOfBuys Number of asset buys in the past 24 hours
@@ -6589,63 +6415,6 @@ type DexTokenSignalDTO struct {
 
 	// Psc push count
 	Psc *int64 `json:"psc,omitempty"`
-}
-
-// DexTransactionDTO DEX transaction data
-type DexTransactionDTO struct {
-	// BlockchainExplorerLink Link to the transaction on a blockchain explorer if available. Only returned if passed in aux.
-	BlockchainExplorerLink *string `json:"blockchain_explorer_link,omitempty"`
-
-	// Date Timestamp (ISO 8601) of specified transaction.
-	Date *time.Time `json:"date,omitempty"`
-
-	// Quote A map of market quotes in different currency conversions. The default map included is USD.
-	Quote *[]DexTransactionQuoteDTO `json:"quote,omitempty"`
-
-	// TransactionHash Transaction hash of the trade. Only returned if passed in aux.
-	TransactionHash *string `json:"transaction_hash,omitempty"`
-
-	// Type Buy or sell trade.
-	Type *string `json:"type,omitempty"`
-}
-
-// DexTransactionQuoteDTO DEX transaction quote data
-type DexTransactionQuoteDTO struct {
-	// AmountBaseAsset Amount of base asset traded.
-	AmountBaseAsset *float64 `json:"amount_base_asset,omitempty"`
-
-	// AmountQuoteAsset Amount of quote asset traded.
-	AmountQuoteAsset *float64 `json:"amount_quote_asset,omitempty"`
-
-	// ConvertID id of specified currency.
-	ConvertID *string `json:"convert_id,omitempty"`
-
-	// Price Price of the base asset in the specified currency.
-	Price *float64 `json:"price,omitempty"`
-
-	// PriceByQuoteAsset Price of the base asset in quote asset.
-	PriceByQuoteAsset *float64 `json:"price_by_quote_asset,omitempty"`
-
-	// Total Total value of trade in the specified currency.
-	Total *float64 `json:"total,omitempty"`
-}
-
-// DexUrls An object containing various resource URLs for this exchange.
-type DexUrls struct {
-	// Blog Official blog URLs.
-	Blog *[]string `json:"blog,omitempty"`
-
-	// Chat Official chat URLs.
-	Chat *[]string `json:"chat,omitempty"`
-
-	// Fee Official web URLs covering exchange fees.
-	Fee *[]string `json:"fee,omitempty"`
-
-	// Twitter Official twitter profile URLs.
-	Twitter *[]string `json:"twitter,omitempty"`
-
-	// Website Official website URLs.
-	Website *[]string `json:"website,omitempty"`
 }
 
 // DexMultiplierDataObject Paginated ERC-8056 multiplier results.
@@ -7845,6 +7614,9 @@ type GlobalMetricsQuotesLatestResultsObject struct {
 	// StablecoinVolume24HReported The sum of rolling 24 hour reported volume for all stablecoins in USD.
 	StablecoinVolume24HReported *float64 `json:"stablecoin_volume_24h_reported,omitempty"`
 
+	// TodayChangePercent Percentage change in the number of tracked cryptocurrencies and DEX tokens from yesterday to today (UTC). `0.5` means 0.5%.
+	TodayChangePercent *float64 `json:"today_change_percent,omitempty"`
+
 	// TodayIncrementalCryptoNumber Number of new cryptocurrencies and DEX tokens tracked so far today (UTC).
 	TodayIncrementalCryptoNumber *int `json:"today_incremental_crypto_number,omitempty"`
 
@@ -8111,6 +7883,339 @@ type LeaderboardFilterDTO struct {
 
 // LeaderboardFilterDTOBoostType Boost filter type
 type LeaderboardFilterDTOBoostType string
+
+// LiquidationMapCryptocurrencyListResponseModel defines model for Liquidation_Map_Cryptocurrency_List_-_Response_Model.
+type LiquidationMapCryptocurrencyListResponseModel struct {
+	// Data Results of your query returned as an object.
+	Data LiquidationMapCryptocurrencyListResultsObject `json:"data"`
+
+	// Status Standardized status object for API calls.
+	Status *APIStatusObject `json:"status,omitempty"`
+}
+
+// LiquidationMapCryptocurrencyListResultsObject Results of your query returned as an object.
+type LiquidationMapCryptocurrencyListResultsObject struct {
+	// Cryptocurrencies One object per cryptocurrency, sorted by `cmc_rank`. Unranked coins come last, sorted by `crypto_id`.
+	Cryptocurrencies *[]LiquidationMapCryptocurrencyListResultsObject_Cryptocurrencies `json:"cryptocurrencies,omitempty"`
+
+	// HasMore `true` if more records exist beyond this page, else `false`.
+	HasMore *bool `json:"has_more,omitempty"`
+
+	// TotalSize Total number of matching cryptocurrencies across all pages.
+	TotalSize *int `json:"total_size,omitempty"`
+}
+
+// LiquidationMapCryptocurrencyListResultsObject_Cryptocurrencies_Methods defines model for LiquidationMapCryptocurrencyListResultsObject.Cryptocurrencies.Methods.
+type LiquidationMapCryptocurrencyListResultsObject_Cryptocurrencies_Methods struct {
+	// FirstHistoricalData Time of the coin's first snapshot with this method.
+	FirstHistoricalData *time.Time `json:"first_historical_data,omitempty"`
+
+	// Method Where the levels come from. `exact` is Hyperliquid.
+	Method *string `json:"method,omitempty"`
+
+	// NumMarketPairs Number of markets of the coin with this method.
+	NumMarketPairs *int `json:"num_market_pairs,omitempty"`
+}
+
+// LiquidationMapCryptocurrencyListResultsObject_Cryptocurrencies defines model for LiquidationMapCryptocurrencyListResultsObject.Cryptocurrencies.
+type LiquidationMapCryptocurrencyListResultsObject_Cryptocurrencies struct {
+	// CmcRank The coin's CoinMarketCap market-cap rank. `null` when the coin is unranked.
+	CmcRank *int `json:"cmc_rank,omitempty"`
+
+	// CryptoID CoinMarketCap cryptocurrency ID.
+	CryptoID *int `json:"crypto_id,omitempty"`
+
+	// CryptoName Cryptocurrency name.
+	CryptoName *string `json:"crypto_name,omitempty"`
+
+	// CryptoSlug Cryptocurrency slug.
+	CryptoSlug *string `json:"crypto_slug,omitempty"`
+
+	// FirstHistoricalData The earliest `first_historical_data` among the returned methods.
+	FirstHistoricalData *time.Time `json:"first_historical_data,omitempty"`
+
+	// Methods One entry per method the coin has.
+	Methods *[]LiquidationMapCryptocurrencyListResultsObject_Cryptocurrencies_Methods `json:"methods,omitempty"`
+
+	// NumMarketPairs Number of markets of the coin across the returned methods.
+	NumMarketPairs *int `json:"num_market_pairs,omitempty"`
+
+	// Symbol Cryptocurrency symbol.
+	Symbol *string `json:"symbol,omitempty"`
+}
+
+// LiquidationMapLatestResponseModel defines model for Liquidation_Map_Latest_-_Response_Model.
+type LiquidationMapLatestResponseModel struct {
+	// Data Results of your query returned as an object.
+	Data LiquidationMapLatestResultsObject `json:"data"`
+
+	// Status Standardized status object for API calls.
+	Status *APIStatusObject `json:"status,omitempty"`
+}
+
+// LiquidationMapLatestResultsObject Results of your query returned as an object.
+type LiquidationMapLatestResultsObject struct {
+	// AmountAboveRange Total value of the levels above `price_range_high`, long and short. `0` with `price_range_percent=all`.
+	AmountAboveRange *float64 `json:"amount_above_range,omitempty"`
+
+	// AmountAboveRangeBase The same total in the coin.
+	AmountAboveRangeBase *float64 `json:"amount_above_range_base,omitempty"`
+
+	// AmountBelowRange Total value of the levels below `price_range_low`, long and short. `0` with `price_range_percent=all`.
+	AmountBelowRange *float64 `json:"amount_below_range,omitempty"`
+
+	// AmountBelowRangeBase The same total in the coin.
+	AmountBelowRangeBase *float64 `json:"amount_below_range_base,omitempty"`
+
+	// CryptoID CoinMarketCap cryptocurrency ID.
+	CryptoID *int `json:"crypto_id,omitempty"`
+
+	// CryptoName Cryptocurrency name.
+	CryptoName *string `json:"crypto_name,omitempty"`
+
+	// CryptoSlug Cryptocurrency slug.
+	CryptoSlug *string `json:"crypto_slug,omitempty"`
+
+	// Currency The currency of every price and amount, except the `*_base` amounts, which are in the coin.
+	Currency *LiquidationMapLatestResultsObject_Currency `json:"currency,omitempty"`
+
+	// LastUpdated Time of the snapshot. `null` when there are no levels.
+	LastUpdated *time.Time `json:"last_updated,omitempty"`
+
+	// LongLevels Bands where long positions get liquidated, from the highest price down. Bands with no amount are left out.
+	LongLevels *[]LiquidationMapLevelObject `json:"long_levels,omitempty"`
+
+	// MarkPrice The price the levels are measured against. For one market it is the market's mark price, for several markets the CoinMarketCap price of the coin.
+	MarkPrice *float64 `json:"mark_price,omitempty"`
+
+	// MarketPair The market when you pass `market_id`, else `null`.
+	MarketPair *LiquidationMapLatestResultsObject_MarketPair `json:"market_pair,omitempty"`
+
+	// Method Where the levels come from. `exact` is Hyperliquid. `null` when there are no liquidation levels.
+	Method *string `json:"method,omitempty"`
+
+	// NumMarketPairs Number of markets added together. `1` with `market_id`, `0` when there are no levels.
+	NumMarketPairs *int `json:"num_market_pairs,omitempty"`
+
+	// PriceRangeHigh Upper end of the returned range. `null` with `price_range_percent=all`, or when there are no levels.
+	PriceRangeHigh *float64 `json:"price_range_high,omitempty"`
+
+	// PriceRangeLow Lower end of the returned range. `null` with `price_range_percent=all`, or when there are no levels.
+	PriceRangeLow *float64 `json:"price_range_low,omitempty"`
+
+	// ShortLevels Bands where short positions get liquidated, from the lowest price up. Bands with no amount are left out.
+	ShortLevels *[]LiquidationMapLevelObject `json:"short_levels,omitempty"`
+
+	// Symbol Cryptocurrency symbol.
+	Symbol *string `json:"symbol,omitempty"`
+}
+
+// LiquidationMapLatestResultsObject_Currency The currency of every price and amount, except the `*_base` amounts, which are in the coin.
+type LiquidationMapLatestResultsObject_Currency struct {
+	// CryptoID CoinMarketCap ID of the currency.
+	CryptoID *int `json:"crypto_id,omitempty"`
+
+	// Symbol Currency symbol.
+	Symbol *string `json:"symbol,omitempty"`
+}
+
+// LiquidationMapLatestResultsObjectMarketPairCategory Type of derivatives market.
+type LiquidationMapLatestResultsObjectMarketPairCategory string
+
+// LiquidationMapLatestResultsObject_MarketPair_Exchange The exchange the market trades on.
+type LiquidationMapLatestResultsObject_MarketPair_Exchange struct {
+	// ExchangeID CoinMarketCap exchange ID.
+	ExchangeID *int `json:"exchange_id,omitempty"`
+
+	// ExchangeName Exchange name.
+	ExchangeName *string `json:"exchange_name,omitempty"`
+
+	// ExchangeSlug Exchange slug.
+	ExchangeSlug *string `json:"exchange_slug,omitempty"`
+}
+
+// LiquidationMapLatestResultsObjectMarketPairMarketPairBaseCurrencyType Type of the currency.
+type LiquidationMapLatestResultsObjectMarketPairMarketPairBaseCurrencyType string
+
+// LiquidationMapLatestResultsObject_MarketPair_MarketPairBase The base currency of the market.
+type LiquidationMapLatestResultsObject_MarketPair_MarketPairBase struct {
+	// CurrencyID CoinMarketCap ID of the currency.
+	CurrencyID *int `json:"currency_id,omitempty"`
+
+	// CurrencySymbol CoinMarketCap symbol of the currency.
+	CurrencySymbol *string `json:"currency_symbol,omitempty"`
+
+	// CurrencyType Type of the currency.
+	CurrencyType *LiquidationMapLatestResultsObjectMarketPairMarketPairBaseCurrencyType `json:"currency_type,omitempty"`
+
+	// ExchangeSymbol Symbol of the currency on the exchange.
+	ExchangeSymbol *string `json:"exchange_symbol,omitempty"`
+}
+
+// LiquidationMapLatestResultsObjectMarketPairMarketPairQuoteCurrencyType Type of the currency.
+type LiquidationMapLatestResultsObjectMarketPairMarketPairQuoteCurrencyType string
+
+// LiquidationMapLatestResultsObject_MarketPair_MarketPairQuote The quote currency of the market.
+type LiquidationMapLatestResultsObject_MarketPair_MarketPairQuote struct {
+	// CurrencyID CoinMarketCap ID of the currency.
+	CurrencyID *int `json:"currency_id,omitempty"`
+
+	// CurrencySymbol CoinMarketCap symbol of the currency.
+	CurrencySymbol *string `json:"currency_symbol,omitempty"`
+
+	// CurrencyType Type of the currency.
+	CurrencyType *LiquidationMapLatestResultsObjectMarketPairMarketPairQuoteCurrencyType `json:"currency_type,omitempty"`
+
+	// ExchangeSymbol Symbol of the currency on the exchange.
+	ExchangeSymbol *string `json:"exchange_symbol,omitempty"`
+}
+
+// LiquidationMapLatestResultsObject_MarketPair The market when you pass `market_id`, else `null`.
+type LiquidationMapLatestResultsObject_MarketPair struct {
+	// Category Type of derivatives market.
+	Category *LiquidationMapLatestResultsObjectMarketPairCategory `json:"category,omitempty"`
+
+	// Exchange The exchange the market trades on.
+	Exchange *LiquidationMapLatestResultsObject_MarketPair_Exchange `json:"exchange,omitempty"`
+
+	// MarketID CoinMarketCap market ID.
+	MarketID *int `json:"market_id,omitempty"`
+
+	// MarketPair Name of the market pair.
+	MarketPair *string `json:"market_pair,omitempty"`
+
+	// MarketPairBase The base currency of the market.
+	MarketPairBase *LiquidationMapLatestResultsObject_MarketPair_MarketPairBase `json:"market_pair_base,omitempty"`
+
+	// MarketPairQuote The quote currency of the market.
+	MarketPairQuote *LiquidationMapLatestResultsObject_MarketPair_MarketPairQuote `json:"market_pair_quote,omitempty"`
+}
+
+// LiquidationMapLevelObject The liquidation level of one price band.
+type LiquidationMapLevelObject struct {
+	// Amount Value of the positions that would be liquidated in this band, in `currency`.
+	Amount *float64 `json:"amount,omitempty"`
+
+	// AmountBase Size of those positions in the coin.
+	AmountBase *float64 `json:"amount_base,omitempty"`
+
+	// CumulativeAmount Sum of `amount` from the first band of the list through this one.
+	CumulativeAmount *float64 `json:"cumulative_amount,omitempty"`
+
+	// CumulativeAmountBase Sum of `amount_base` from the first band of the list through this one.
+	CumulativeAmountBase *float64 `json:"cumulative_amount_base,omitempty"`
+
+	// Leverage Leverage at which a position opened now would be liquidated in this band, rounded down. `null` when the band is on the other side of `mark_price`.
+	Leverage *int `json:"leverage,omitempty"`
+
+	// LeverageBand The range `leverage` falls in: `1x-4x`, `5x-9x`, `10x-24x`, `25x-49x`, `50x-99x`, `100x-124x` or `125x+`. `null` when `leverage` is `null`.
+	LeverageBand *string `json:"leverage_band,omitempty"`
+
+	// PriceHigh Upper edge of the band, not included.
+	PriceHigh *float64 `json:"price_high,omitempty"`
+
+	// PriceLow Lower edge of the band, included.
+	PriceLow *float64 `json:"price_low,omitempty"`
+}
+
+// LiquidationMapMarketPairsListResponseModel defines model for Liquidation_Map_Market_Pairs_List_-_Response_Model.
+type LiquidationMapMarketPairsListResponseModel struct {
+	// Data Results of your query returned as an object.
+	Data LiquidationMapMarketPairsListResultsObject `json:"data"`
+
+	// Status Standardized status object for API calls.
+	Status *APIStatusObject `json:"status,omitempty"`
+}
+
+// LiquidationMapMarketPairsListResultsObject Results of your query returned as an object.
+type LiquidationMapMarketPairsListResultsObject struct {
+	// HasMore `true` if more records exist beyond this page, else `false`.
+	HasMore *bool `json:"has_more,omitempty"`
+
+	// MarketPairs One object per market.
+	MarketPairs *[]LiquidationMapMarketPairsListResultsObject_MarketPairs `json:"market_pairs,omitempty"`
+
+	// TotalSize Total number of matching markets across all pages.
+	TotalSize *int `json:"total_size,omitempty"`
+}
+
+// LiquidationMapMarketPairsListResultsObjectMarketPairsCategory Type of derivatives market.
+type LiquidationMapMarketPairsListResultsObjectMarketPairsCategory string
+
+// LiquidationMapMarketPairsListResultsObject_MarketPairs_Exchange The exchange the market trades on.
+type LiquidationMapMarketPairsListResultsObject_MarketPairs_Exchange struct {
+	// ExchangeID CoinMarketCap exchange ID.
+	ExchangeID *int `json:"exchange_id,omitempty"`
+
+	// ExchangeName Exchange name.
+	ExchangeName *string `json:"exchange_name,omitempty"`
+
+	// ExchangeSlug Exchange slug.
+	ExchangeSlug *string `json:"exchange_slug,omitempty"`
+}
+
+// LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairBaseCurrencyType Type of the currency.
+type LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairBaseCurrencyType string
+
+// LiquidationMapMarketPairsListResultsObject_MarketPairs_MarketPairBase The base currency of the market.
+type LiquidationMapMarketPairsListResultsObject_MarketPairs_MarketPairBase struct {
+	// CurrencyID CoinMarketCap ID of the currency.
+	CurrencyID *int `json:"currency_id,omitempty"`
+
+	// CurrencySymbol CoinMarketCap symbol of the currency.
+	CurrencySymbol *string `json:"currency_symbol,omitempty"`
+
+	// CurrencyType Type of the currency.
+	CurrencyType *LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairBaseCurrencyType `json:"currency_type,omitempty"`
+
+	// ExchangeSymbol Symbol of the currency on the exchange.
+	ExchangeSymbol *string `json:"exchange_symbol,omitempty"`
+}
+
+// LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairQuoteCurrencyType Type of the currency.
+type LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairQuoteCurrencyType string
+
+// LiquidationMapMarketPairsListResultsObject_MarketPairs_MarketPairQuote The quote currency of the market.
+type LiquidationMapMarketPairsListResultsObject_MarketPairs_MarketPairQuote struct {
+	// CurrencyID CoinMarketCap ID of the currency.
+	CurrencyID *int `json:"currency_id,omitempty"`
+
+	// CurrencySymbol CoinMarketCap symbol of the currency.
+	CurrencySymbol *string `json:"currency_symbol,omitempty"`
+
+	// CurrencyType Type of the currency.
+	CurrencyType *LiquidationMapMarketPairsListResultsObjectMarketPairsMarketPairQuoteCurrencyType `json:"currency_type,omitempty"`
+
+	// ExchangeSymbol Symbol of the currency on the exchange.
+	ExchangeSymbol *string `json:"exchange_symbol,omitempty"`
+}
+
+// LiquidationMapMarketPairsListResultsObject_MarketPairs defines model for LiquidationMapMarketPairsListResultsObject.MarketPairs.
+type LiquidationMapMarketPairsListResultsObject_MarketPairs struct {
+	// Category Type of derivatives market.
+	Category *LiquidationMapMarketPairsListResultsObjectMarketPairsCategory `json:"category,omitempty"`
+
+	// Exchange The exchange the market trades on.
+	Exchange *LiquidationMapMarketPairsListResultsObject_MarketPairs_Exchange `json:"exchange,omitempty"`
+
+	// FirstHistoricalData Time of the market's first snapshot.
+	FirstHistoricalData *time.Time `json:"first_historical_data,omitempty"`
+
+	// MarketID CoinMarketCap market ID.
+	MarketID *int `json:"market_id,omitempty"`
+
+	// MarketPair Name of the market pair.
+	MarketPair *string `json:"market_pair,omitempty"`
+
+	// MarketPairBase The base currency of the market.
+	MarketPairBase *LiquidationMapMarketPairsListResultsObject_MarketPairs_MarketPairBase `json:"market_pair_base,omitempty"`
+
+	// MarketPairQuote The quote currency of the market.
+	MarketPairQuote *LiquidationMapMarketPairsListResultsObject_MarketPairs_MarketPairQuote `json:"market_pair_quote,omitempty"`
+
+	// Method Where the levels come from. `exact` is Hyperliquid.
+	Method *string `json:"method,omitempty"`
+}
 
 // LiquidationsByCryptocurrencyResponseModel defines model for Liquidations_By_Cryptocurrency_-_Response_Model.
 type LiquidationsByCryptocurrencyResponseModel struct {
@@ -8640,42 +8745,6 @@ type Model4 struct {
 	PostID       *string     `json:"post_id,omitempty"`
 	PostTime     *string     `json:"post_time,omitempty"`
 	TextContent  *string     `json:"text_content,omitempty"`
-}
-
-// NetworkInfoDTO defines model for NetworkInfoDTO.
-type NetworkInfoDTO struct {
-	// AlternativeName The alternate name for this network.
-	AlternativeName *string `json:"alternativeName,omitempty"`
-
-	// CryptocurrencyID The unique CoinMarketCap identifier for the cryptocurrency associated with this network.
-	CryptocurrencyID *string `json:"cryptocurrencyId,omitempty"`
-
-	// CryptocurrencySlug The slug(URL-friendly name) for the associated cryptocurrency
-	CryptocurrencySlug *string `json:"cryptocurrencySlug,omitempty"`
-
-	// ID The unique CoinMarketCap ID for this network.
-	ID *int32 `json:"id,omitempty"`
-
-	// Name The name of this network.
-	Name *string `json:"name,omitempty"`
-
-	// NetworkSlug The slug of the network the spot pair is on.
-	NetworkSlug *string `json:"network_slug,omitempty"`
-
-	// PoolExplorerURL The URL for exploring liquidity pools on this network.
-	PoolExplorerURL *string `json:"poolExplorerUrl,omitempty"`
-
-	// TokenExplorerURL The URL for exploring tokens on this network.
-	TokenExplorerURL *string `json:"tokenExplorerUrl,omitempty"`
-
-	// TransactionHashURL The URL for exploring transaction hashes on this network.
-	TransactionHashURL *string `json:"transactionHashUrl,omitempty"`
-
-	// WrappedTokenID The unique identifier for the wrapped token on this network.
-	WrappedTokenID *string `json:"wrappedTokenId,omitempty"`
-
-	// WrappedTokenSlug The slug(URL-friendly name) for the wrapped token on this network.
-	WrappedTokenSlug *string `json:"wrappedTokenSlug,omitempty"`
 }
 
 // NewTokenLeaderBoardResponseDTO NewTokenLeaderboard response object
@@ -10233,6 +10302,138 @@ type TokenUnlockAllocationsResultsObject_Cryptocurrencies struct {
 	Symbol *string `json:"symbol,omitempty"`
 }
 
+// TokenUnlockEventsResponseModel defines model for Token_Unlock_Events_-_Response_Model.
+type TokenUnlockEventsResponseModel struct {
+	// Data Results of your query returned as an object.
+	Data TokenUnlockEventsResultsObject `json:"data"`
+
+	// Status Standardized status object for API calls.
+	Status *APIStatusObject `json:"status,omitempty"`
+}
+
+// TokenUnlockEventsResultsObject Results of your query returned as an object.
+type TokenUnlockEventsResultsObject struct {
+	// CryptoID CoinMarketCap cryptocurrency ID.
+	CryptoID *int `json:"crypto_id,omitempty"`
+
+	// Events One object per unlock date, ordered as `type` describes. Empty when the coin has no events of this type.
+	Events *[]TokenUnlockEventsResultsObject_Events `json:"events,omitempty"`
+
+	// HasMore `true` if more events exist beyond this page, else `false`.
+	HasMore *bool `json:"has_more,omitempty"`
+
+	// Name Cryptocurrency name.
+	Name *string `json:"name,omitempty"`
+
+	// Slug Cryptocurrency slug.
+	Slug *string `json:"slug,omitempty"`
+
+	// Symbol Cryptocurrency symbol.
+	Symbol *string `json:"symbol,omitempty"`
+
+	// TotalSize Total number of events of this type across all pages.
+	TotalSize *int `json:"total_size,omitempty"`
+}
+
+// TokenUnlockEventsResultsObject_Events_Allocations defines model for TokenUnlockEventsResultsObject.Events.Allocations.
+type TokenUnlockEventsResultsObject_Events_Allocations struct {
+	// AllocationName The project's own label for the allocation, for example `Investors` or `Team`. Names are not normalised across projects.
+	AllocationName *string `json:"allocation_name,omitempty"`
+
+	// Amount Tokens released to this allocation.
+	Amount *float64 `json:"amount,omitempty"`
+
+	// VestingType How the allocation is released, for example `linear` or `cliff`.
+	VestingType *string `json:"vesting_type,omitempty"`
+}
+
+// TokenUnlockEventsResultsObject_Events_Quotes defines model for TokenUnlockEventsResultsObject.Events.Quotes.
+type TokenUnlockEventsResultsObject_Events_Quotes struct {
+	// CryptoID CoinMarketCap ID of the convert currency.
+	CryptoID *int `json:"crypto_id,omitempty"`
+
+	// LastUpdated Time of the price used. `null` when `value` is `null`.
+	LastUpdated *time.Time `json:"last_updated,omitempty"`
+
+	// Symbol Symbol of the convert currency.
+	Symbol *string `json:"symbol,omitempty"`
+
+	// Value `amount` × price: the current price for upcoming events, the price at or just before the unlock for past ones. `null` when there is no price for that time.
+	Value *float64 `json:"value,omitempty"`
+}
+
+// TokenUnlockEventsResultsObject_Events One unlock event.
+type TokenUnlockEventsResultsObject_Events struct {
+	// Allocations How the unlock splits between the coin's allocations.
+	Allocations *[]TokenUnlockEventsResultsObject_Events_Allocations `json:"allocations,omitempty"`
+
+	// Amount Tokens released.
+	Amount *float64 `json:"amount,omitempty"`
+
+	// AmountPercentage `amount` as percentage points of the coin's supply base (`1.1458` means 1.1458%), the same base as in [/v5/cryptocurrency/token-unlocks/list](/pro-api-reference/cryptocurrency#token-unlocks-list).
+	AmountPercentage *float64 `json:"amount_percentage,omitempty"`
+
+	// Date Time of the unlock.
+	Date *time.Time `json:"date,omitempty"`
+
+	// IsSmallUnlock `true` when CoinMarketCap counts this unlock as small, the same rule as the website's **Small Unlocks** toggle. Can only be `true` with `include_small_unlocks=true`.
+	IsSmallUnlock *bool `json:"is_small_unlock,omitempty"`
+
+	// Quotes Value of the unlock, one entry per convert currency.
+	Quotes *[]TokenUnlockEventsResultsObject_Events_Quotes `json:"quotes,omitempty"`
+}
+
+// TokenUnlockScheduleResponseModel defines model for Token_Unlock_Schedule_-_Response_Model.
+type TokenUnlockScheduleResponseModel struct {
+	// Data Results of your query returned as an object.
+	Data TokenUnlockScheduleResultsObject `json:"data"`
+
+	// Status Standardized status object for API calls.
+	Status *APIStatusObject `json:"status,omitempty"`
+}
+
+// TokenUnlockScheduleResultsObject Results of your query returned as an object.
+type TokenUnlockScheduleResultsObject struct {
+	// AllocationNames The coin's allocations, in the order used in every point.
+	AllocationNames *[]string `json:"allocation_names,omitempty"`
+
+	// CryptoID CoinMarketCap cryptocurrency ID.
+	CryptoID *int `json:"crypto_id,omitempty"`
+
+	// Name Cryptocurrency name.
+	Name *string `json:"name,omitempty"`
+
+	// Points One object per interval, oldest first. Empty when the range is outside the schedule.
+	Points *[]TokenUnlockScheduleResultsObject_Points `json:"points,omitempty"`
+
+	// Slug Cryptocurrency slug.
+	Slug *string `json:"slug,omitempty"`
+
+	// Symbol Cryptocurrency symbol.
+	Symbol *string `json:"symbol,omitempty"`
+}
+
+// TokenUnlockScheduleResultsObject_Points_Allocations defines model for TokenUnlockScheduleResultsObject.Points.Allocations.
+type TokenUnlockScheduleResultsObject_Points_Allocations struct {
+	// AllocationName The project's own label for the allocation.
+	AllocationName *string `json:"allocation_name,omitempty"`
+
+	// UnlockedAmount Tokens of this allocation unlocked up to this time. `0` before its first unlock.
+	UnlockedAmount *float64 `json:"unlocked_amount,omitempty"`
+}
+
+// TokenUnlockScheduleResultsObject_Points defines model for TokenUnlockScheduleResultsObject.Points.
+type TokenUnlockScheduleResultsObject_Points struct {
+	// Allocations One entry per allocation, in the order of `allocation_names`.
+	Allocations *[]TokenUnlockScheduleResultsObject_Points_Allocations `json:"allocations,omitempty"`
+
+	// Date Time of the point, at 00:00 UTC.
+	Date *time.Time `json:"date,omitempty"`
+
+	// UnlockedAmount Total tokens unlocked up to this time, across all allocations.
+	UnlockedAmount *float64 `json:"unlocked_amount,omitempty"`
+}
+
 // TokenUnlocksCryptocurrencyObject One cryptocurrency's token unlock state.
 type TokenUnlocksCryptocurrencyObject struct {
 	// CirculatingSupply Circulating supply verified by CoinMarketCap.
@@ -10384,6 +10585,21 @@ type TokenUnlocksListResultsObject struct {
 
 	// TotalSize Total number of matching cryptocurrencies across all pages.
 	TotalSize *int `json:"total_size,omitempty"`
+}
+
+// ToolsPostmanCollectionObject A Postman collection (format v2.1). Import it into Postman as it is.
+type ToolsPostmanCollectionObject struct {
+	// Auth Sends your key in the `X-CMC_PRO_API_KEY` header of every request.
+	Auth *map[string]interface{} `json:"auth,omitempty"`
+
+	// Info Name, description and format version of the collection.
+	Info *map[string]interface{} `json:"info,omitempty"`
+
+	// Item Folders of requests, one per API category.
+	Item *[]map[string]interface{} `json:"item,omitempty"`
+
+	// Variable Collection variables: `baseUrl` and `API_KEY`.
+	Variable *[]map[string]interface{} `json:"variable,omitempty"`
 }
 
 // ToolsPriceConversionQuoteObject A quote object for each conversion requested. The map key being the id/symbol used in the request.
@@ -10796,57 +11012,9 @@ type V3CryptocurrencyQuotesLatestResponseModel struct {
 	Status *APIStatusObject `json:"status,omitempty"`
 }
 
-// V4DEXListingsInfoResponseModel defines model for V4_DEX_Listings_Info_-_Response_Model.
-type V4DEXListingsInfoResponseModel struct {
-	Data []DexCommonInfoDTO `json:"data"`
-
-	// Status Standardized status object for API calls.
-	Status *APIStatusObject `json:"status,omitempty"`
-}
-
-// V4DEXListingsQuotesResponseModel defines model for V4_DEX_Listings_Quotes_-_Response_Model.
-type V4DEXListingsQuotesResponseModel struct {
-	Data []DexInfoDTO `json:"data"`
-
-	// Status Standardized status object for API calls.
-	Status *APIStatusObject `json:"status,omitempty"`
-}
-
-// V4DEXNetworksListResponseModel defines model for V4_DEX_Networks_List_-_Response_Model.
-type V4DEXNetworksListResponseModel struct {
-	Data []NetworkInfoDTO `json:"data"`
-
-	// Status Standardized status object for API calls.
-	Status *APIStatusObject `json:"status,omitempty"`
-}
-
-// V4DEXPairsOhlcvHistoricalResponseModel defines model for V4_DEX_Pairs_Ohlcv_Historical_-_Response_Model.
-type V4DEXPairsOhlcvHistoricalResponseModel struct {
-	Data []DexPairsOhlcvHistoricalDTO `json:"data"`
-
-	// Status Standardized status object for API calls.
-	Status *APIStatusObject `json:"status,omitempty"`
-}
-
-// V4DEXPairsOhlcvLatestResponseModel defines model for V4_DEX_Pairs_Ohlcv_Latest_-_Response_Model.
-type V4DEXPairsOhlcvLatestResponseModel struct {
-	Data []DexPairsOhlcvDTO `json:"data"`
-
-	// Status Standardized status object for API calls.
-	Status *APIStatusObject `json:"status,omitempty"`
-}
-
 // V4DEXPairsQuotesLatestResponseModel defines model for V4_DEX_Pairs_Quotes_Latest_-_Response_Model.
 type V4DEXPairsQuotesLatestResponseModel struct {
 	Data []DexParisQuotesDTO `json:"data"`
-
-	// Status Standardized status object for API calls.
-	Status *APIStatusObject `json:"status,omitempty"`
-}
-
-// V4DEXPairsTradeLatestResponseModel defines model for V4_DEX_Pairs_Trade_Latest_-_Response_Model.
-type V4DEXPairsTradeLatestResponseModel struct {
-	Data []DexPairsTradeDTO `json:"data"`
 
 	// Status Standardized status object for API calls.
 	Status *APIStatusObject `json:"status,omitempty"`
@@ -10908,11 +11076,8 @@ type Coin struct {
 // Currencies defines model for currencies.
 type Currencies = []Model3
 
-// CurrentDay Usage stats around the daily API credit limit.
+// CurrentDay Credits used in the current day. There is no daily credit limit.
 type CurrentDay struct {
-	// CreditsLeft The number of remaining API credits that can be used during the current daily period before receiving a HTTP 429 rate limit error. This limit resets at the end of each daily period.
-	CreditsLeft *float64 `json:"credits_left,omitempty"`
-
 	// CreditsUsed The number of API credits used during the current daily period.
 	CreditsUsed float64 `json:"credits_used"`
 }
@@ -10959,7 +11124,7 @@ type Owner struct {
 // Photos defines model for photos.
 type Photos = []string
 
-// Plan Object containing rate limit and daily/monthly credit limit details for your API Key.
+// Plan Object containing rate limit and monthly credit limit details for your API Key.
 type Plan struct {
 	// CreditLimitMonthly The number of API credits that can be used each monthly period before receiving a HTTP 429 rate limit error. This limit is based on the API plan tier.
 	CreditLimitMonthly float64 `json:"credit_limit_monthly"`
@@ -10988,8 +11153,8 @@ type PlatformSchema2 struct {
 	// Symbol The ticker symbol for the parent platform cryptocurrency.
 	Symbol string `json:"symbol"`
 
-	// TokenAddress The token address on the parent platform cryptocurrency.
-	TokenAddress string `json:"token_address"`
+	// TokenAddress The token address on the parent platform cryptocurrency. Not returned when the coin has no token address on this platform, for example for Bitcoin.
+	TokenAddress *string `json:"token_address,omitempty"`
 }
 
 // Reddit Array of Reddit community page URLs.
@@ -11117,7 +11282,7 @@ type Twitter1 = []string
 
 // Usage Object containing live usage details about your API Key.
 type Usage struct {
-	// CurrentDay Usage stats around the daily API credit limit.
+	// CurrentDay Credits used in the current day. There is no daily credit limit.
 	CurrentDay CurrentDay `json:"current_day"`
 
 	// CurrentMinute Usage stats around the minute based rate limit.
@@ -12606,7 +12771,7 @@ type GetV2SimplePriceParams struct {
 	// Symbol Alternatively pass comma-separated cryptocurrency symbols. Example: `BTC,ETH`. When a symbol matches multiple assets the highest-market-cap match is returned; use `id` to disambiguate.
 	Symbol *string `form:"symbol,omitempty" json:"symbol,omitempty"`
 
-	// Convert Optionally calculate price in up to 120 fiat or cryptocurrency conversions at once by passing a comma-separated list of symbols. Each conversion beyond the first costs 1 additional call credit and is returned as its own entry in `quotes[]`. Cannot be used with `convert_id`.
+	// Convert Optionally calculate price in up to 120 fiat or cryptocurrency conversions at once by passing a comma-separated list of symbols. Each conversion beyond the first costs 1 additional call credit and is returned as its own entry in `quotes[]`. Cannot be used with `convert_id`. Defaults to USD when both are omitted.
 	Convert *string `form:"convert,omitempty" json:"convert,omitempty"`
 
 	// ConvertID Same as `convert`, but by CoinMarketCap currency ID instead of symbol. Example: `convert_id=2781`. Cannot be used with `convert`.
@@ -12822,154 +12987,6 @@ type GetV3IndexCMC20HistoricalParams struct {
 	Interval *string `form:"interval,omitempty" json:"interval,omitempty"`
 }
 
-// GetListingsInfoParams defines parameters for GetListingsInfo.
-type GetListingsInfoParams struct {
-	// ID One or more comma-separated CoinMarketCap cryptocurrency exchange ids.
-	ID *string `form:"id,omitempty" json:"id,omitempty"`
-
-	// Aux Default:`""`
-	// Valid values: `"urls"` `"logo"` `"description"` `"date_launched"` `"notice"`
-	// Optionally specify a comma-separated list of supplemental data fields to return.
-	Aux *string `form:"aux,omitempty" json:"aux,omitempty"`
-}
-
-// GetLatestListingsParams defines parameters for GetLatestListings.
-type GetLatestListingsParams struct {
-	// Start Optionally offset the start (1-based index) of the paginated list of items to return.
-	Start *string `form:"start,omitempty" json:"start,omitempty"`
-
-	// Limit Optionally specify the number of results to return. Use this parameter and the
-	// "start" parameter to determine your own pagination size.
-	Limit *string `form:"limit,omitempty" json:"limit,omitempty"`
-
-	// Sort Default:`"volume_24h"`
-	// Valid values: `"name"` `"volume_24h"` `"market_share"` `"num_markets"`
-	// What field to sort the list of exchanges by.
-	Sort *string `form:"sort,omitempty" json:"sort,omitempty"`
-
-	// SortDir Default:`"desc"`
-	// Valid values: `"desc"` `"asc"`
-	// The direction in which to order exchanges against the specified sort.
-	SortDir *string `form:"sort_dir,omitempty" json:"sort_dir,omitempty"`
-
-	// Type Default:`"all"`
-	// Valid values: `"all"` `"orderbook"` `"swap"` `"aggregator"`
-	// The category for this exchange.
-	Type *string `form:"type,omitempty" json:"type,omitempty"`
-
-	// Aux Default:`""`
-	// Valid values: `"date_launched"`
-	// Optionally specify a comma-separated list of supplemental data fields to return.
-	Aux *string `form:"aux,omitempty" json:"aux,omitempty"`
-
-	// ConvertID Optionally calculate market quotes in up to 30 currencies at once by passing a comma-separated list of cryptocurrency
-	// or fiat currency IDs. Each additional convert option beyond the first requires an additional call credit. A list of
-	// supported fiat options can be found in our API document. Each conversion is returned in its own "quote" object.
-	ConvertID *string `form:"convert_id,omitempty" json:"convert_id,omitempty"`
-}
-
-// GetNetworksParams defines parameters for GetNetworks.
-type GetNetworksParams struct {
-	// Start Optionally offset the start (1-based index) of the paginated list of items to return.
-	Start *string `form:"start,omitempty" json:"start,omitempty"`
-
-	// Limit Optionally specify the number of results to return. Use this parameter and the
-	// "start" parameter to determine your own pagination size.
-	Limit *string `form:"limit,omitempty" json:"limit,omitempty"`
-
-	// Sort Default:`"id"`
-	// Valid values: `"id"` `"name"`
-	// What field to sort the list of networks by.
-	Sort *string `form:"sort,omitempty" json:"sort,omitempty"`
-
-	// SortDir Default:`"desc"`
-	// Valid values: `"desc"` `"asc"`
-	// The direction in which to order networks against the specified sort.
-	SortDir *string `form:"sort_dir,omitempty" json:"sort_dir,omitempty"`
-
-	// Aux Default:`""`
-	// Valid values: `"alternativeName"` `"cryptocurrencyId"` `"cryptocurrenySlug"` `"wrappedTokenId"` `"wrappedTokenSlug"` `"tokenExplorerUrl"` `"poolExplorerUrl"` `"transactionHashUrl"`
-	// Optionally specify a comma-separated list of supplemental data fields to return.
-	Aux *string `form:"aux,omitempty" json:"aux,omitempty"`
-}
-
-// GetPairsHistoricalOHLCVParams defines parameters for GetPairsHistoricalOHLCV.
-type GetPairsHistoricalOHLCVParams struct {
-	// ContractAddress One contract address. Example:"0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640".
-	// If network/dex/base asset/quote asset information is passed, contract address cannot be passed.
-	// Note: contract_address is case sensitive for all non-EVM chains and not case sensitive for all EVM chains. EVM chains contract address addresses begin with 0x, and are followed by 40 alphanumeric characters(numerals and letters)
-	ContractAddress *string `form:"contract_address,omitempty" json:"contract_address,omitempty"`
-
-	// NetworkID One or more CoinMarketCap cryptocurrency network ids
-	NetworkID *string `form:"network_id,omitempty" json:"network_id,omitempty"`
-
-	// NetworkSlug Alternatively, one network names in URL friendly shorthand "slug" format (all lowercase, spaces replaced with hyphens).
-	NetworkSlug *string `form:"network_slug,omitempty" json:"network_slug,omitempty"`
-
-	// TimePeriod Default:`"daily"`
-	// Valid values: `"daily"` `"hourly"` `"1m"` `"5m"` `"15m"` `"4h"`
-	// Time period to return OHLCV data for. If hourly, the open will be 01:00 and the close will be 01:59. If daily, the open will be 00:00:00 for the day and close will be 23:59:99 for the same day. See the main endpoint description for details.
-	TimePeriod *string `form:"time_period,omitempty" json:"time_period,omitempty"`
-
-	// TimeStart Timestamp (Unix or ISO 8601) to start returning OHLCV time periods for. Only the date portion of the timestamp
-	// is used for daily OHLCV so it's recommended to send an ISO date format like "2018-09-19" without time.
-	TimeStart *string `form:"time_start,omitempty" json:"time_start,omitempty"`
-
-	// TimeEnd Timestamp (Unix or ISO 8601) to stop returning OHLCV time periods for (inclusive). Optional, if not passed we'll default
-	// to the current time. Only the date portion of the timestamp is used for daily OHLCV so it's recommended to send an
-	// ISO date format like "2018-09-19" without time.
-	TimeEnd *string `form:"time_end,omitempty" json:"time_end,omitempty"`
-
-	// Count Optionally limit the number of time periods to return results for. The default is 10 items. The current query
-	// limit is 500 items.
-	Count *string `form:"count,omitempty" json:"count,omitempty"`
-
-	// Interval Default:`"daily"`
-	// Valid values: `"1m"` `"5m"` `"15m"` `"30m"` `"1h"` `"4h"` `"8h"` `"12h"` `"daily"` `"weekly"` `"monthly"`
-	// Optionally adjust the interval that "time_period" is sampled. For example with interval=monthly&time_period=daily you will see a daily OHLCV record for January, February, March and so on. See main endpoint description for available options.
-	Interval *string `form:"interval,omitempty" json:"interval,omitempty"`
-
-	// Aux Default:`""`
-	// Valid values: `"pool_created"` `"percent_pooled_base_asset"` `"num_transactions_24h"` `"pool_base_asset"` `"pool_quote_asset"` `"24h_volume_quote_asset"` `"total_supply_quote_asset"` `"total_supply_base_asset"` `"holders"` `"buy_tax"` `"sell_tax"` `"security_scan"` `"24h_no_of_buys"` `"24h_no_of_sells"` `"24h_buy_volume"` `"24h_sell_volume"`
-	// Optionally specify a comma-separated list of supplemental data fields to return.
-	Aux *string `form:"aux,omitempty" json:"aux,omitempty"`
-
-	// ConvertID Optionally calculate market quotes by CoinMarketCap ID instead of symbol. This option is identical to convert outside of ID format. Ex: convert_id=1,2781 would replace convert=BTC,USD in your query. This parameter cannot be used when convert is used.
-	ConvertID *string `form:"convert_id,omitempty" json:"convert_id,omitempty"`
-
-	// SkipInvalid Pass true to relax request validation rules. When requesting records on multiple spot pairs an error is returned if no match is found for 1 or more requested spot pairs. If set to true, invalid lookups will be skipped allowing valid spot pairs to still be returned.
-	SkipInvalid *string `form:"skip_invalid,omitempty" json:"skip_invalid,omitempty"`
-
-	// ReverseOrder Pass true to invert the order of a spot pair. For example, a trading pair is set up as Token B/Token A in the contract and is commonly referred to as Token A/Token B. Using reverse_order would change the order to reflect the true Token B/Token A pairing as it exists in the pool.
-	ReverseOrder *string `form:"reverse_order,omitempty" json:"reverse_order,omitempty"`
-}
-
-// GetPairsLatestOHLCVParams defines parameters for GetPairsLatestOHLCV.
-type GetPairsLatestOHLCVParams struct {
-	// ContractAddress One or more comma-separated contract addresses.
-	ContractAddress *string `form:"contract_address,omitempty" json:"contract_address,omitempty"`
-
-	// NetworkID One or more CoinMarketCap cryptocurrency network ids
-	NetworkID *string `form:"network_id,omitempty" json:"network_id,omitempty"`
-
-	// NetworkSlug Alternatively, one network names in URL friendly shorthand "slug" format (all lowercase, spaces replaced with hyphens).
-	NetworkSlug *string `form:"network_slug,omitempty" json:"network_slug,omitempty"`
-
-	// Aux Default:`""`
-	// Valid values: `"pool_created"` `"percent_pooled_base_asset"` `"num_transactions_24h"` `"pool_base_asset"` `"pool_quote_asset"` `"24h_volume_quote_asset"` `"total_supply_quote_asset"` `"total_supply_base_asset"` `"holders"` `"buy_tax"` `"sell_tax"` `"security_scan"` `"24h_no_of_buys"` `"24h_no_of_sells"` `"24h_buy_volume"` `"24h_sell_volume"`
-	// Optionally specify a comma-separated list of supplemental data fields to return.
-	Aux *string `form:"aux,omitempty" json:"aux,omitempty"`
-
-	// ConvertID Optionally calculate market quotes by CoinMarketCap ID instead of symbol. This option is identical to convert outside of ID format. Ex: convert_id=1,2781 would replace convert=BTC,USD in your query. This parameter cannot be used when convert is used.
-	ConvertID *string `form:"convert_id,omitempty" json:"convert_id,omitempty"`
-
-	// SkipInvalid Pass true to relax request validation rules. When requesting records on multiple spot pairs an error is returned if no match is found for 1 or more requested spot pairs. If set to true, invalid lookups will be skipped allowing valid spot pairs to still be returned.
-	SkipInvalid *string `form:"skip_invalid,omitempty" json:"skip_invalid,omitempty"`
-
-	// ReverseOrder Pass true to invert the order of a spot pair. For example, a trading pair is set up as Token B/Token A in the contract and is commonly referred to as Token A/Token B. Using reverse_order would change the order to reflect the true Token B/Token A pairing as it exists in the pool.
-	ReverseOrder *string `form:"reverse_order,omitempty" json:"reverse_order,omitempty"`
-}
-
 // GetLatestPairsQuotesParams defines parameters for GetLatestPairsQuotes.
 type GetLatestPairsQuotesParams struct {
 	// ContractAddress One or more comma-separated contract addresses.
@@ -12993,39 +13010,6 @@ type GetLatestPairsQuotesParams struct {
 	SkipInvalid *string `form:"skip_invalid,omitempty" json:"skip_invalid,omitempty"`
 
 	// ReverseOrder Pass true to invert the order of a spot pair. For example, a trading pair is set up as Token B/Token A in the contract and is commonly referred to as Token A/Token B. Using reverse_order would change the order to reflect the true Token B/Token A pairing as it exists in the pool.
-	ReverseOrder *string `form:"reverse_order,omitempty" json:"reverse_order,omitempty"`
-}
-
-// GetPairsLatestTradeParams defines parameters for GetPairsLatestTrade.
-type GetPairsLatestTradeParams struct {
-	// ContractAddress One or more comma-separated contract addresses.
-	ContractAddress *string `form:"contract_address,omitempty" json:"contract_address,omitempty"`
-
-	// NetworkID One CoinMarketCap cryptocurrency network id.
-	NetworkID *string `form:"network_id,omitempty" json:"network_id,omitempty"`
-
-	// NetworkSlug Alternatively, one network names in URL friendly shorthand "slug"
-	// format (all lowercase, spaces replaced with hyphens).
-	NetworkSlug *string `form:"network_slug,omitempty" json:"network_slug,omitempty"`
-
-	// Aux Default:`""`
-	// Valid values: `"transaction_hash"` `"blockchain_explorer_link"`
-	// Optionally specify a comma-separated list of supplemental data fields to return.
-	Aux *string `form:"aux,omitempty" json:"aux,omitempty"`
-
-	// ConvertID Optionally calculate market quotes in up to 30 currencies at once by passing a comma-separated list of cryptocurrency
-	// or fiat currency IDs. Each additional convert option beyond the first requires an additional call credit. A list of supported fiat options can be found in our API document. Each conversion is returned in its
-	// own "trade" object.
-	ConvertID *string `form:"convert_id,omitempty" json:"convert_id,omitempty"`
-
-	// SkipInvalid Pass true to relax request validation rules. When requesting records on multiple spot pairs an error is returned
-	// if no match is found for 1 or more requested spot pairs. If set to true, invalid lookups will be skipped allowing valid
-	// spot pairs to still be returned.
-	SkipInvalid *string `form:"skip_invalid,omitempty" json:"skip_invalid,omitempty"`
-
-	// ReverseOrder Pass true to invert the order of a spot pair. For example, a trading pair is set up as Token B/Token A in the contract and
-	// is commonly referred to as Token A/Token B. Using reverse_order would change the order to reflect the true
-	// Token B/Token A pairing as it exists in the pool.
 	ReverseOrder *string `form:"reverse_order,omitempty" json:"reverse_order,omitempty"`
 }
 
@@ -13117,6 +13101,21 @@ type GetSpotPairsLatestParams struct {
 
 	// ConvertID Optionally calculate market quotes by CoinMarketCap ID instead of symbol. This option is identical to convert outside of ID format. Ex: convert_id=1,2781 would replace convert=BTC,USD in your query. This parameter cannot be used when convert is used.
 	ConvertID *string `form:"convert_id,omitempty" json:"convert_id,omitempty"`
+}
+
+// GetV5BlockchainStatisticsLatestParams defines parameters for GetV5BlockchainStatisticsLatest.
+type GetV5BlockchainStatisticsLatestParams struct {
+	// CryptoID One or more comma-separated CoinMarketCap IDs of the chains' native coins: `1` (Bitcoin), `2` (Litecoin) and `1027` (Ethereum). One of `crypto_id`, `slug` or `symbol` is required, and only one of them can be used per request.
+	CryptoID *string `form:"crypto_id,omitempty" json:"crypto_id,omitempty"`
+
+	// Slug Alternatively pass one or more comma-separated slugs. Example: `bitcoin,litecoin,ethereum`.
+	Slug *string `form:"slug,omitempty" json:"slug,omitempty"`
+
+	// Symbol Alternatively pass one or more comma-separated symbols. Example: `BTC,LTC,ETH`.
+	Symbol *string `form:"symbol,omitempty" json:"symbol,omitempty"`
+
+	// SkipInvalid Pass `true` to skip identifiers that don't exist or aren't supported, and still return the valid ones. When `false`, any such identifier fails the request with `4001`. If every value is invalid, the request still fails with error `4001`.
+	SkipInvalid *bool `form:"skip_invalid,omitempty" json:"skip_invalid,omitempty"`
 }
 
 // GetV5CmcAiCoinsLatestParams defines parameters for GetV5CmcAiCoinsLatest.
@@ -13226,7 +13225,7 @@ type GetV5CryptocurrencyDerivativesMarketPairsListLatestParams struct {
 	// CenterType Optionally filter by exchange center type. Options: `all`, `cex`, `dex`.
 	CenterType *GetV5CryptocurrencyDerivativesMarketPairsListLatestParamsCenterType `form:"center_type,omitempty" json:"center_type,omitempty"`
 
-	// Convert Optionally calculate market quotes in multiple currencies at once by passing a comma-separated list of cryptocurrency or fiat currency symbols. Each additional convert option beyond the first requires an additional call credit. A list of supported fiat options can be found [here](/guides/standards-and-conventions). Each conversion is returned in its own `quote` object.
+	// Convert Optionally calculate market quotes in multiple currencies at once by passing a comma-separated list of cryptocurrency or fiat currency symbols. Each additional convert option beyond the first requires an additional call credit. A list of supported fiat options can be found [here](/guides/standards-and-conventions). Each conversion is returned in its own `quote` object. Cannot be used with `convert_id`. Defaults to USD when both are omitted.
 	Convert *string `form:"convert,omitempty" json:"convert,omitempty"`
 
 	// ConvertID Optionally calculate market quotes by CoinMarketCap ID instead of symbol. This option is identical to `convert` outside of ID format. Ex: `convert_id=1,2781` would replace `convert=BTC,USD` in your query. This parameter cannot be used when `convert` is used.
@@ -13289,6 +13288,39 @@ type GetV5CryptocurrencyTokenUnlocksAllocationsParams struct {
 	// SkipInvalid Pass `true` to skip identifiers that don't exist or have no token unlock schedule, and still return the valid ones. When `false`, any such identifier fails the request with `4001`.
 	SkipInvalid *bool `form:"skip_invalid,omitempty" json:"skip_invalid,omitempty"`
 }
+
+// GetV5CryptocurrencyTokenUnlocksEventsParams defines parameters for GetV5CryptocurrencyTokenUnlocksEvents.
+type GetV5CryptocurrencyTokenUnlocksEventsParams struct {
+	// CryptoID One CoinMarketCap cryptocurrency ID. Example: `30171`. One of `crypto_id`, `crypto_slug` or `symbol` is required, and only one of them can be used per request.
+	CryptoID *string `form:"crypto_id,omitempty" json:"crypto_id,omitempty"`
+
+	// CryptoSlug Alternatively pass one cryptocurrency slug. Example: `ethena`.
+	CryptoSlug *string `form:"crypto_slug,omitempty" json:"crypto_slug,omitempty"`
+
+	// Symbol Alternatively pass one cryptocurrency symbol. Example: `ENA`. If several coins with an unlock schedule share the symbol, the one with the highest market cap is used.
+	Symbol *string `form:"symbol,omitempty" json:"symbol,omitempty"`
+
+	// Type `upcoming` returns unlocks from now on, soonest first. `past` returns unlocks that already happened, most recent first.
+	Type *GetV5CryptocurrencyTokenUnlocksEventsParamsType `form:"type,omitempty" json:"type,omitempty"`
+
+	// IncludeSmallUnlocks Pass `true` to include small unlocks. By default they are left out.
+	IncludeSmallUnlocks *bool `form:"include_small_unlocks,omitempty" json:"include_small_unlocks,omitempty"`
+
+	// Start Optionally offset the start (1-based index) of the paginated list of items to return.
+	Start *int `form:"start,omitempty" json:"start,omitempty"`
+
+	// Limit Optionally specify the number of results to return. Use with `start` to page through the list.
+	Limit *int `form:"limit,omitempty" json:"limit,omitempty"`
+
+	// Convert Optionally calculate values in several fiat or cryptocurrency conversions at once by passing a comma-separated list of symbols: up to 120, or up to 3 with `type=past`. Example: `EUR,BTC`. Each conversion beyond the first costs 1 additional call credit and is returned as its own entry in `quotes[]`. Cannot be used with `convert_id`. Defaults to USD when both are omitted.
+	Convert *string `form:"convert,omitempty" json:"convert,omitempty"`
+
+	// ConvertID Same as `convert`, but by CoinMarketCap currency ID instead of symbol, with the same limits. Example: `convert_id=2781`. Cannot be used with `convert`. Defaults to `2781` (USD) when both are omitted.
+	ConvertID *string `form:"convert_id,omitempty" json:"convert_id,omitempty"`
+}
+
+// GetV5CryptocurrencyTokenUnlocksEventsParamsType defines parameters for GetV5CryptocurrencyTokenUnlocksEvents.
+type GetV5CryptocurrencyTokenUnlocksEventsParamsType string
 
 // GetV5CryptocurrencyTokenUnlocksLatestParams defines parameters for GetV5CryptocurrencyTokenUnlocksLatest.
 type GetV5CryptocurrencyTokenUnlocksLatestParams struct {
@@ -13355,6 +13387,123 @@ type GetV5CryptocurrencyTokenUnlocksListParamsSort string
 
 // GetV5CryptocurrencyTokenUnlocksListParamsSortDir defines parameters for GetV5CryptocurrencyTokenUnlocksList.
 type GetV5CryptocurrencyTokenUnlocksListParamsSortDir string
+
+// GetV5CryptocurrencyTokenUnlocksScheduleParams defines parameters for GetV5CryptocurrencyTokenUnlocksSchedule.
+type GetV5CryptocurrencyTokenUnlocksScheduleParams struct {
+	// CryptoID One CoinMarketCap cryptocurrency ID. Example: `38616`. One of `crypto_id`, `crypto_slug` or `symbol` is required, and only one of them can be used per request.
+	CryptoID *string `form:"crypto_id,omitempty" json:"crypto_id,omitempty"`
+
+	// CryptoSlug Alternatively pass one cryptocurrency slug. Example: `coral-finance`.
+	CryptoSlug *string `form:"crypto_slug,omitempty" json:"crypto_slug,omitempty"`
+
+	// Symbol Alternatively pass one cryptocurrency symbol. Example: `CORL`. If several coins with an unlock schedule share the symbol, the one with the highest market cap is used.
+	Symbol *string `form:"symbol,omitempty" json:"symbol,omitempty"`
+
+	// TimeStart Start of the range, inclusive, as ISO 8601 or `YYYY-MM-DD`. Can be in the future. With `interval=1w`, defaults to the first point of the schedule. With `interval=1d`, the default depends on `time_end`, see the description above.
+	TimeStart *string `form:"time_start,omitempty" json:"time_start,omitempty"`
+
+	// TimeEnd End of the range, inclusive, as ISO 8601 or `YYYY-MM-DD`. Can be in the future. With `interval=1w`, defaults to the last point of the schedule. With `interval=1d`, the default depends on `time_start`, see the description above.
+	TimeEnd *string `form:"time_end,omitempty" json:"time_end,omitempty"`
+
+	// Interval Time between points. `1w` returns Mondays, `1d` returns every day.
+	Interval *GetV5CryptocurrencyTokenUnlocksScheduleParamsInterval `form:"interval,omitempty" json:"interval,omitempty"`
+}
+
+// GetV5CryptocurrencyTokenUnlocksScheduleParamsInterval defines parameters for GetV5CryptocurrencyTokenUnlocksSchedule.
+type GetV5CryptocurrencyTokenUnlocksScheduleParamsInterval string
+
+// GetV5DerivativesLiquidationsMapCryptocurrencyListParams defines parameters for GetV5DerivativesLiquidationsMapCryptocurrencyList.
+type GetV5DerivativesLiquidationsMapCryptocurrencyListParams struct {
+	// CryptoID Optionally filter by one or more comma-separated CoinMarketCap cryptocurrency IDs. Example: `1,1027`. Cannot be combined with `crypto_slug` or `symbol`.
+	CryptoID *string `form:"crypto_id,omitempty" json:"crypto_id,omitempty"`
+
+	// CryptoSlug Alternatively filter by comma-separated cryptocurrency slugs. Example: `bitcoin,ethereum`. Cannot be combined with `crypto_id` or `symbol`.
+	CryptoSlug *string `form:"crypto_slug,omitempty" json:"crypto_slug,omitempty"`
+
+	// Symbol Alternatively filter by comma-separated cryptocurrency symbols. Example: `BTC,ETH`. If several coins share a symbol, all of them are matched. Cannot be combined with `crypto_id` or `crypto_slug`.
+	Symbol *string `form:"symbol,omitempty" json:"symbol,omitempty"`
+
+	// Method `exact` (Hyperliquid) or `all`. Both return the same coins, because `exact` is the only method available.
+	Method *GetV5DerivativesLiquidationsMapCryptocurrencyListParamsMethod `form:"method,omitempty" json:"method,omitempty"`
+
+	// SkipInvalid Pass `true` to skip identifiers that don't exist and still return the valid ones. When `false`, any such identifier fails the request with `4001`. If every value is invalid, the request still fails with error `4001`.
+	SkipInvalid *bool `form:"skip_invalid,omitempty" json:"skip_invalid,omitempty"`
+
+	// Start Optionally offset the start (1-based index) of the paginated list of items to return.
+	Start *int `form:"start,omitempty" json:"start,omitempty"`
+
+	// Limit Optionally specify the number of results to return. Use with `start` to page through the list.
+	Limit *int `form:"limit,omitempty" json:"limit,omitempty"`
+}
+
+// GetV5DerivativesLiquidationsMapCryptocurrencyListParamsMethod defines parameters for GetV5DerivativesLiquidationsMapCryptocurrencyList.
+type GetV5DerivativesLiquidationsMapCryptocurrencyListParamsMethod string
+
+// GetV5DerivativesLiquidationsMapLatestParams defines parameters for GetV5DerivativesLiquidationsMapLatest.
+type GetV5DerivativesLiquidationsMapLatestParams struct {
+	// CryptoID One CoinMarketCap cryptocurrency ID. Example: `1`. One of `crypto_id`, `crypto_slug`, `symbol` or `market_id` is required. Cannot be combined with `crypto_slug` or `symbol`.
+	CryptoID *string `form:"crypto_id,omitempty" json:"crypto_id,omitempty"`
+
+	// CryptoSlug Alternatively pass one cryptocurrency slug. Example: `bitcoin`.
+	CryptoSlug *string `form:"crypto_slug,omitempty" json:"crypto_slug,omitempty"`
+
+	// Symbol Alternatively pass one cryptocurrency symbol. Example: `BTC`. If several coins share the symbol, the one with liquidation levels is used. If more than one of them has levels, the request fails with `4001`: use `crypto_id` instead.
+	Symbol *string `form:"symbol,omitempty" json:"symbol,omitempty"`
+
+	// MarketID One market ID from [/v5/derivatives/liquidations-map/market-pairs/list](/pro-api-reference/derivatives#liquidation-map-market-pairs-list). Example: `1351165` (BTC/USDC on Hyperliquid). If you also pass a coin, it must be the market's base coin.
+	MarketID *string `form:"market_id,omitempty" json:"market_id,omitempty"`
+
+	// Method Pass `exact` (Hyperliquid), the only method available. Required with a coin, not needed with `market_id`.
+	Method *GetV5DerivativesLiquidationsMapLatestParamsMethod `form:"method,omitempty" json:"method,omitempty"`
+
+	// PriceRangePercent Return the levels whose band midpoint is within this percentage of `mark_price`: a number from 1 to 100, decimals allowed, or `all` for every level. Example: `10` for ±10%.
+	PriceRangePercent *string `form:"price_range_percent,omitempty" json:"price_range_percent,omitempty"`
+
+	// AmountMin Optionally leave out levels whose `amount` is below this value, in the response currency. Example: `100`. Hidden levels still count in `cumulative_amount`, `amount_above_range` and `amount_below_range`.
+	AmountMin *float64 `form:"amount_min,omitempty" json:"amount_min,omitempty"`
+
+	// Convert Optionally return prices and amounts in one other fiat or cryptocurrency, by symbol. Example: `EUR`. Cannot be used with `convert_id`. Defaults to USD when both are omitted.
+	Convert *string `form:"convert,omitempty" json:"convert,omitempty"`
+
+	// ConvertID Same as `convert`, but by CoinMarketCap currency ID instead of symbol. Example: `convert_id=2781`. Cannot be used with `convert`. Defaults to `2781` (USD) when both are omitted.
+	ConvertID *string `form:"convert_id,omitempty" json:"convert_id,omitempty"`
+}
+
+// GetV5DerivativesLiquidationsMapLatestParamsMethod defines parameters for GetV5DerivativesLiquidationsMapLatest.
+type GetV5DerivativesLiquidationsMapLatestParamsMethod string
+
+// GetV5DerivativesLiquidationsMapMarketPairsListParams defines parameters for GetV5DerivativesLiquidationsMapMarketPairsList.
+type GetV5DerivativesLiquidationsMapMarketPairsListParams struct {
+	// CryptoID Optionally filter by one or more comma-separated CoinMarketCap cryptocurrency IDs of the base coin. Example: `1,1027`. Cannot be combined with `crypto_slug` or `symbol`.
+	CryptoID *string `form:"crypto_id,omitempty" json:"crypto_id,omitempty"`
+
+	// CryptoSlug Alternatively filter by comma-separated cryptocurrency slugs of the base coin. Example: `bitcoin,ethereum`. Cannot be combined with `crypto_id` or `symbol`.
+	CryptoSlug *string `form:"crypto_slug,omitempty" json:"crypto_slug,omitempty"`
+
+	// Symbol Alternatively filter by comma-separated cryptocurrency symbols of the base coin. Example: `BTC,ETH`. If several coins share a symbol, all of them are matched. Cannot be combined with `crypto_id` or `crypto_slug`.
+	Symbol *string `form:"symbol,omitempty" json:"symbol,omitempty"`
+
+	// ExchangeID Optionally filter by one or more comma-separated CoinMarketCap exchange IDs. Example: `8112`. Cannot be combined with `exchange_slug`.
+	ExchangeID *string `form:"exchange_id,omitempty" json:"exchange_id,omitempty"`
+
+	// ExchangeSlug Alternatively filter by comma-separated exchange slugs. Example: `hyperliquid`. Cannot be combined with `exchange_id`.
+	ExchangeSlug *string `form:"exchange_slug,omitempty" json:"exchange_slug,omitempty"`
+
+	// Method `exact` (Hyperliquid) or `all`. Both return the same markets, because `exact` is the only method available.
+	Method *GetV5DerivativesLiquidationsMapMarketPairsListParamsMethod `form:"method,omitempty" json:"method,omitempty"`
+
+	// SkipInvalid Pass `true` to skip identifiers that don't exist and still return the valid ones. When `false`, any such identifier fails the request with `4001`. If every value is invalid, the request still fails with error `4001`.
+	SkipInvalid *bool `form:"skip_invalid,omitempty" json:"skip_invalid,omitempty"`
+
+	// Start Optionally offset the start (1-based index) of the paginated list of items to return.
+	Start *int `form:"start,omitempty" json:"start,omitempty"`
+
+	// Limit Optionally specify the number of results to return. Use with `start` to page through the list.
+	Limit *int `form:"limit,omitempty" json:"limit,omitempty"`
+}
+
+// GetV5DerivativesLiquidationsMapMarketPairsListParamsMethod defines parameters for GetV5DerivativesLiquidationsMapMarketPairsList.
+type GetV5DerivativesLiquidationsMapMarketPairsListParamsMethod string
 
 // GetV5DerivativesLiquidationsCryptocurrencyListLatestParams defines parameters for GetV5DerivativesLiquidationsCryptocurrencyListLatest.
 type GetV5DerivativesLiquidationsCryptocurrencyListLatestParams struct {
@@ -13499,7 +13648,7 @@ type GetV5ExchangeDerivativesMarketPairsListLatestParams struct {
 	// MatchedSymbol Optionally include one or more comma-delimited fiat or cryptocurrency symbols to filter market pairs by. For example `?matched_symbol=USD` would only return derivative markets matched against USD for the requested exchange. This parameter cannot be used when `matched_id` is used.
 	MatchedSymbol *string `form:"matched_symbol,omitempty" json:"matched_symbol,omitempty"`
 
-	// Convert Optionally calculate market quotes in multiple currencies at once by passing a comma-separated list of cryptocurrency or fiat currency symbols. Each additional convert option beyond the first requires an additional call credit. A list of supported fiat options can be found [here](/guides/standards-and-conventions). Each conversion is returned in its own `quote` object.
+	// Convert Optionally calculate market quotes in multiple currencies at once by passing a comma-separated list of cryptocurrency or fiat currency symbols. Each additional convert option beyond the first requires an additional call credit. A list of supported fiat options can be found [here](/guides/standards-and-conventions). Each conversion is returned in its own `quote` object. Cannot be used with `convert_id`. Defaults to USD when both are omitted.
 	Convert *string `form:"convert,omitempty" json:"convert,omitempty"`
 
 	// ConvertID Optionally calculate market quotes by CoinMarketCap ID instead of symbol. This option is identical to `convert` outside of ID format. Ex: `convert_id=1,2781` would replace `convert=BTC,USD` in your query. This parameter cannot be used when `convert` is used.
@@ -14463,7 +14612,11 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/altcoin-season-index/historical`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/altcoin-season-index/historical`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** Every 15 minutes.
 	// **Plan credit use:** 1 API call credit per request.
@@ -14483,7 +14636,11 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/altcoin-season-index/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/altcoin-season-index/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** Every 15 minutes.
 	// **Plan credit use:** 1 API call credit per request.
@@ -14491,7 +14648,9 @@ type ClientInterface interface {
 	// Corresponds with GET /v1/altcoin-season-index/latest (the `GetV1AltcoinSeasonIndexLatest` operationId).
 	GetV1AltcoinSeasonIndexLatest(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error)
 
-	// GetV1BlockchainStatisticsLatest Statistics Latest
+	// GetV1BlockchainStatisticsLatest Statistics Latest v1 (deprecated)
+	//
+	// **Deprecated.** Use [/v5/blockchain/statistics/latest](/pro-api-reference/crypto-others#blockchain-statistics-latest) instead.
 	//
 	// Returns the latest blockchain statistics data for 1 or more blockchains. Bitcoin, Litecoin, and Ethereum are currently supported. Additional blockchains will be made available on a regular basis.
 	//
@@ -14505,11 +14664,13 @@ type ClientInterface interface {
 	//   - ~~Professional~~
 	//   - Enterprise
 	//
-	// **Cache / Update frequency:** Every 15 seconds.
+	// **Cache / Update frequency:** Every 10 minutes for Bitcoin and Litecoin, and every 30 seconds for Ethereum.
 	// **Plan credit use:** 1 call credit per request.
 	// **CMC equivalent pages:** Our blockchain explorer pages like [blockchain.coinmarketcap.com/](https://blockchain.coinmarketcap.com/).
 	//
 	// Corresponds with GET /v1/blockchain/statistics/latest (the `GetV1BlockchainStatisticsLatest` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV1BlockchainStatisticsLatest(ctx context.Context, params *GetV1BlockchainStatisticsLatestParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV1CommunityTrendingToken Community Trending Tokens
@@ -14656,7 +14817,11 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/cryptocurrency/categories`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/cryptocurrency/categories`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** Every 5 to 15 minutes.
 	// **Plan credit use:** 1 API call credit per request + 1 call credit per 200 cryptocurrencies returned (rounded up) and 1 call credit per `convert` option beyond the first.
@@ -14677,7 +14842,11 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/cryptocurrency/category`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/cryptocurrency/category`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** For cryptocurrency quotes, every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others. Every 5 to 15 minutes for category statistics.
 	// **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up) and 1 call credit per `convert` option beyond the first.
@@ -14704,6 +14873,8 @@ type ClientInterface interface {
 	// **CMC equivalent pages:** Cryptocurrency detail page metadata like [coinmarketcap.com/currencies/bitcoin/](https://coinmarketcap.com/currencies/bitcoin/).
 	//
 	// Corresponds with GET /v1/cryptocurrency/info (the `GetV1CryptocurrencyInfo` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV1CryptocurrencyInfo(ctx context.Context, params *GetV1CryptocurrencyInfoParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV1CryptocurrencyListingsHistorical Listings Historical
@@ -14788,6 +14959,8 @@ type ClientInterface interface {
 	// ***NOTE:** Use this endpoint if you need a sorted and paginated list of all cryptocurrencies. If you want to query for market data on a few specific cryptocurrencies use `/v1/cryptocurrency/quotes/latest` which is optimized for that purpose. The response data between these endpoints is otherwise the same.*
 	//
 	// Corresponds with GET /v1/cryptocurrency/listings/latest (the `GetV1CryptocurrencyListingsLatest` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV1CryptocurrencyListingsLatest(ctx context.Context, params *GetV1CryptocurrencyListingsLatestParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV1CryptocurrencyListingsNew Listings New
@@ -14828,7 +15001,11 @@ type ClientInterface interface {
 	//
 	//   **No credit is needed when querying this endpoint.**
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/cryptocurrency/map`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/cryptocurrency/map`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** Mapping data is updated only as needed, every 30 seconds.
 	// **CMC equivalent pages:** No equivalent, this data is only available via API.
@@ -14855,6 +15032,8 @@ type ClientInterface interface {
 	// **CMC equivalent pages:** Our active cryptocurrency markets pages like [coinmarketcap.com/currencies/bitcoin/#markets](https://coinmarketcap.com/currencies/bitcoin/#markets).
 	//
 	// Corresponds with GET /v1/cryptocurrency/market-pairs/latest (the `GetV1CryptocurrencyMarketpairsLatest` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV1CryptocurrencyMarketpairsLatest(ctx context.Context, params *GetV1CryptocurrencyMarketpairsLatestParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV1CryptocurrencyMultiplier Cryptocurrency Multiplier
@@ -14872,6 +15051,8 @@ type ClientInterface interface {
 	// **CMC equivalent pages:** Cryptocurrency detail pages that display adjusted supply or price using the UI multiplier.
 	//
 	// Corresponds with GET /v1/cryptocurrency/multiplier (the `GetV1CryptocurrencyMultiplier` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV1CryptocurrencyMultiplier(ctx context.Context, params *GetV1CryptocurrencyMultiplierParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV1CryptocurrencyOhlcvHistorical OHLCV Historical v1 (deprecated)
@@ -14921,6 +15102,8 @@ type ClientInterface interface {
 	// **CMC equivalent pages:** Our historical cryptocurrency data pages like [coinmarketcap.com/currencies/bitcoin/historical-data/](https://coinmarketcap.com/currencies/bitcoin/historical-data/).
 	//
 	// Corresponds with GET /v1/cryptocurrency/ohlcv/historical (the `GetV1CryptocurrencyOhlcvHistorical` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV1CryptocurrencyOhlcvHistorical(ctx context.Context, params *GetV1CryptocurrencyOhlcvHistoricalParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV1CryptocurrencyOhlcvLatest OHLCV Latest v1 (deprecated)
@@ -14941,6 +15124,8 @@ type ClientInterface interface {
 	//   **CMC equivalent pages:** No equivalent, this data is only available via API.
 	//
 	// Corresponds with GET /v1/cryptocurrency/ohlcv/latest (the `GetV1CryptocurrencyOhlcvLatest` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV1CryptocurrencyOhlcvLatest(ctx context.Context, params *GetV1CryptocurrencyOhlcvLatestParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV1CryptocurrencyPriceperformancestatsLatest Price Performance Stats v1 (deprecated)
@@ -14964,6 +15149,8 @@ type ClientInterface interface {
 	// ***NOTE:** You may also use `/cryptocurrency/ohlcv/historical` for traditional OHLCV data at historical daily and hourly intervals. You may also use `/v1/cryptocurrency/ohlcv/latest` for OHLCV data for the current UTC day.*
 	//
 	// Corresponds with GET /v1/cryptocurrency/price-performance-stats/latest (the `GetV1CryptocurrencyPriceperformancestatsLatest` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV1CryptocurrencyPriceperformancestatsLatest(ctx context.Context, params *GetV1CryptocurrencyPriceperformancestatsLatestParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV1CryptocurrencyQuotesHistorical Quotes Historical v1 (deprecated)
@@ -15012,6 +15199,8 @@ type ClientInterface interface {
 	// **CMC equivalent pages:** Our historical cryptocurrency charts like [coinmarketcap.com/currencies/bitcoin/#charts](https://coinmarketcap.com/currencies/bitcoin/#charts).
 	//
 	// Corresponds with GET /v1/cryptocurrency/quotes/historical (the `GetV1CryptocurrencyQuotesHistorical` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV1CryptocurrencyQuotesHistorical(ctx context.Context, params *GetV1CryptocurrencyQuotesHistoricalParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV1CryptocurrencyQuotesLatest Quotes Latest v1 (deprecated)
@@ -15034,6 +15223,8 @@ type ClientInterface interface {
 	// ***NOTE:** Use this endpoint to request the latest quote for specific cryptocurrencies. If you need to request all cryptocurrencies use `/v1/cryptocurrency/listings/latest` which is optimized for that purpose. The response data between these endpoints is otherwise the same.*
 	//
 	// Corresponds with GET /v1/cryptocurrency/quotes/latest (the `GetV1CryptocurrencyQuotesLatest` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV1CryptocurrencyQuotesLatest(ctx context.Context, params *GetV1CryptocurrencyQuotesLatestParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV1CryptocurrencyTrendingGainerslosers Trending Gainers & Losers
@@ -15137,7 +15328,11 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/count`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/count`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Corresponds with GET /v1/dex/holders/count (the `GetHolderCount` operationId).
 	GetHolderCount(ctx context.Context, params *GetHolderCountParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -15154,7 +15349,11 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/detail`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/detail`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -15173,7 +15372,11 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/detail`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/detail`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -15192,7 +15395,11 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -15211,7 +15418,11 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -15258,7 +15469,11 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/liquidity-change/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/liquidity-change/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Corresponds with GET /v1/dex/liquidity-change/list (the `GetLiquidityChangeList` operationId).
 	GetLiquidityChangeList(ctx context.Context, params *GetLiquidityChangeListParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -15335,7 +15550,11 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/platform/detail`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/platform/detail`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Corresponds with GET /v1/dex/platform/detail (the `GetPlatformDetail` operationId).
 	GetPlatformDetail(ctx context.Context, params *GetPlatformDetailParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -15352,7 +15571,11 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/platform/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/platform/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Corresponds with GET /v1/dex/platform/list (the `GetPlatformList` operationId).
 	GetPlatformList(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -15369,7 +15592,11 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/search`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/search`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Corresponds with GET /v1/dex/search (the `Search` operationId).
 	Search(ctx context.Context, params *SearchParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -15386,7 +15613,11 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/security/detail`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/security/detail`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Corresponds with GET /v1/dex/security/detail (the `GetSecurityDetail` operationId).
 	GetSecurityDetail(ctx context.Context, params *GetSecurityDetailParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -15403,7 +15634,11 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/token`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/token`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Corresponds with GET /v1/dex/token (the `GetToken` operationId).
 	GetToken(ctx context.Context, params *GetTokenParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -15420,7 +15655,11 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/token-liquidity/query`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/token-liquidity/query`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Corresponds with GET /v1/dex/token-liquidity/query (the `QueryTokenLiquidity` operationId).
 	QueryTokenLiquidity(ctx context.Context, params *QueryTokenLiquidityParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -15437,7 +15676,11 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/token/pools`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/token/pools`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Corresponds with GET /v1/dex/token/pools (the `GetTokenPools` operationId).
 	GetTokenPools(ctx context.Context, params *GetTokenPoolsParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -15454,7 +15697,11 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/token/price`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/token/price`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Corresponds with GET /v1/dex/token/price (the `GetTokenPrice` operationId).
 	GetTokenPrice(ctx context.Context, params *GetTokenPriceParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -15535,7 +15782,11 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/tokens/transactions`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/tokens/transactions`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Corresponds with GET /v1/dex/tokens/transactions (the `GetSwapList` operationId).
 	GetSwapList(ctx context.Context, params *GetSwapListParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -15655,7 +15906,11 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/exchange/map`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/exchange/map`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** Mapping data is updated only as needed, every 30 seconds.
 	// **Plan credit use:** 1 call credit per call.
@@ -15826,7 +16081,11 @@ type ClientInterface interface {
 	// - Professional
 	// - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/global-metrics/quotes/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/global-metrics/quotes/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** Every 5 minutes. When `convert` or `convert_id` is a cryptocurrency, its conversion rate updates every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others.
 	// **Plan credit use:** 1 call credit per call and 1 call credit per `convert` option beyond the first.
@@ -15858,7 +16117,11 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/k-line/candles`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/k-line/candles`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Corresponds with GET /v1/k-line/candles (the `GetKlineCandles` operationId).
 	GetKlineCandles(ctx context.Context, params *GetKlineCandlesParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -15882,14 +16145,18 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/k-line/points`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/k-line/points`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Corresponds with GET /v1/k-line/points (the `GetKlinePoints` operationId).
 	GetKlinePoints(ctx context.Context, params *GetKlinePointsParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV1KeyInfo Key Info
 	//
-	// Returns API key details and usage stats. This endpoint can be used to programmatically monitor your key usage compared to the rate limit and daily/monthly credit limits available to your API plan. You may use the Developer Portal's account dashboard as an alternative to this endpoint.
+	// Returns API key details and usage stats. This endpoint can be used to programmatically monitor your key usage compared to the rate limit and monthly credit limit available to your API plan. You may use the Developer Portal's account dashboard as an alternative to this endpoint.
 	//
 	//   **This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
 	//   - Basic
@@ -15901,7 +16168,7 @@ type ClientInterface interface {
 	//
 	//   **Cache / Update frequency:** No cache, this endpoint updates as requests are made with your key.
 	//   **Plan credit use:** No API credit cost. Requests to this endpoint do contribute to your minute based rate limit however.
-	//   **CMC equivalent pages:** Our Developer Portal dashboard for your API Key at [pro.coinmarketcap.com/account](https://pro.coinmarketcap.com/account).
+	//   **CMC equivalent pages:** Our Developer Portal dashboard for your API Key at [coinmarketcap.com/api/dashboard](https://coinmarketcap.com/api/dashboard/).
 	//
 	// Corresponds with GET /v1/key/info (the `GetV1KeyInfo` operationId).
 	GetV1KeyInfo(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -15931,6 +16198,8 @@ type ClientInterface interface {
 	// ***NOTE:** Use this endpoint to request the latest FCAS score for all supported cryptocurrencies at the same time. If you require FCAS for only specific cryptocurrencies use `/v1/partners/flipside-crypto/fcas/quotes/latest` which is optimized for that purpose. The response data between these endpoints is otherwise the same.*
 	//
 	// Corresponds with GET /v1/partners/flipside-crypto/fcas/listings/latest (the `GetV1PartnersFlipsidecryptoFcasListingsLatest` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV1PartnersFlipsidecryptoFcasListingsLatest(ctx context.Context, params *GetV1PartnersFlipsidecryptoFcasListingsLatestParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV1PartnersFlipsidecryptoFcasQuotesLatest FCAS Quotes Latest (deprecated)
@@ -15958,6 +16227,8 @@ type ClientInterface interface {
 	// ***NOTE:** Use this endpoint to request the latest FCAS score for specific cryptocurrencies. If you require FCAS for all supported cryptocurrencies use `/v1/partners/flipside-crypto/fcas/listings/latest` which is optimized for that purpose. The response data between these endpoints is otherwise the same.*
 	//
 	// Corresponds with GET /v1/partners/flipside-crypto/fcas/quotes/latest (the `GetV1PartnersFlipsidecryptoFcasQuotesLatest` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV1PartnersFlipsidecryptoFcasQuotesLatest(ctx context.Context, params *GetV1PartnersFlipsidecryptoFcasQuotesLatestParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV1SimplePrice Simple Price v1 (deprecated)
@@ -15974,18 +16245,25 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/simple/price`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/simple/price`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** Every 60 seconds.
 	// **Plan credit use:** 1 API call credit per request.
 	//
 	// Corresponds with GET /v1/simple/price (the `GetV1SimplePrice` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV1SimplePrice(ctx context.Context, params *GetV1SimplePriceParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
-	// GetV1ToolsPostman Postman Conversion v1
+	// GetV1ToolsPostman Postman Collection
 	//
-	// Convert APIs into postman format. You can reference the operation from [this article](https://coinmarketcap.com/alexandria/article/register-for-coinmarketcap-api).
+	// Returns a Postman collection of the CoinMarketCap API, with a ready-made request for the current endpoints. Save the response as a `.json` file and import it into Postman.
 	//
+	// The response is the collection itself, in Postman's v2.1 format, so you can import it as it is. It has no `data` or `status` object around it. After importing, set the collection's `API_KEY` variable to your own key. See [Postman Collection](/developer-tools/postman) for the steps.
 	//
 	//   **This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
 	//   - Basic
@@ -15995,8 +16273,7 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	//   **Technical Notes**
-	//   - Set the env variables in the postman: {{baseUrl}}, {{API_KEY}}
+	// **Plan credit use:** No credit is used.
 	//
 	// Corresponds with GET /v1/tools/postman (the `GetV1ToolsPostman` operationId).
 	GetV1ToolsPostman(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -16025,6 +16302,8 @@ type ClientInterface interface {
 	// **CMC equivalent pages:** Our cryptocurrency conversion page at [coinmarketcap.com/converter/](https://coinmarketcap.com/converter/).
 	//
 	// Corresponds with GET /v1/tools/price-conversion (the `GetV1ToolsPriceconversion` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV1ToolsPriceconversion(ctx context.Context, params *GetV1ToolsPriceconversionParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV2CryptocurrencyInfo Metadata
@@ -16042,7 +16321,11 @@ type ClientInterface interface {
 	// - Professional
 	// - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v2/cryptocurrency/info`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v2/cryptocurrency/info`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** Static data is updated only as needed, every 30 seconds.
 	// **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up).
@@ -16127,6 +16410,8 @@ type ClientInterface interface {
 	// **CMC equivalent pages:** Our historical cryptocurrency data pages like [coinmarketcap.com/currencies/bitcoin/historical-data/](https://coinmarketcap.com/currencies/bitcoin/historical-data/).
 	//
 	// Corresponds with GET /v2/cryptocurrency/ohlcv/historical (the `GetV2CryptocurrencyOhlcvHistorical` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV2CryptocurrencyOhlcvHistorical(ctx context.Context, params *GetV2CryptocurrencyOhlcvHistoricalParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV2CryptocurrencyOhlcvLatest OHLCV Latest
@@ -16224,6 +16509,8 @@ type ClientInterface interface {
 	// **CMC equivalent pages:** Our historical cryptocurrency charts like [coinmarketcap.com/currencies/bitcoin/#charts](https://coinmarketcap.com/currencies/bitcoin/#charts).
 	//
 	// Corresponds with GET /v2/cryptocurrency/quotes/historical (the `GetV2CryptocurrencyQuotesHistorical` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV2CryptocurrencyQuotesHistorical(ctx context.Context, params *GetV2CryptocurrencyQuotesHistoricalParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV2CryptocurrencyQuotesLatest Quotes Latest v2
@@ -16248,6 +16535,8 @@ type ClientInterface interface {
 	// ***NOTE:** Use this endpoint to request the latest quote for specific cryptocurrencies. If you need to request all cryptocurrencies use `/v1/cryptocurrency/listings/latest` which is optimized for that purpose. The response data between these endpoints is otherwise the same.*
 	//
 	// Corresponds with GET /v2/cryptocurrency/quotes/latest (the `GetV2CryptocurrencyQuotesLatest` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV2CryptocurrencyQuotesLatest(ctx context.Context, params *GetV2CryptocurrencyQuotesLatestParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV2DexMultiplier Get token multiplier
@@ -16261,6 +16550,8 @@ type ClientInterface interface {
 	// **No credit is needed when querying this endpoint.**
 	//
 	// Corresponds with GET /v2/dex/multiplier (the `GetV2DexMultiplier` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV2DexMultiplier(ctx context.Context, params *GetV2DexMultiplierParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV2SimplePrice Simple Price
@@ -16277,7 +16568,11 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v2/simple/price`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v2/simple/price`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 	// **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up), plus 1 credit per `convert` / `convert_id` option beyond the first. The `include_*` flags do not add credits.
@@ -16285,7 +16580,7 @@ type ClientInterface interface {
 	// Corresponds with GET /v2/simple/price (the `GetV2SimplePrice` operationId).
 	GetV2SimplePrice(ctx context.Context, params *GetV2SimplePriceParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
-	// GetV2ToolsPriceconversion Price Conversion v2
+	// GetV2ToolsPriceconversion Price Conversion
 	//
 	// Convert an amount of one cryptocurrency or fiat currency into one or more different currencies utilizing the latest market rate for each currency. You may optionally pass a historical timestamp as `time` to convert values based on historical rates (as your API plan supports).
 	//
@@ -16306,7 +16601,11 @@ type ClientInterface interface {
 	// - Professional (Latest market price conversions + 12 months historical)
 	// - Enterprise (Latest market price conversions + up to 6 years historical)
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v2/tools/price-conversion`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v2/tools/price-conversion`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** Every 5 seconds for the rates of the top 500 cryptocurrencies (`cmc_rank` 1 to 500), every 15 seconds for other cryptocurrencies, and every 60 seconds for fiat currency rates.
 	// **Plan credit use:** 1 call credit per call and 1 call credit per `convert` option beyond the first.
@@ -16347,7 +16646,11 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/cryptocurrency/listings/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/cryptocurrency/listings/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 	// **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up) and 1 call credit per \`convert\` option beyond the first.
@@ -16423,7 +16726,11 @@ type ClientInterface interface {
 	// - Professional
 	// - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/cryptocurrency/quotes/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/cryptocurrency/quotes/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 	// **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up) and 1 call credit per \`convert\` option beyond the first.
@@ -16448,7 +16755,11 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** Every 15 seconds.
 	// **Plan credit use:** 1 API call credit per request no matter query size.
@@ -16471,7 +16782,11 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:**  Every 15 minutes.
 	// **Plan credit use:** 1 call credit per request.
@@ -16494,7 +16809,11 @@ type ClientInterface interface {
 	//  - Professional
 	//  - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/index/cmc100-historical`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/index/cmc100-historical`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** Every 5 minutes.
 	// **Plan credit use:** 1 API call credit per request no matter query size.
@@ -16517,7 +16836,11 @@ type ClientInterface interface {
 	//  - Professional
 	//  - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/index/cmc100-latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/index/cmc100-latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** Every 5 minutes.
 	// **Plan credit use:** 1 call credit per API call.
@@ -16540,7 +16863,11 @@ type ClientInterface interface {
 	//  - Professional
 	//  - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/index/cmc20-historical`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/index/cmc20-historical`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** Every 5 minutes.
 	// **Plan credit use:** 1 API call credit per request no matter query size.
@@ -16563,7 +16890,11 @@ type ClientInterface interface {
 	//  - Professional
 	//  - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/index/cmc20-latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/index/cmc20-latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** Every 5 minutes.
 	// **Plan credit use:** 1 call credit per API call.
@@ -16571,44 +16902,6 @@ type ClientInterface interface {
 	//
 	// Corresponds with GET /v3/index/cmc20-latest (the `GetV3IndexCMC20Latest` operationId).
 	GetV3IndexCMC20Latest(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error)
-
-	// GetListingsInfo DEX Metadata
-	//
-	// Returns all static metadata for one or more decentralised exchanges. This information includes details like launch
-	// date, logo, official website URL, social links, and market fee documentation URL.
-	//
-	// Corresponds with GET /v4/dex/listings/info (the `GetListingsInfo` operationId).
-	GetListingsInfo(ctx context.Context, params *GetListingsInfoParams, reqEditors ...RequestEditorFn) (*http.Response, error)
-
-	// GetLatestListings DEX Listings Latest
-	//
-	// Returns a paginated list of all decentralised cryptocurrency exchanges including
-	// the latest aggregate market data for each exchange. Use the "convert" option to
-	// return market values in multiple fiat and cryptocurrency conversions in the same call.
-	//
-	// Corresponds with GET /v4/dex/listings/quotes (the `GetLatestListings` operationId).
-	GetLatestListings(ctx context.Context, params *GetLatestListingsParams, reqEditors ...RequestEditorFn) (*http.Response, error)
-
-	// GetNetworks CoinMarketCap ID Map
-	//
-	// Returns a list of all networks to unique CoinMarketCap ids.Per our Best Practices we recommend utilizing CMC ID instead of network symbols to securely identify networks with our other endpoints and in your own application logic. Each network returned includes typical identifiers such as name, symbol, and token_address for flexible mapping to id.
-	//
-	// Corresponds with GET /v4/dex/networks/list (the `GetNetworks` operationId).
-	GetNetworks(ctx context.Context, params *GetNetworksParams, reqEditors ...RequestEditorFn) (*http.Response, error)
-
-	// GetPairsHistoricalOHLCV OHLCV Historical
-	//
-	// Returns historical OHLCV (Open, High, Low, Close, Volume) data along with market cap for any spot pairs using time interval parameters.
-	//
-	// Corresponds with GET /v4/dex/pairs/ohlcv/historical (the `GetPairsHistoricalOHLCV` operationId).
-	GetPairsHistoricalOHLCV(ctx context.Context, params *GetPairsHistoricalOHLCVParams, reqEditors ...RequestEditorFn) (*http.Response, error)
-
-	// GetPairsLatestOHLCV OHLCV Latest
-	//
-	// Returns the latest OHLCV (Open, High, Low, Close, Volume) market values for one or more spot pairs for the current UTC day. Since the current UTC day is still active these values are updated frequently. You can find the final calculated OHLCV values for the last completed UTC day along with all historic days using /dex/pairs/ohlcv/historical.
-	//
-	// Corresponds with GET /v4/dex/pairs/ohlcv/latest (the `GetPairsLatestOHLCV` operationId).
-	GetPairsLatestOHLCV(ctx context.Context, params *GetPairsLatestOHLCVParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetLatestPairsQuotes Quotes Latest
 	//
@@ -16622,17 +16915,14 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v4/dex/pairs/quotes/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v4/dex/pairs/quotes/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Corresponds with GET /v4/dex/pairs/quotes/latest (the `GetLatestPairsQuotes` operationId).
 	GetLatestPairsQuotes(ctx context.Context, params *GetLatestPairsQuotesParams, reqEditors ...RequestEditorFn) (*http.Response, error)
-
-	// GetPairsLatestTrade Trades Latest
-	//
-	// Returns up to the latest 100 trades for 1 spot pair. Use the "convert" option to return market values in multiple fiat and cryptocurrency conversions in the same call.
-	//
-	// Corresponds with GET /v4/dex/pairs/trade/latest (the `GetPairsLatestTrade` operationId).
-	GetPairsLatestTrade(ctx context.Context, params *GetPairsLatestTradeParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetSpotPairsLatest Pairs Listings Latest
 	//
@@ -16646,10 +16936,32 @@ type ClientInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v4/dex/spot-pairs/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v4/dex/spot-pairs/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Corresponds with GET /v4/dex/spot-pairs/latest (the `GetSpotPairsLatest` operationId).
 	GetSpotPairsLatest(ctx context.Context, params *GetSpotPairsLatestParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// GetV5BlockchainStatisticsLatest Blockchain Statistics Latest
+	//
+	// Returns the latest network statistics of Bitcoin, Litecoin and Ethereum: the newest block, transaction counts, and for proof-of-work chains the mining difficulty, hashrate, block reward and next halving. Pass one or more of the three by `crypto_id`, `slug` or `symbol`.
+	//
+	// `latest_block_height` counts from 0, the genesis block. `latest_block_timestamp` is the time written in the block itself. On proof-of-work chains the miner sets it, so it can be up to 2 hours ahead of the real time and doesn't always increase from one block to the next.
+	//
+	// Ethereum is proof-of-stake, so its mining fields are `null`. Its `first_block_timestamp` is the time of block 1, because the genesis block has no timestamp.
+	//
+	//   **This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+	//   - Enterprise
+	//
+	// **Cache / Update frequency:** Every 10 minutes for Bitcoin and Litecoin, and every 30 seconds for Ethereum.
+	// **Plan credit use:** 1 call credit per request.
+	// **CMC equivalent page:** No equivalent, this data is only available via API.
+	//
+	// Corresponds with GET /v5/blockchain/statistics/latest (the `GetV5BlockchainStatisticsLatest` operationId).
+	GetV5BlockchainStatisticsLatest(ctx context.Context, params *GetV5BlockchainStatisticsLatestParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV5CmcAiCoinsLatest Coin Insights Latest
 	//
@@ -16838,6 +17150,29 @@ type ClientInterface interface {
 	// Corresponds with GET /v5/cryptocurrency/token-unlocks/allocations (the `GetV5CryptocurrencyTokenUnlocksAllocations` operationId).
 	GetV5CryptocurrencyTokenUnlocksAllocations(ctx context.Context, params *GetV5CryptocurrencyTokenUnlocksAllocationsParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// GetV5CryptocurrencyTokenUnlocksEvents Token Unlock Events
+	//
+	// Returns the token unlock events of one cryptocurrency, upcoming or past, each with its date, size, split between allocations and value. This is the **Unlock Events** table on a coin page's **Token Unlocks** tab. By default it returns upcoming events, soonest first. Pass `type=past` for events that already happened, most recent first.
+	//
+	// By default small unlocks are left out, like the website with its **Small Unlocks** toggle switched off. Pass `include_small_unlocks=true` to include them. `total_size` counts the events after this filter.
+	//
+	// Upcoming events are valued at the current price. Past events are valued at the price at or just before the unlock, so the value shows what the tokens were worth then. `value` is `null` when CoinMarketCap has no price for that time, for example before the coin was listed. `quotes[].last_updated` is the time of the price used.
+	//
+	// For the running total of unlocked supply over time, use [/v5/cryptocurrency/token-unlocks/schedule](/pro-api-reference/cryptocurrency#token-unlock-schedule).
+	//
+	//   **This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+	//   - Startup
+	//   - Growth
+	//   - Professional
+	//   - Enterprise
+	//
+	// **Cache / Update frequency:** Every 60 seconds or faster.
+	// **Plan credit use:** 1 call credit per 100 events returned (rounded up, minimum 1), plus 1 credit per `convert` / `convert_id` option beyond the first.
+	// **CMC equivalent page:** the Unlock Events table on a coin page's Token Unlocks tab, e.g. [coinmarketcap.com/currencies/ethena/#token_unlocks](https://coinmarketcap.com/currencies/ethena/#token_unlocks)
+	//
+	// Corresponds with GET /v5/cryptocurrency/token-unlocks/events (the `GetV5CryptocurrencyTokenUnlocksEvents` operationId).
+	GetV5CryptocurrencyTokenUnlocksEvents(ctx context.Context, params *GetV5CryptocurrencyTokenUnlocksEventsParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// GetV5CryptocurrencyTokenUnlocksLatest Token Unlocks Latest
 	//
 	// Returns the current token unlock state of the cryptocurrencies you pass by `crypto_id`, `crypto_slug` or `symbol`: unlocked, locked and untracked supply, the unlocked market cap, the next unlock, and whether the project reported the schedule itself. This is the summary at the top of the **Token Unlocks** tab on a coin page. Each coin is the same object that [/v5/cryptocurrency/token-unlocks/list](/pro-api-reference/cryptocurrency#token-unlocks-list) returns, in the order you requested, without paging or sorting. Inactive coins are returned too. You can pass up to 100 identifiers per request.
@@ -16881,6 +17216,113 @@ type ClientInterface interface {
 	//
 	// Corresponds with GET /v5/cryptocurrency/token-unlocks/list (the `GetV5CryptocurrencyTokenUnlocksList` operationId).
 	GetV5CryptocurrencyTokenUnlocksList(ctx context.Context, params *GetV5CryptocurrencyTokenUnlocksListParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// GetV5CryptocurrencyTokenUnlocksSchedule Token Unlock Schedule
+	//
+	// Returns how many tokens of one cryptocurrency are unlocked at each point in time, past and future, in total and per allocation. Use it to answer "how much will be unlocked by this date". This is the **Unlock Schedule** chart on a coin page's **Token Unlocks** tab.
+	//
+	// By default it returns one point per week for the whole schedule, from the first unlock to the date everything is vested. Points fall on 00:00 UTC, on Mondays for `interval=1w`, and run oldest first. Each point is a running total that includes every unlock up to that time.
+	//
+	// With `interval=1d`, a request covers at most 366 days. Without dates, it returns the 183 days before today to the 182 days after. With only `time_start` it ends 365 days later, and with only `time_end` it starts 365 days earlier. A date range outside the schedule isn't an error: `points` is empty.
+	//
+	// Allocations are in the same order as in [/v5/cryptocurrency/token-unlocks/allocations](/pro-api-reference/cryptocurrency#token-unlock-allocations). For single unlocks and their value, use [/v5/cryptocurrency/token-unlocks/events](/pro-api-reference/cryptocurrency#token-unlock-events).
+	//
+	//   **This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+	//   - Startup
+	//   - Growth
+	//   - Professional
+	//   - Enterprise
+	//
+	// **Cache / Update frequency:** Every 60 seconds or faster.
+	// **Plan credit use:** 1 call credit per request.
+	// **CMC equivalent page:** the Unlock Schedule chart on a coin page's Token Unlocks tab, e.g. [coinmarketcap.com/currencies/arbitrum/#token_unlocks](https://coinmarketcap.com/currencies/arbitrum/#token_unlocks)
+	//
+	// Corresponds with GET /v5/cryptocurrency/token-unlocks/schedule (the `GetV5CryptocurrencyTokenUnlocksSchedule` operationId).
+	GetV5CryptocurrencyTokenUnlocksSchedule(ctx context.Context, params *GetV5CryptocurrencyTokenUnlocksScheduleParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// GetV5DerivativesLiquidationsMapCryptocurrencyList Liquidation Map Cryptocurrency List
+	//
+	// Returns the cryptocurrencies that have a liquidation map, with the number of markets behind each one and the date its history starts. Start here to see which coins you can pass to [/v5/derivatives/liquidations-map/latest](/pro-api-reference/derivatives#liquidation-map-latest). The list is sorted by CoinMarketCap rank.
+	//
+	// A liquidation map shows the prices at which open leveraged positions would be liquidated. The levels cover Hyperliquid only, and come from the open positions on-chain (`method` is `exact`).
+	//
+	// For the single markets of a coin, use [/v5/derivatives/liquidations-map/market-pairs/list](/pro-api-reference/derivatives#liquidation-map-market-pairs-list).
+	//
+	//   **This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+	//   - Basic
+	//   - Builder
+	//   - Startup
+	//   - Growth
+	//   - Professional
+	//   - Enterprise
+	//
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v5/derivatives/liquidations-map/cryptocurrency/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
+	//
+	// **Cache / Update frequency:** Every 10 minutes.
+	// **Plan credit use:** No credit is used.
+	// **CMC equivalent page:** the coin selector on [coinmarketcap.com/charts/liquidation-map/](https://coinmarketcap.com/charts/liquidation-map/)
+	//
+	// Corresponds with GET /v5/derivatives/liquidations-map/cryptocurrency/list (the `GetV5DerivativesLiquidationsMapCryptocurrencyList` operationId).
+	GetV5DerivativesLiquidationsMapCryptocurrencyList(ctx context.Context, params *GetV5DerivativesLiquidationsMapCryptocurrencyListParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// GetV5DerivativesLiquidationsMapLatest Liquidation Map Latest
+	//
+	// Returns the current liquidation levels of one cryptocurrency or one market: for each price band, the value of the long or short positions that would be liquidated if the price reached it. The levels cover Hyperliquid only, as on the [CoinMarketCap liquidation map](https://coinmarketcap.com/charts/liquidation-map/), and come from the open positions on-chain. For liquidations that already happened, use [/v5/derivatives/liquidations/cryptocurrency/list/latest](/pro-api-reference/derivatives#latest-liquidations-by-cryptocurrency).
+	//
+	// Choose one of two scopes:
+	//
+	// - **One coin:** pass `crypto_id`, `crypto_slug` or `symbol`, plus `method=exact`. All the coin's Hyperliquid markets are added together. [/v5/derivatives/liquidations-map/cryptocurrency/list](/pro-api-reference/derivatives#liquidation-map-cryptocurrency-list) lists the coins.
+	// - **One market:** pass `market_id` from [/v5/derivatives/liquidations-map/market-pairs/list](/pro-api-reference/derivatives#liquidation-map-market-pairs-list). `method` isn't needed.
+	//
+	// `long_levels` are the bands where long positions get liquidated, normally below the mark price. `short_levels` are the same for short positions, normally above it. `long_levels` run from the highest price down and `short_levels` from the lowest price up, and `cumulative_amount` adds up in that order.
+	//
+	// By default you get the levels within 20% of `mark_price`. Everything further away is summed in `amount_above_range` and `amount_below_range`. Change the range with `price_range_percent`, or pass `all` for every level.
+	//
+	// A coin or market without liquidation levels isn't an error: the lists are empty, the amounts are `0`, and `method` and `mark_price` are `null`.
+	//
+	//   **This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+	//   - Startup
+	//   - Growth
+	//   - Professional
+	//   - Enterprise
+	//
+	// **Cache / Update frequency:** Every 60 seconds. `last_updated` shows the time of the snapshot.
+	// **Plan credit use:** 1 call credit per request.
+	// **CMC equivalent page:** [coinmarketcap.com/charts/liquidation-map/](https://coinmarketcap.com/charts/liquidation-map/)
+	//
+	// Corresponds with GET /v5/derivatives/liquidations-map/latest (the `GetV5DerivativesLiquidationsMapLatest` operationId).
+	GetV5DerivativesLiquidationsMapLatest(ctx context.Context, params *GetV5DerivativesLiquidationsMapLatestParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// GetV5DerivativesLiquidationsMapMarketPairsList Liquidation Map Market Pairs List
+	//
+	// Returns the derivatives markets that have a liquidation map, one object per market, with its exchange and its base and quote currency. Pass a `market_id` from this list to [/v5/derivatives/liquidations-map/latest](/pro-api-reference/derivatives#liquidation-map-latest) to get the liquidation levels of that market alone.
+	//
+	// The list covers Hyperliquid only, where the levels come from the open positions on-chain (`method` is `exact`). You can filter it by base coin. The list is sorted by the CoinMarketCap rank of the base coin, then by `market_id`.
+	//
+	//   **This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+	//   - Basic
+	//   - Builder
+	//   - Startup
+	//   - Growth
+	//   - Professional
+	//   - Enterprise
+	//
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v5/derivatives/liquidations-map/market-pairs/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
+	//
+	// **Cache / Update frequency:** Every 60 seconds.
+	// **Plan credit use:** No credit is used.
+	// **CMC equivalent page:** the market selector on [coinmarketcap.com/charts/liquidation-map/](https://coinmarketcap.com/charts/liquidation-map/)
+	//
+	// Corresponds with GET /v5/derivatives/liquidations-map/market-pairs/list (the `GetV5DerivativesLiquidationsMapMarketPairsList` operationId).
+	GetV5DerivativesLiquidationsMapMarketPairsList(ctx context.Context, params *GetV5DerivativesLiquidationsMapMarketPairsListParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetV5DerivativesLiquidationsCryptocurrencyListLatest Latest Liquidations by Cryptocurrency
 	//
@@ -17177,7 +17619,11 @@ type ClientInterface interface {
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/altcoin-season-index/historical`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/altcoin-season-index/historical`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** Every 15 minutes.
 // **Plan credit use:** 1 API call credit per request.
@@ -17207,7 +17653,11 @@ func (c *Client) GetV1AltcoinSeasonIndexHistorical(ctx context.Context, params *
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/altcoin-season-index/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/altcoin-season-index/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** Every 15 minutes.
 // **Plan credit use:** 1 API call credit per request.
@@ -17225,7 +17675,9 @@ func (c *Client) GetV1AltcoinSeasonIndexLatest(ctx context.Context, reqEditors .
 	return c.Client.Do(req)
 }
 
-// GetV1BlockchainStatisticsLatest Statistics Latest
+// GetV1BlockchainStatisticsLatest Statistics Latest v1 (deprecated)
+//
+// **Deprecated.** Use [/v5/blockchain/statistics/latest](/pro-api-reference/crypto-others#blockchain-statistics-latest) instead.
 //
 // Returns the latest blockchain statistics data for 1 or more blockchains. Bitcoin, Litecoin, and Ethereum are currently supported. Additional blockchains will be made available on a regular basis.
 //
@@ -17237,11 +17689,12 @@ func (c *Client) GetV1AltcoinSeasonIndexLatest(ctx context.Context, reqEditors .
 //	- ~~Professional~~
 //	- Enterprise
 //
-// **Cache / Update frequency:** Every 15 seconds.
+// **Cache / Update frequency:** Every 10 minutes for Bitcoin and Litecoin, and every 30 seconds for Ethereum.
 // **Plan credit use:** 1 call credit per request.
 // **CMC equivalent pages:** Our blockchain explorer pages like [blockchain.coinmarketcap.com/](https://blockchain.coinmarketcap.com/).
 //
 // Corresponds with GET /v1/blockchain/statistics/latest (the `GetV1BlockchainStatisticsLatest` operationId).
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *Client) GetV1BlockchainStatisticsLatest(ctx context.Context, params *GetV1BlockchainStatisticsLatestParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewGetV1BlockchainStatisticsLatestRequest(c.Server, params)
 	if err != nil {
@@ -17472,7 +17925,11 @@ func (c *Client) GetV1CryptocurrencyAirdrops(ctx context.Context, params *GetV1C
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/cryptocurrency/categories`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/cryptocurrency/categories`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** Every 5 to 15 minutes.
 // **Plan credit use:** 1 API call credit per request + 1 call credit per 200 cryptocurrencies returned (rounded up) and 1 call credit per `convert` option beyond the first.
@@ -17503,7 +17960,11 @@ func (c *Client) GetV1CryptocurrencyCategories(ctx context.Context, params *GetV
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/cryptocurrency/category`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/cryptocurrency/category`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** For cryptocurrency quotes, every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others. Every 5 to 15 minutes for category statistics.
 // **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up) and 1 call credit per `convert` option beyond the first.
@@ -17539,6 +18000,7 @@ func (c *Client) GetV1CryptocurrencyCategory(ctx context.Context, params *GetV1C
 // **CMC equivalent pages:** Cryptocurrency detail page metadata like [coinmarketcap.com/currencies/bitcoin/](https://coinmarketcap.com/currencies/bitcoin/).
 //
 // Corresponds with GET /v1/cryptocurrency/info (the `GetV1CryptocurrencyInfo` operationId).
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *Client) GetV1CryptocurrencyInfo(ctx context.Context, params *GetV1CryptocurrencyInfoParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewGetV1CryptocurrencyInfoRequest(c.Server, params)
 	if err != nil {
@@ -17640,6 +18102,7 @@ func (c *Client) GetV1CryptocurrencyListingsHistorical(ctx context.Context, para
 // ***NOTE:** Use this endpoint if you need a sorted and paginated list of all cryptocurrencies. If you want to query for market data on a few specific cryptocurrencies use `/v1/cryptocurrency/quotes/latest` which is optimized for that purpose. The response data between these endpoints is otherwise the same.*
 //
 // Corresponds with GET /v1/cryptocurrency/listings/latest (the `GetV1CryptocurrencyListingsLatest` operationId).
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *Client) GetV1CryptocurrencyListingsLatest(ctx context.Context, params *GetV1CryptocurrencyListingsLatestParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewGetV1CryptocurrencyListingsLatestRequest(c.Server, params)
 	if err != nil {
@@ -17699,7 +18162,11 @@ func (c *Client) GetV1CryptocurrencyListingsNew(ctx context.Context, params *Get
 //
 //	**No credit is needed when querying this endpoint.**
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/cryptocurrency/map`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/cryptocurrency/map`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** Mapping data is updated only as needed, every 30 seconds.
 // **CMC equivalent pages:** No equivalent, this data is only available via API.
@@ -17734,6 +18201,7 @@ func (c *Client) GetV1CryptocurrencyMap(ctx context.Context, params *GetV1Crypto
 // **CMC equivalent pages:** Our active cryptocurrency markets pages like [coinmarketcap.com/currencies/bitcoin/#markets](https://coinmarketcap.com/currencies/bitcoin/#markets).
 //
 // Corresponds with GET /v1/cryptocurrency/market-pairs/latest (the `GetV1CryptocurrencyMarketpairsLatest` operationId).
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *Client) GetV1CryptocurrencyMarketpairsLatest(ctx context.Context, params *GetV1CryptocurrencyMarketpairsLatestParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewGetV1CryptocurrencyMarketpairsLatestRequest(c.Server, params)
 	if err != nil {
@@ -17761,6 +18229,7 @@ func (c *Client) GetV1CryptocurrencyMarketpairsLatest(ctx context.Context, param
 // **CMC equivalent pages:** Cryptocurrency detail pages that display adjusted supply or price using the UI multiplier.
 //
 // Corresponds with GET /v1/cryptocurrency/multiplier (the `GetV1CryptocurrencyMultiplier` operationId).
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *Client) GetV1CryptocurrencyMultiplier(ctx context.Context, params *GetV1CryptocurrencyMultiplierParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewGetV1CryptocurrencyMultiplierRequest(c.Server, params)
 	if err != nil {
@@ -17819,6 +18288,7 @@ func (c *Client) GetV1CryptocurrencyMultiplier(ctx context.Context, params *GetV
 // **CMC equivalent pages:** Our historical cryptocurrency data pages like [coinmarketcap.com/currencies/bitcoin/historical-data/](https://coinmarketcap.com/currencies/bitcoin/historical-data/).
 //
 // Corresponds with GET /v1/cryptocurrency/ohlcv/historical (the `GetV1CryptocurrencyOhlcvHistorical` operationId).
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *Client) GetV1CryptocurrencyOhlcvHistorical(ctx context.Context, params *GetV1CryptocurrencyOhlcvHistoricalParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewGetV1CryptocurrencyOhlcvHistoricalRequest(c.Server, params)
 	if err != nil {
@@ -17848,6 +18318,7 @@ func (c *Client) GetV1CryptocurrencyOhlcvHistorical(ctx context.Context, params 
 //	**CMC equivalent pages:** No equivalent, this data is only available via API.
 //
 // Corresponds with GET /v1/cryptocurrency/ohlcv/latest (the `GetV1CryptocurrencyOhlcvLatest` operationId).
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *Client) GetV1CryptocurrencyOhlcvLatest(ctx context.Context, params *GetV1CryptocurrencyOhlcvLatestParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewGetV1CryptocurrencyOhlcvLatestRequest(c.Server, params)
 	if err != nil {
@@ -17879,6 +18350,7 @@ func (c *Client) GetV1CryptocurrencyOhlcvLatest(ctx context.Context, params *Get
 // ***NOTE:** You may also use `/cryptocurrency/ohlcv/historical` for traditional OHLCV data at historical daily and hourly intervals. You may also use `/v1/cryptocurrency/ohlcv/latest` for OHLCV data for the current UTC day.*
 //
 // Corresponds with GET /v1/cryptocurrency/price-performance-stats/latest (the `GetV1CryptocurrencyPriceperformancestatsLatest` operationId).
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *Client) GetV1CryptocurrencyPriceperformancestatsLatest(ctx context.Context, params *GetV1CryptocurrencyPriceperformancestatsLatestParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewGetV1CryptocurrencyPriceperformancestatsLatestRequest(c.Server, params)
 	if err != nil {
@@ -17936,6 +18408,7 @@ func (c *Client) GetV1CryptocurrencyPriceperformancestatsLatest(ctx context.Cont
 // **CMC equivalent pages:** Our historical cryptocurrency charts like [coinmarketcap.com/currencies/bitcoin/#charts](https://coinmarketcap.com/currencies/bitcoin/#charts).
 //
 // Corresponds with GET /v1/cryptocurrency/quotes/historical (the `GetV1CryptocurrencyQuotesHistorical` operationId).
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *Client) GetV1CryptocurrencyQuotesHistorical(ctx context.Context, params *GetV1CryptocurrencyQuotesHistoricalParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewGetV1CryptocurrencyQuotesHistoricalRequest(c.Server, params)
 	if err != nil {
@@ -17967,6 +18440,7 @@ func (c *Client) GetV1CryptocurrencyQuotesHistorical(ctx context.Context, params
 // ***NOTE:** Use this endpoint to request the latest quote for specific cryptocurrencies. If you need to request all cryptocurrencies use `/v1/cryptocurrency/listings/latest` which is optimized for that purpose. The response data between these endpoints is otherwise the same.*
 //
 // Corresponds with GET /v1/cryptocurrency/quotes/latest (the `GetV1CryptocurrencyQuotesLatest` operationId).
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *Client) GetV1CryptocurrencyQuotesLatest(ctx context.Context, params *GetV1CryptocurrencyQuotesLatestParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewGetV1CryptocurrencyQuotesLatestRequest(c.Server, params)
 	if err != nil {
@@ -18125,7 +18599,11 @@ func (c *Client) GetGainerLoserList(ctx context.Context, body GetGainerLoserList
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/count`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/count`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Corresponds with GET /v1/dex/holders/count (the `GetHolderCount` operationId).
 func (c *Client) GetHolderCount(ctx context.Context, params *GetHolderCountParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -18152,7 +18630,11 @@ func (c *Client) GetHolderCount(ctx context.Context, params *GetHolderCountParam
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/detail`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/detail`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Takes any type of body and a specified content type.
 //
@@ -18181,7 +18663,11 @@ func (c *Client) GetHolderDetailWithBody(ctx context.Context, contentType string
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/detail`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/detail`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Takes a body of the `application/json` content type.
 //
@@ -18210,7 +18696,11 @@ func (c *Client) GetHolderDetail(ctx context.Context, body GetHolderDetailJSONRe
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Takes any type of body and a specified content type.
 //
@@ -18239,7 +18729,11 @@ func (c *Client) GetHoldersWithBody(ctx context.Context, contentType string, bod
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Takes a body of the `application/json` content type.
 //
@@ -18316,7 +18810,11 @@ func (c *Client) GetHoldTrendList(ctx context.Context, params *GetHoldTrendListP
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/liquidity-change/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/liquidity-change/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Corresponds with GET /v1/dex/liquidity-change/list (the `GetLiquidityChangeList` operationId).
 func (c *Client) GetLiquidityChangeList(ctx context.Context, params *GetLiquidityChangeListParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -18443,7 +18941,11 @@ func (c *Client) GetNewList(ctx context.Context, body GetNewListJSONRequestBody,
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/platform/detail`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/platform/detail`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Corresponds with GET /v1/dex/platform/detail (the `GetPlatformDetail` operationId).
 func (c *Client) GetPlatformDetail(ctx context.Context, params *GetPlatformDetailParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -18470,7 +18972,11 @@ func (c *Client) GetPlatformDetail(ctx context.Context, params *GetPlatformDetai
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/platform/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/platform/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Corresponds with GET /v1/dex/platform/list (the `GetPlatformList` operationId).
 func (c *Client) GetPlatformList(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -18497,7 +19003,11 @@ func (c *Client) GetPlatformList(ctx context.Context, reqEditors ...RequestEdito
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/search`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/search`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Corresponds with GET /v1/dex/search (the `Search` operationId).
 func (c *Client) Search(ctx context.Context, params *SearchParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -18524,7 +19034,11 @@ func (c *Client) Search(ctx context.Context, params *SearchParams, reqEditors ..
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/security/detail`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/security/detail`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Corresponds with GET /v1/dex/security/detail (the `GetSecurityDetail` operationId).
 func (c *Client) GetSecurityDetail(ctx context.Context, params *GetSecurityDetailParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -18551,7 +19065,11 @@ func (c *Client) GetSecurityDetail(ctx context.Context, params *GetSecurityDetai
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/token`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/token`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Corresponds with GET /v1/dex/token (the `GetToken` operationId).
 func (c *Client) GetToken(ctx context.Context, params *GetTokenParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -18578,7 +19096,11 @@ func (c *Client) GetToken(ctx context.Context, params *GetTokenParams, reqEditor
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/token-liquidity/query`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/token-liquidity/query`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Corresponds with GET /v1/dex/token-liquidity/query (the `QueryTokenLiquidity` operationId).
 func (c *Client) QueryTokenLiquidity(ctx context.Context, params *QueryTokenLiquidityParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -18605,7 +19127,11 @@ func (c *Client) QueryTokenLiquidity(ctx context.Context, params *QueryTokenLiqu
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/token/pools`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/token/pools`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Corresponds with GET /v1/dex/token/pools (the `GetTokenPools` operationId).
 func (c *Client) GetTokenPools(ctx context.Context, params *GetTokenPoolsParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -18632,7 +19158,11 @@ func (c *Client) GetTokenPools(ctx context.Context, params *GetTokenPoolsParams,
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/token/price`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/token/price`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Corresponds with GET /v1/dex/token/price (the `GetTokenPrice` operationId).
 func (c *Client) GetTokenPrice(ctx context.Context, params *GetTokenPriceParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -18763,7 +19293,11 @@ func (c *Client) BatchQueryTokens(ctx context.Context, body BatchQueryTokensJSON
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/tokens/transactions`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/tokens/transactions`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Corresponds with GET /v1/dex/tokens/transactions (the `GetSwapList` operationId).
 func (c *Client) GetSwapList(ctx context.Context, params *GetSwapListParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -18949,7 +19483,11 @@ func (c *Client) GetV1ExchangeListingsLatest(ctx context.Context, params *GetV1E
 //   - Professional
 //   - Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/exchange/map`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/exchange/map`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** Mapping data is updated only as needed, every 30 seconds.
 // **Plan credit use:** 1 call credit per call.
@@ -19180,7 +19718,11 @@ func (c *Client) GetV1GlobalmetricsQuotesHistorical(ctx context.Context, params 
 // - Professional
 // - Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/global-metrics/quotes/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/global-metrics/quotes/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** Every 5 minutes. When `convert` or `convert_id` is a cryptocurrency, its conversion rate updates every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others.
 // **Plan credit use:** 1 call credit per call and 1 call credit per `convert` option beyond the first.
@@ -19222,7 +19764,11 @@ func (c *Client) GetV1GlobalmetricsQuotesLatest(ctx context.Context, params *Get
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/k-line/candles`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/k-line/candles`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Corresponds with GET /v1/k-line/candles (the `GetKlineCandles` operationId).
 func (c *Client) GetKlineCandles(ctx context.Context, params *GetKlineCandlesParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -19256,7 +19802,11 @@ func (c *Client) GetKlineCandles(ctx context.Context, params *GetKlineCandlesPar
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/k-line/points`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/k-line/points`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Corresponds with GET /v1/k-line/points (the `GetKlinePoints` operationId).
 func (c *Client) GetKlinePoints(ctx context.Context, params *GetKlinePointsParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -19273,7 +19823,7 @@ func (c *Client) GetKlinePoints(ctx context.Context, params *GetKlinePointsParam
 
 // GetV1KeyInfo Key Info
 //
-// Returns API key details and usage stats. This endpoint can be used to programmatically monitor your key usage compared to the rate limit and daily/monthly credit limits available to your API plan. You may use the Developer Portal's account dashboard as an alternative to this endpoint.
+// Returns API key details and usage stats. This endpoint can be used to programmatically monitor your key usage compared to the rate limit and monthly credit limit available to your API plan. You may use the Developer Portal's account dashboard as an alternative to this endpoint.
 //
 //	**This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
 //	- Basic
@@ -19285,7 +19835,7 @@ func (c *Client) GetKlinePoints(ctx context.Context, params *GetKlinePointsParam
 //
 //	**Cache / Update frequency:** No cache, this endpoint updates as requests are made with your key.
 //	**Plan credit use:** No API credit cost. Requests to this endpoint do contribute to your minute based rate limit however.
-//	**CMC equivalent pages:** Our Developer Portal dashboard for your API Key at [pro.coinmarketcap.com/account](https://pro.coinmarketcap.com/account).
+//	**CMC equivalent pages:** Our Developer Portal dashboard for your API Key at [coinmarketcap.com/api/dashboard](https://coinmarketcap.com/api/dashboard/).
 //
 // Corresponds with GET /v1/key/info (the `GetV1KeyInfo` operationId).
 func (c *Client) GetV1KeyInfo(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -19323,6 +19873,7 @@ func (c *Client) GetV1KeyInfo(ctx context.Context, reqEditors ...RequestEditorFn
 // ***NOTE:** Use this endpoint to request the latest FCAS score for all supported cryptocurrencies at the same time. If you require FCAS for only specific cryptocurrencies use `/v1/partners/flipside-crypto/fcas/quotes/latest` which is optimized for that purpose. The response data between these endpoints is otherwise the same.*
 //
 // Corresponds with GET /v1/partners/flipside-crypto/fcas/listings/latest (the `GetV1PartnersFlipsidecryptoFcasListingsLatest` operationId).
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *Client) GetV1PartnersFlipsidecryptoFcasListingsLatest(ctx context.Context, params *GetV1PartnersFlipsidecryptoFcasListingsLatestParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewGetV1PartnersFlipsidecryptoFcasListingsLatestRequest(c.Server, params)
 	if err != nil {
@@ -19358,6 +19909,7 @@ func (c *Client) GetV1PartnersFlipsidecryptoFcasListingsLatest(ctx context.Conte
 // ***NOTE:** Use this endpoint to request the latest FCAS score for specific cryptocurrencies. If you require FCAS for all supported cryptocurrencies use `/v1/partners/flipside-crypto/fcas/listings/latest` which is optimized for that purpose. The response data between these endpoints is otherwise the same.*
 //
 // Corresponds with GET /v1/partners/flipside-crypto/fcas/quotes/latest (the `GetV1PartnersFlipsidecryptoFcasQuotesLatest` operationId).
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *Client) GetV1PartnersFlipsidecryptoFcasQuotesLatest(ctx context.Context, params *GetV1PartnersFlipsidecryptoFcasQuotesLatestParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewGetV1PartnersFlipsidecryptoFcasQuotesLatestRequest(c.Server, params)
 	if err != nil {
@@ -19384,12 +19936,17 @@ func (c *Client) GetV1PartnersFlipsidecryptoFcasQuotesLatest(ctx context.Context
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/simple/price`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/simple/price`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** Every 60 seconds.
 // **Plan credit use:** 1 API call credit per request.
 //
 // Corresponds with GET /v1/simple/price (the `GetV1SimplePrice` operationId).
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *Client) GetV1SimplePrice(ctx context.Context, params *GetV1SimplePriceParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewGetV1SimplePriceRequest(c.Server, params)
 	if err != nil {
@@ -19402,9 +19959,11 @@ func (c *Client) GetV1SimplePrice(ctx context.Context, params *GetV1SimplePriceP
 	return c.Client.Do(req)
 }
 
-// GetV1ToolsPostman Postman Conversion v1
+// GetV1ToolsPostman Postman Collection
 //
-// Convert APIs into postman format. You can reference the operation from [this article](https://coinmarketcap.com/alexandria/article/register-for-coinmarketcap-api).
+// Returns a Postman collection of the CoinMarketCap API, with a ready-made request for the current endpoints. Save the response as a `.json` file and import it into Postman.
+//
+// The response is the collection itself, in Postman's v2.1 format, so you can import it as it is. It has no `data` or `status` object around it. After importing, set the collection's `API_KEY` variable to your own key. See [Postman Collection](/developer-tools/postman) for the steps.
 //
 //	**This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
 //	- Basic
@@ -19414,8 +19973,7 @@ func (c *Client) GetV1SimplePrice(ctx context.Context, params *GetV1SimplePriceP
 //	- Professional
 //	- Enterprise
 //
-//	**Technical Notes**
-//	- Set the env variables in the postman: {{baseUrl}}, {{API_KEY}}
+// **Plan credit use:** No credit is used.
 //
 // Corresponds with GET /v1/tools/postman (the `GetV1ToolsPostman` operationId).
 func (c *Client) GetV1ToolsPostman(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -19453,6 +20011,7 @@ func (c *Client) GetV1ToolsPostman(ctx context.Context, reqEditors ...RequestEdi
 // **CMC equivalent pages:** Our cryptocurrency conversion page at [coinmarketcap.com/converter/](https://coinmarketcap.com/converter/).
 //
 // Corresponds with GET /v1/tools/price-conversion (the `GetV1ToolsPriceconversion` operationId).
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *Client) GetV1ToolsPriceconversion(ctx context.Context, params *GetV1ToolsPriceconversionParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewGetV1ToolsPriceconversionRequest(c.Server, params)
 	if err != nil {
@@ -19479,7 +20038,11 @@ func (c *Client) GetV1ToolsPriceconversion(ctx context.Context, params *GetV1Too
 // - Professional
 // - Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v2/cryptocurrency/info`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v2/cryptocurrency/info`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** Static data is updated only as needed, every 30 seconds.
 // **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up).
@@ -19581,6 +20144,7 @@ func (c *Client) GetV2CryptocurrencyMarketpairsLatest(ctx context.Context, param
 // **CMC equivalent pages:** Our historical cryptocurrency data pages like [coinmarketcap.com/currencies/bitcoin/historical-data/](https://coinmarketcap.com/currencies/bitcoin/historical-data/).
 //
 // Corresponds with GET /v2/cryptocurrency/ohlcv/historical (the `GetV2CryptocurrencyOhlcvHistorical` operationId).
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *Client) GetV2CryptocurrencyOhlcvHistorical(ctx context.Context, params *GetV2CryptocurrencyOhlcvHistoricalParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewGetV2CryptocurrencyOhlcvHistoricalRequest(c.Server, params)
 	if err != nil {
@@ -19704,6 +20268,7 @@ func (c *Client) GetV2CryptocurrencyPriceperformancestatsLatest(ctx context.Cont
 // **CMC equivalent pages:** Our historical cryptocurrency charts like [coinmarketcap.com/currencies/bitcoin/#charts](https://coinmarketcap.com/currencies/bitcoin/#charts).
 //
 // Corresponds with GET /v2/cryptocurrency/quotes/historical (the `GetV2CryptocurrencyQuotesHistorical` operationId).
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *Client) GetV2CryptocurrencyQuotesHistorical(ctx context.Context, params *GetV2CryptocurrencyQuotesHistoricalParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewGetV2CryptocurrencyQuotesHistoricalRequest(c.Server, params)
 	if err != nil {
@@ -19737,6 +20302,7 @@ func (c *Client) GetV2CryptocurrencyQuotesHistorical(ctx context.Context, params
 // ***NOTE:** Use this endpoint to request the latest quote for specific cryptocurrencies. If you need to request all cryptocurrencies use `/v1/cryptocurrency/listings/latest` which is optimized for that purpose. The response data between these endpoints is otherwise the same.*
 //
 // Corresponds with GET /v2/cryptocurrency/quotes/latest (the `GetV2CryptocurrencyQuotesLatest` operationId).
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *Client) GetV2CryptocurrencyQuotesLatest(ctx context.Context, params *GetV2CryptocurrencyQuotesLatestParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewGetV2CryptocurrencyQuotesLatestRequest(c.Server, params)
 	if err != nil {
@@ -19760,6 +20326,7 @@ func (c *Client) GetV2CryptocurrencyQuotesLatest(ctx context.Context, params *Ge
 // **No credit is needed when querying this endpoint.**
 //
 // Corresponds with GET /v2/dex/multiplier (the `GetV2DexMultiplier` operationId).
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *Client) GetV2DexMultiplier(ctx context.Context, params *GetV2DexMultiplierParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewGetV2DexMultiplierRequest(c.Server, params)
 	if err != nil {
@@ -19786,7 +20353,11 @@ func (c *Client) GetV2DexMultiplier(ctx context.Context, params *GetV2DexMultipl
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v2/simple/price`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v2/simple/price`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 // **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up), plus 1 credit per `convert` / `convert_id` option beyond the first. The `include_*` flags do not add credits.
@@ -19804,7 +20375,7 @@ func (c *Client) GetV2SimplePrice(ctx context.Context, params *GetV2SimplePriceP
 	return c.Client.Do(req)
 }
 
-// GetV2ToolsPriceconversion Price Conversion v2
+// GetV2ToolsPriceconversion Price Conversion
 //
 // Convert an amount of one cryptocurrency or fiat currency into one or more different currencies utilizing the latest market rate for each currency. You may optionally pass a historical timestamp as `time` to convert values based on historical rates (as your API plan supports).
 //
@@ -19824,7 +20395,11 @@ func (c *Client) GetV2SimplePrice(ctx context.Context, params *GetV2SimplePriceP
 // - Professional (Latest market price conversions + 12 months historical)
 // - Enterprise (Latest market price conversions + up to 6 years historical)
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v2/tools/price-conversion`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v2/tools/price-conversion`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** Every 5 seconds for the rates of the top 500 cryptocurrencies (`cmc_rank` 1 to 500), every 15 seconds for other cryptocurrencies, and every 60 seconds for fiat currency rates.
 // **Plan credit use:** 1 call credit per call and 1 call credit per `convert` option beyond the first.
@@ -19874,7 +20449,11 @@ func (c *Client) GetV2ToolsPriceconversion(ctx context.Context, params *GetV2Too
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/cryptocurrency/listings/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/cryptocurrency/listings/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 // **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up) and 1 call credit per \`convert\` option beyond the first.
@@ -19968,7 +20547,11 @@ func (c *Client) GetV3CryptocurrencyQuotesHistorical(ctx context.Context, params
 // - Professional
 // - Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/cryptocurrency/quotes/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/cryptocurrency/quotes/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 // **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up) and 1 call credit per \`convert\` option beyond the first.
@@ -20001,7 +20584,11 @@ func (c *Client) GetV3CryptocurrencyQuotesLatest(ctx context.Context, params *Ge
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** Every 15 seconds.
 // **Plan credit use:** 1 API call credit per request no matter query size.
@@ -20032,7 +20619,11 @@ func (c *Client) GetV3FearandgreedHistorical(ctx context.Context, params *GetV3F
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:**  Every 15 minutes.
 // **Plan credit use:** 1 call credit per request.
@@ -20063,7 +20654,11 @@ func (c *Client) GetV3FearandgreedLatest(ctx context.Context, reqEditors ...Requ
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/index/cmc100-historical`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/index/cmc100-historical`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** Every 5 minutes.
 // **Plan credit use:** 1 API call credit per request no matter query size.
@@ -20094,7 +20689,11 @@ func (c *Client) GetV3IndexCMC100Historical(ctx context.Context, params *GetV3In
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/index/cmc100-latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/index/cmc100-latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** Every 5 minutes.
 // **Plan credit use:** 1 call credit per API call.
@@ -20125,7 +20724,11 @@ func (c *Client) GetV3IndexCMC100Latest(ctx context.Context, reqEditors ...Reque
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/index/cmc20-historical`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/index/cmc20-historical`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** Every 5 minutes.
 // **Plan credit use:** 1 API call credit per request no matter query size.
@@ -20156,7 +20759,11 @@ func (c *Client) GetV3IndexCMC20Historical(ctx context.Context, params *GetV3Ind
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/index/cmc20-latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/index/cmc20-latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** Every 5 minutes.
 // **Plan credit use:** 1 call credit per API call.
@@ -20165,94 +20772,6 @@ func (c *Client) GetV3IndexCMC20Historical(ctx context.Context, params *GetV3Ind
 // Corresponds with GET /v3/index/cmc20-latest (the `GetV3IndexCMC20Latest` operationId).
 func (c *Client) GetV3IndexCMC20Latest(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewGetV3IndexCMC20LatestRequest(c.Server)
-	if err != nil {
-		return nil, err
-	}
-	req = req.WithContext(ctx)
-	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
-		return nil, err
-	}
-	return c.Client.Do(req)
-}
-
-// GetListingsInfo DEX Metadata
-//
-// Returns all static metadata for one or more decentralised exchanges. This information includes details like launch
-// date, logo, official website URL, social links, and market fee documentation URL.
-//
-// Corresponds with GET /v4/dex/listings/info (the `GetListingsInfo` operationId).
-func (c *Client) GetListingsInfo(ctx context.Context, params *GetListingsInfoParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
-	req, err := NewGetListingsInfoRequest(c.Server, params)
-	if err != nil {
-		return nil, err
-	}
-	req = req.WithContext(ctx)
-	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
-		return nil, err
-	}
-	return c.Client.Do(req)
-}
-
-// GetLatestListings DEX Listings Latest
-//
-// Returns a paginated list of all decentralised cryptocurrency exchanges including
-// the latest aggregate market data for each exchange. Use the "convert" option to
-// return market values in multiple fiat and cryptocurrency conversions in the same call.
-//
-// Corresponds with GET /v4/dex/listings/quotes (the `GetLatestListings` operationId).
-func (c *Client) GetLatestListings(ctx context.Context, params *GetLatestListingsParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
-	req, err := NewGetLatestListingsRequest(c.Server, params)
-	if err != nil {
-		return nil, err
-	}
-	req = req.WithContext(ctx)
-	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
-		return nil, err
-	}
-	return c.Client.Do(req)
-}
-
-// GetNetworks CoinMarketCap ID Map
-//
-// Returns a list of all networks to unique CoinMarketCap ids.Per our Best Practices we recommend utilizing CMC ID instead of network symbols to securely identify networks with our other endpoints and in your own application logic. Each network returned includes typical identifiers such as name, symbol, and token_address for flexible mapping to id.
-//
-// Corresponds with GET /v4/dex/networks/list (the `GetNetworks` operationId).
-func (c *Client) GetNetworks(ctx context.Context, params *GetNetworksParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
-	req, err := NewGetNetworksRequest(c.Server, params)
-	if err != nil {
-		return nil, err
-	}
-	req = req.WithContext(ctx)
-	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
-		return nil, err
-	}
-	return c.Client.Do(req)
-}
-
-// GetPairsHistoricalOHLCV OHLCV Historical
-//
-// Returns historical OHLCV (Open, High, Low, Close, Volume) data along with market cap for any spot pairs using time interval parameters.
-//
-// Corresponds with GET /v4/dex/pairs/ohlcv/historical (the `GetPairsHistoricalOHLCV` operationId).
-func (c *Client) GetPairsHistoricalOHLCV(ctx context.Context, params *GetPairsHistoricalOHLCVParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
-	req, err := NewGetPairsHistoricalOHLCVRequest(c.Server, params)
-	if err != nil {
-		return nil, err
-	}
-	req = req.WithContext(ctx)
-	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
-		return nil, err
-	}
-	return c.Client.Do(req)
-}
-
-// GetPairsLatestOHLCV OHLCV Latest
-//
-// Returns the latest OHLCV (Open, High, Low, Close, Volume) market values for one or more spot pairs for the current UTC day. Since the current UTC day is still active these values are updated frequently. You can find the final calculated OHLCV values for the last completed UTC day along with all historic days using /dex/pairs/ohlcv/historical.
-//
-// Corresponds with GET /v4/dex/pairs/ohlcv/latest (the `GetPairsLatestOHLCV` operationId).
-func (c *Client) GetPairsLatestOHLCV(ctx context.Context, params *GetPairsLatestOHLCVParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
-	req, err := NewGetPairsLatestOHLCVRequest(c.Server, params)
 	if err != nil {
 		return nil, err
 	}
@@ -20275,28 +20794,15 @@ func (c *Client) GetPairsLatestOHLCV(ctx context.Context, params *GetPairsLatest
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v4/dex/pairs/quotes/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v4/dex/pairs/quotes/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Corresponds with GET /v4/dex/pairs/quotes/latest (the `GetLatestPairsQuotes` operationId).
 func (c *Client) GetLatestPairsQuotes(ctx context.Context, params *GetLatestPairsQuotesParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewGetLatestPairsQuotesRequest(c.Server, params)
-	if err != nil {
-		return nil, err
-	}
-	req = req.WithContext(ctx)
-	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
-		return nil, err
-	}
-	return c.Client.Do(req)
-}
-
-// GetPairsLatestTrade Trades Latest
-//
-// Returns up to the latest 100 trades for 1 spot pair. Use the "convert" option to return market values in multiple fiat and cryptocurrency conversions in the same call.
-//
-// Corresponds with GET /v4/dex/pairs/trade/latest (the `GetPairsLatestTrade` operationId).
-func (c *Client) GetPairsLatestTrade(ctx context.Context, params *GetPairsLatestTradeParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
-	req, err := NewGetPairsLatestTradeRequest(c.Server, params)
 	if err != nil {
 		return nil, err
 	}
@@ -20319,11 +20825,43 @@ func (c *Client) GetPairsLatestTrade(ctx context.Context, params *GetPairsLatest
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v4/dex/spot-pairs/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v4/dex/spot-pairs/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Corresponds with GET /v4/dex/spot-pairs/latest (the `GetSpotPairsLatest` operationId).
 func (c *Client) GetSpotPairsLatest(ctx context.Context, params *GetSpotPairsLatestParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewGetSpotPairsLatestRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// GetV5BlockchainStatisticsLatest Blockchain Statistics Latest
+//
+// Returns the latest network statistics of Bitcoin, Litecoin and Ethereum: the newest block, transaction counts, and for proof-of-work chains the mining difficulty, hashrate, block reward and next halving. Pass one or more of the three by `crypto_id`, `slug` or `symbol`.
+//
+// `latest_block_height` counts from 0, the genesis block. `latest_block_timestamp` is the time written in the block itself. On proof-of-work chains the miner sets it, so it can be up to 2 hours ahead of the real time and doesn't always increase from one block to the next.
+//
+// Ethereum is proof-of-stake, so its mining fields are `null`. Its `first_block_timestamp` is the time of block 1, because the genesis block has no timestamp.
+//
+//	**This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+//	- Enterprise
+//
+// **Cache / Update frequency:** Every 10 minutes for Bitcoin and Litecoin, and every 30 seconds for Ethereum.
+// **Plan credit use:** 1 call credit per request.
+// **CMC equivalent page:** No equivalent, this data is only available via API.
+//
+// Corresponds with GET /v5/blockchain/statistics/latest (the `GetV5BlockchainStatisticsLatest` operationId).
+func (c *Client) GetV5BlockchainStatisticsLatest(ctx context.Context, params *GetV5BlockchainStatisticsLatestParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewGetV5BlockchainStatisticsLatestRequest(c.Server, params)
 	if err != nil {
 		return nil, err
 	}
@@ -20581,6 +21119,39 @@ func (c *Client) GetV5CryptocurrencyTokenUnlocksAllocations(ctx context.Context,
 	return c.Client.Do(req)
 }
 
+// GetV5CryptocurrencyTokenUnlocksEvents Token Unlock Events
+//
+// Returns the token unlock events of one cryptocurrency, upcoming or past, each with its date, size, split between allocations and value. This is the **Unlock Events** table on a coin page's **Token Unlocks** tab. By default it returns upcoming events, soonest first. Pass `type=past` for events that already happened, most recent first.
+//
+// By default small unlocks are left out, like the website with its **Small Unlocks** toggle switched off. Pass `include_small_unlocks=true` to include them. `total_size` counts the events after this filter.
+//
+// Upcoming events are valued at the current price. Past events are valued at the price at or just before the unlock, so the value shows what the tokens were worth then. `value` is `null` when CoinMarketCap has no price for that time, for example before the coin was listed. `quotes[].last_updated` is the time of the price used.
+//
+// For the running total of unlocked supply over time, use [/v5/cryptocurrency/token-unlocks/schedule](/pro-api-reference/cryptocurrency#token-unlock-schedule).
+//
+//	**This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+//	- Startup
+//	- Growth
+//	- Professional
+//	- Enterprise
+//
+// **Cache / Update frequency:** Every 60 seconds or faster.
+// **Plan credit use:** 1 call credit per 100 events returned (rounded up, minimum 1), plus 1 credit per `convert` / `convert_id` option beyond the first.
+// **CMC equivalent page:** the Unlock Events table on a coin page's Token Unlocks tab, e.g. [coinmarketcap.com/currencies/ethena/#token_unlocks](https://coinmarketcap.com/currencies/ethena/#token_unlocks)
+//
+// Corresponds with GET /v5/cryptocurrency/token-unlocks/events (the `GetV5CryptocurrencyTokenUnlocksEvents` operationId).
+func (c *Client) GetV5CryptocurrencyTokenUnlocksEvents(ctx context.Context, params *GetV5CryptocurrencyTokenUnlocksEventsParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewGetV5CryptocurrencyTokenUnlocksEventsRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
 // GetV5CryptocurrencyTokenUnlocksLatest Token Unlocks Latest
 //
 // Returns the current token unlock state of the cryptocurrencies you pass by `crypto_id`, `crypto_slug` or `symbol`: unlocked, locked and untracked supply, the unlocked market cap, the next unlock, and whether the project reported the schedule itself. This is the summary at the top of the **Token Unlocks** tab on a coin page. Each coin is the same object that [/v5/cryptocurrency/token-unlocks/list](/pro-api-reference/cryptocurrency#token-unlocks-list) returns, in the order you requested, without paging or sorting. Inactive coins are returned too. You can pass up to 100 identifiers per request.
@@ -20635,6 +21206,153 @@ func (c *Client) GetV5CryptocurrencyTokenUnlocksLatest(ctx context.Context, para
 // Corresponds with GET /v5/cryptocurrency/token-unlocks/list (the `GetV5CryptocurrencyTokenUnlocksList` operationId).
 func (c *Client) GetV5CryptocurrencyTokenUnlocksList(ctx context.Context, params *GetV5CryptocurrencyTokenUnlocksListParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewGetV5CryptocurrencyTokenUnlocksListRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// GetV5CryptocurrencyTokenUnlocksSchedule Token Unlock Schedule
+//
+// Returns how many tokens of one cryptocurrency are unlocked at each point in time, past and future, in total and per allocation. Use it to answer "how much will be unlocked by this date". This is the **Unlock Schedule** chart on a coin page's **Token Unlocks** tab.
+//
+// By default it returns one point per week for the whole schedule, from the first unlock to the date everything is vested. Points fall on 00:00 UTC, on Mondays for `interval=1w`, and run oldest first. Each point is a running total that includes every unlock up to that time.
+//
+// With `interval=1d`, a request covers at most 366 days. Without dates, it returns the 183 days before today to the 182 days after. With only `time_start` it ends 365 days later, and with only `time_end` it starts 365 days earlier. A date range outside the schedule isn't an error: `points` is empty.
+//
+// Allocations are in the same order as in [/v5/cryptocurrency/token-unlocks/allocations](/pro-api-reference/cryptocurrency#token-unlock-allocations). For single unlocks and their value, use [/v5/cryptocurrency/token-unlocks/events](/pro-api-reference/cryptocurrency#token-unlock-events).
+//
+//	**This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+//	- Startup
+//	- Growth
+//	- Professional
+//	- Enterprise
+//
+// **Cache / Update frequency:** Every 60 seconds or faster.
+// **Plan credit use:** 1 call credit per request.
+// **CMC equivalent page:** the Unlock Schedule chart on a coin page's Token Unlocks tab, e.g. [coinmarketcap.com/currencies/arbitrum/#token_unlocks](https://coinmarketcap.com/currencies/arbitrum/#token_unlocks)
+//
+// Corresponds with GET /v5/cryptocurrency/token-unlocks/schedule (the `GetV5CryptocurrencyTokenUnlocksSchedule` operationId).
+func (c *Client) GetV5CryptocurrencyTokenUnlocksSchedule(ctx context.Context, params *GetV5CryptocurrencyTokenUnlocksScheduleParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewGetV5CryptocurrencyTokenUnlocksScheduleRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// GetV5DerivativesLiquidationsMapCryptocurrencyList Liquidation Map Cryptocurrency List
+//
+// Returns the cryptocurrencies that have a liquidation map, with the number of markets behind each one and the date its history starts. Start here to see which coins you can pass to [/v5/derivatives/liquidations-map/latest](/pro-api-reference/derivatives#liquidation-map-latest). The list is sorted by CoinMarketCap rank.
+//
+// A liquidation map shows the prices at which open leveraged positions would be liquidated. The levels cover Hyperliquid only, and come from the open positions on-chain (`method` is `exact`).
+//
+// For the single markets of a coin, use [/v5/derivatives/liquidations-map/market-pairs/list](/pro-api-reference/derivatives#liquidation-map-market-pairs-list).
+//
+//	**This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+//	- Basic
+//	- Builder
+//	- Startup
+//	- Growth
+//	- Professional
+//	- Enterprise
+//
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v5/derivatives/liquidations-map/cryptocurrency/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
+//
+// **Cache / Update frequency:** Every 10 minutes.
+// **Plan credit use:** No credit is used.
+// **CMC equivalent page:** the coin selector on [coinmarketcap.com/charts/liquidation-map/](https://coinmarketcap.com/charts/liquidation-map/)
+//
+// Corresponds with GET /v5/derivatives/liquidations-map/cryptocurrency/list (the `GetV5DerivativesLiquidationsMapCryptocurrencyList` operationId).
+func (c *Client) GetV5DerivativesLiquidationsMapCryptocurrencyList(ctx context.Context, params *GetV5DerivativesLiquidationsMapCryptocurrencyListParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewGetV5DerivativesLiquidationsMapCryptocurrencyListRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// GetV5DerivativesLiquidationsMapLatest Liquidation Map Latest
+//
+// Returns the current liquidation levels of one cryptocurrency or one market: for each price band, the value of the long or short positions that would be liquidated if the price reached it. The levels cover Hyperliquid only, as on the [CoinMarketCap liquidation map](https://coinmarketcap.com/charts/liquidation-map/), and come from the open positions on-chain. For liquidations that already happened, use [/v5/derivatives/liquidations/cryptocurrency/list/latest](/pro-api-reference/derivatives#latest-liquidations-by-cryptocurrency).
+//
+// Choose one of two scopes:
+//
+// - **One coin:** pass `crypto_id`, `crypto_slug` or `symbol`, plus `method=exact`. All the coin's Hyperliquid markets are added together. [/v5/derivatives/liquidations-map/cryptocurrency/list](/pro-api-reference/derivatives#liquidation-map-cryptocurrency-list) lists the coins.
+// - **One market:** pass `market_id` from [/v5/derivatives/liquidations-map/market-pairs/list](/pro-api-reference/derivatives#liquidation-map-market-pairs-list). `method` isn't needed.
+//
+// `long_levels` are the bands where long positions get liquidated, normally below the mark price. `short_levels` are the same for short positions, normally above it. `long_levels` run from the highest price down and `short_levels` from the lowest price up, and `cumulative_amount` adds up in that order.
+//
+// By default you get the levels within 20% of `mark_price`. Everything further away is summed in `amount_above_range` and `amount_below_range`. Change the range with `price_range_percent`, or pass `all` for every level.
+//
+// A coin or market without liquidation levels isn't an error: the lists are empty, the amounts are `0`, and `method` and `mark_price` are `null`.
+//
+//	**This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+//	- Startup
+//	- Growth
+//	- Professional
+//	- Enterprise
+//
+// **Cache / Update frequency:** Every 60 seconds. `last_updated` shows the time of the snapshot.
+// **Plan credit use:** 1 call credit per request.
+// **CMC equivalent page:** [coinmarketcap.com/charts/liquidation-map/](https://coinmarketcap.com/charts/liquidation-map/)
+//
+// Corresponds with GET /v5/derivatives/liquidations-map/latest (the `GetV5DerivativesLiquidationsMapLatest` operationId).
+func (c *Client) GetV5DerivativesLiquidationsMapLatest(ctx context.Context, params *GetV5DerivativesLiquidationsMapLatestParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewGetV5DerivativesLiquidationsMapLatestRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// GetV5DerivativesLiquidationsMapMarketPairsList Liquidation Map Market Pairs List
+//
+// Returns the derivatives markets that have a liquidation map, one object per market, with its exchange and its base and quote currency. Pass a `market_id` from this list to [/v5/derivatives/liquidations-map/latest](/pro-api-reference/derivatives#liquidation-map-latest) to get the liquidation levels of that market alone.
+//
+// The list covers Hyperliquid only, where the levels come from the open positions on-chain (`method` is `exact`). You can filter it by base coin. The list is sorted by the CoinMarketCap rank of the base coin, then by `market_id`.
+//
+//	**This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+//	- Basic
+//	- Builder
+//	- Startup
+//	- Growth
+//	- Professional
+//	- Enterprise
+//
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v5/derivatives/liquidations-map/market-pairs/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
+//
+// **Cache / Update frequency:** Every 60 seconds.
+// **Plan credit use:** No credit is used.
+// **CMC equivalent page:** the market selector on [coinmarketcap.com/charts/liquidation-map/](https://coinmarketcap.com/charts/liquidation-map/)
+//
+// Corresponds with GET /v5/derivatives/liquidations-map/market-pairs/list (the `GetV5DerivativesLiquidationsMapMarketPairsList` operationId).
+func (c *Client) GetV5DerivativesLiquidationsMapMarketPairsList(ctx context.Context, params *GetV5DerivativesLiquidationsMapMarketPairsListParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewGetV5DerivativesLiquidationsMapMarketPairsListRequest(c.Server, params)
 	if err != nil {
 		return nil, err
 	}
@@ -29892,612 +30610,6 @@ func NewGetV3IndexCMC20LatestRequest(server string) (*http.Request, error) {
 	return req, nil
 }
 
-// NewGetListingsInfoRequest constructs an http.Request for the GetListingsInfo method
-func NewGetListingsInfoRequest(server string, params *GetListingsInfoParams) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v4/dex/listings/info")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if params.ID != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "id", *params.ID, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Aux != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "aux", *params.Aux, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewGetLatestListingsRequest constructs an http.Request for the GetLatestListings method
-func NewGetLatestListingsRequest(server string, params *GetLatestListingsParams) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v4/dex/listings/quotes")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if params.Start != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "start", *params.Start, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Limit != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Sort != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "sort", *params.Sort, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.SortDir != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "sort_dir", *params.SortDir, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Type != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "type", *params.Type, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Aux != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "aux", *params.Aux, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.ConvertID != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "convert_id", *params.ConvertID, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewGetNetworksRequest constructs an http.Request for the GetNetworks method
-func NewGetNetworksRequest(server string, params *GetNetworksParams) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v4/dex/networks/list")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if params.Start != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "start", *params.Start, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Limit != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Sort != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "sort", *params.Sort, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.SortDir != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "sort_dir", *params.SortDir, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Aux != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "aux", *params.Aux, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewGetPairsHistoricalOHLCVRequest constructs an http.Request for the GetPairsHistoricalOHLCV method
-func NewGetPairsHistoricalOHLCVRequest(server string, params *GetPairsHistoricalOHLCVParams) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v4/dex/pairs/ohlcv/historical")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if params.ContractAddress != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "contract_address", *params.ContractAddress, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.NetworkID != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "network_id", *params.NetworkID, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.NetworkSlug != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "network_slug", *params.NetworkSlug, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.TimePeriod != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "time_period", *params.TimePeriod, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.TimeStart != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "time_start", *params.TimeStart, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.TimeEnd != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "time_end", *params.TimeEnd, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Count != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "count", *params.Count, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Interval != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "interval", *params.Interval, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Aux != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "aux", *params.Aux, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.ConvertID != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "convert_id", *params.ConvertID, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.SkipInvalid != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "skip_invalid", *params.SkipInvalid, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.ReverseOrder != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "reverse_order", *params.ReverseOrder, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewGetPairsLatestOHLCVRequest constructs an http.Request for the GetPairsLatestOHLCV method
-func NewGetPairsLatestOHLCVRequest(server string, params *GetPairsLatestOHLCVParams) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v4/dex/pairs/ohlcv/latest")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if params.ContractAddress != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "contract_address", *params.ContractAddress, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.NetworkID != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "network_id", *params.NetworkID, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.NetworkSlug != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "network_slug", *params.NetworkSlug, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Aux != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "aux", *params.Aux, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.ConvertID != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "convert_id", *params.ConvertID, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.SkipInvalid != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "skip_invalid", *params.SkipInvalid, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.ReverseOrder != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "reverse_order", *params.ReverseOrder, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
 // NewGetLatestPairsQuotesRequest constructs an http.Request for the GetLatestPairsQuotes method
 func NewGetLatestPairsQuotesRequest(server string, params *GetLatestPairsQuotesParams) (*http.Request, error) {
 	var err error
@@ -30508,132 +30620,6 @@ func NewGetLatestPairsQuotesRequest(server string, params *GetLatestPairsQuotesP
 	}
 
 	operationPath := fmt.Sprintf("/v4/dex/pairs/quotes/latest")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if params.ContractAddress != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "contract_address", *params.ContractAddress, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.NetworkID != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "network_id", *params.NetworkID, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.NetworkSlug != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "network_slug", *params.NetworkSlug, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Aux != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "aux", *params.Aux, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.ConvertID != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "convert_id", *params.ConvertID, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.SkipInvalid != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "skip_invalid", *params.SkipInvalid, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.ReverseOrder != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "reverse_order", *params.ReverseOrder, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewGetPairsLatestTradeRequest constructs an http.Request for the GetPairsLatestTrade method
-func NewGetPairsLatestTradeRequest(server string, params *GetPairsLatestTradeParams) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v4/dex/pairs/trade/latest")
 	if operationPath[0] == '/' {
 		operationPath = "." + operationPath
 	}
@@ -31093,6 +31079,96 @@ func NewGetSpotPairsLatestRequest(server string, params *GetSpotPairsLatestParam
 		if params.ConvertID != nil {
 
 			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "convert_id", *params.ConvertID, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if encoded := queryValues.Encode(); encoded != "" {
+			rawQueryFragments = append(rawQueryFragments, encoded)
+		}
+		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewGetV5BlockchainStatisticsLatestRequest constructs an http.Request for the GetV5BlockchainStatisticsLatest method
+func NewGetV5BlockchainStatisticsLatestRequest(server string, params *GetV5BlockchainStatisticsLatestParams) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v5/blockchain/statistics/latest")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		// queryValues collects non-styled parameters (passthrough, JSON)
+		// that are safe to round-trip through url.Values.Encode().
+		queryValues := queryURL.Query()
+		// rawQueryFragments collects pre-encoded query fragments from
+		// styled parameters, preserving literal commas as delimiters
+		// per the OpenAPI spec (e.g. "color=blue,black,brown").
+		var rawQueryFragments []string
+
+		if params.CryptoID != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "crypto_id", *params.CryptoID, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.Slug != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "slug", *params.Slug, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.Symbol != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "symbol", *params.Symbol, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.SkipInvalid != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "skip_invalid", *params.SkipInvalid, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "boolean", Format: ""}); err != nil {
 				return nil, err
 			} else {
 				for _, qp := range strings.Split(queryFrag, "&") {
@@ -31892,6 +31968,156 @@ func NewGetV5CryptocurrencyTokenUnlocksAllocationsRequest(server string, params 
 	return req, nil
 }
 
+// NewGetV5CryptocurrencyTokenUnlocksEventsRequest constructs an http.Request for the GetV5CryptocurrencyTokenUnlocksEvents method
+func NewGetV5CryptocurrencyTokenUnlocksEventsRequest(server string, params *GetV5CryptocurrencyTokenUnlocksEventsParams) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v5/cryptocurrency/token-unlocks/events")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		// queryValues collects non-styled parameters (passthrough, JSON)
+		// that are safe to round-trip through url.Values.Encode().
+		queryValues := queryURL.Query()
+		// rawQueryFragments collects pre-encoded query fragments from
+		// styled parameters, preserving literal commas as delimiters
+		// per the OpenAPI spec (e.g. "color=blue,black,brown").
+		var rawQueryFragments []string
+
+		if params.CryptoID != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "crypto_id", *params.CryptoID, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.CryptoSlug != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "crypto_slug", *params.CryptoSlug, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.Symbol != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "symbol", *params.Symbol, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.Type != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "type", *params.Type, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.IncludeSmallUnlocks != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "include_small_unlocks", *params.IncludeSmallUnlocks, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "boolean", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.Start != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "start", *params.Start, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.Limit != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.Convert != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "convert", *params.Convert, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.ConvertID != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "convert_id", *params.ConvertID, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if encoded := queryValues.Encode(); encoded != "" {
+			rawQueryFragments = append(rawQueryFragments, encoded)
+		}
+		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
 // NewGetV5CryptocurrencyTokenUnlocksLatestRequest constructs an http.Request for the GetV5CryptocurrencyTokenUnlocksLatest method
 func NewGetV5CryptocurrencyTokenUnlocksLatestRequest(server string, params *GetV5CryptocurrencyTokenUnlocksLatestParams) (*http.Request, error) {
 	var err error
@@ -32169,6 +32395,546 @@ func NewGetV5CryptocurrencyTokenUnlocksListRequest(server string, params *GetV5C
 		if params.ConvertID != nil {
 
 			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "convert_id", *params.ConvertID, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if encoded := queryValues.Encode(); encoded != "" {
+			rawQueryFragments = append(rawQueryFragments, encoded)
+		}
+		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewGetV5CryptocurrencyTokenUnlocksScheduleRequest constructs an http.Request for the GetV5CryptocurrencyTokenUnlocksSchedule method
+func NewGetV5CryptocurrencyTokenUnlocksScheduleRequest(server string, params *GetV5CryptocurrencyTokenUnlocksScheduleParams) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v5/cryptocurrency/token-unlocks/schedule")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		// queryValues collects non-styled parameters (passthrough, JSON)
+		// that are safe to round-trip through url.Values.Encode().
+		queryValues := queryURL.Query()
+		// rawQueryFragments collects pre-encoded query fragments from
+		// styled parameters, preserving literal commas as delimiters
+		// per the OpenAPI spec (e.g. "color=blue,black,brown").
+		var rawQueryFragments []string
+
+		if params.CryptoID != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "crypto_id", *params.CryptoID, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.CryptoSlug != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "crypto_slug", *params.CryptoSlug, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.Symbol != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "symbol", *params.Symbol, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.TimeStart != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "time_start", *params.TimeStart, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.TimeEnd != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "time_end", *params.TimeEnd, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.Interval != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "interval", *params.Interval, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if encoded := queryValues.Encode(); encoded != "" {
+			rawQueryFragments = append(rawQueryFragments, encoded)
+		}
+		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewGetV5DerivativesLiquidationsMapCryptocurrencyListRequest constructs an http.Request for the GetV5DerivativesLiquidationsMapCryptocurrencyList method
+func NewGetV5DerivativesLiquidationsMapCryptocurrencyListRequest(server string, params *GetV5DerivativesLiquidationsMapCryptocurrencyListParams) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v5/derivatives/liquidations-map/cryptocurrency/list")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		// queryValues collects non-styled parameters (passthrough, JSON)
+		// that are safe to round-trip through url.Values.Encode().
+		queryValues := queryURL.Query()
+		// rawQueryFragments collects pre-encoded query fragments from
+		// styled parameters, preserving literal commas as delimiters
+		// per the OpenAPI spec (e.g. "color=blue,black,brown").
+		var rawQueryFragments []string
+
+		if params.CryptoID != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "crypto_id", *params.CryptoID, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.CryptoSlug != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "crypto_slug", *params.CryptoSlug, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.Symbol != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "symbol", *params.Symbol, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.Method != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "method", *params.Method, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.SkipInvalid != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "skip_invalid", *params.SkipInvalid, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "boolean", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.Start != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "start", *params.Start, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.Limit != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if encoded := queryValues.Encode(); encoded != "" {
+			rawQueryFragments = append(rawQueryFragments, encoded)
+		}
+		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewGetV5DerivativesLiquidationsMapLatestRequest constructs an http.Request for the GetV5DerivativesLiquidationsMapLatest method
+func NewGetV5DerivativesLiquidationsMapLatestRequest(server string, params *GetV5DerivativesLiquidationsMapLatestParams) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v5/derivatives/liquidations-map/latest")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		// queryValues collects non-styled parameters (passthrough, JSON)
+		// that are safe to round-trip through url.Values.Encode().
+		queryValues := queryURL.Query()
+		// rawQueryFragments collects pre-encoded query fragments from
+		// styled parameters, preserving literal commas as delimiters
+		// per the OpenAPI spec (e.g. "color=blue,black,brown").
+		var rawQueryFragments []string
+
+		if params.CryptoID != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "crypto_id", *params.CryptoID, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.CryptoSlug != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "crypto_slug", *params.CryptoSlug, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.Symbol != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "symbol", *params.Symbol, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.MarketID != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "market_id", *params.MarketID, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.Method != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "method", *params.Method, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.PriceRangePercent != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "price_range_percent", *params.PriceRangePercent, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.AmountMin != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "amount_min", *params.AmountMin, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "number", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.Convert != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "convert", *params.Convert, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.ConvertID != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "convert_id", *params.ConvertID, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if encoded := queryValues.Encode(); encoded != "" {
+			rawQueryFragments = append(rawQueryFragments, encoded)
+		}
+		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewGetV5DerivativesLiquidationsMapMarketPairsListRequest constructs an http.Request for the GetV5DerivativesLiquidationsMapMarketPairsList method
+func NewGetV5DerivativesLiquidationsMapMarketPairsListRequest(server string, params *GetV5DerivativesLiquidationsMapMarketPairsListParams) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v5/derivatives/liquidations-map/market-pairs/list")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		// queryValues collects non-styled parameters (passthrough, JSON)
+		// that are safe to round-trip through url.Values.Encode().
+		queryValues := queryURL.Query()
+		// rawQueryFragments collects pre-encoded query fragments from
+		// styled parameters, preserving literal commas as delimiters
+		// per the OpenAPI spec (e.g. "color=blue,black,brown").
+		var rawQueryFragments []string
+
+		if params.CryptoID != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "crypto_id", *params.CryptoID, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.CryptoSlug != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "crypto_slug", *params.CryptoSlug, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.Symbol != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "symbol", *params.Symbol, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.ExchangeID != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "exchange_id", *params.ExchangeID, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.ExchangeSlug != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "exchange_slug", *params.ExchangeSlug, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.Method != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "method", *params.Method, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.SkipInvalid != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "skip_invalid", *params.SkipInvalid, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "boolean", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.Start != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "start", *params.Start, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.Limit != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
 				return nil, err
 			} else {
 				for _, qp := range strings.Split(queryFrag, "&") {
@@ -33894,7 +34660,11 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/altcoin-season-index/historical`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/altcoin-season-index/historical`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** Every 15 minutes.
 	// **Plan credit use:** 1 API call credit per request.
@@ -33916,7 +34686,11 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/altcoin-season-index/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/altcoin-season-index/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** Every 15 minutes.
 	// **Plan credit use:** 1 API call credit per request.
@@ -33926,7 +34700,9 @@ type ClientWithResponsesInterface interface {
 	// Corresponds with GET /v1/altcoin-season-index/latest (the `GetV1AltcoinSeasonIndexLatest` operationId).
 	GetV1AltcoinSeasonIndexLatestWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*GetV1AltcoinSeasonIndexLatestResponse, error)
 
-	// GetV1BlockchainStatisticsLatestWithResponse Statistics Latest
+	// GetV1BlockchainStatisticsLatestWithResponse Statistics Latest v1 (deprecated)
+	//
+	// **Deprecated.** Use [/v5/blockchain/statistics/latest](/pro-api-reference/crypto-others#blockchain-statistics-latest) instead.
 	//
 	// Returns the latest blockchain statistics data for 1 or more blockchains. Bitcoin, Litecoin, and Ethereum are currently supported. Additional blockchains will be made available on a regular basis.
 	//
@@ -33940,13 +34716,15 @@ type ClientWithResponsesInterface interface {
 	//   - ~~Professional~~
 	//   - Enterprise
 	//
-	// **Cache / Update frequency:** Every 15 seconds.
+	// **Cache / Update frequency:** Every 10 minutes for Bitcoin and Litecoin, and every 30 seconds for Ethereum.
 	// **Plan credit use:** 1 call credit per request.
 	// **CMC equivalent pages:** Our blockchain explorer pages like [blockchain.coinmarketcap.com/](https://blockchain.coinmarketcap.com/).
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with GET /v1/blockchain/statistics/latest (the `GetV1BlockchainStatisticsLatest` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV1BlockchainStatisticsLatestWithResponse(ctx context.Context, params *GetV1BlockchainStatisticsLatestParams, reqEditors ...RequestEditorFn) (*GetV1BlockchainStatisticsLatestResponse, error)
 
 	// GetV1CommunityTrendingTokenWithResponse Community Trending Tokens
@@ -34109,7 +34887,11 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/cryptocurrency/categories`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/cryptocurrency/categories`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** Every 5 to 15 minutes.
 	// **Plan credit use:** 1 API call credit per request + 1 call credit per 200 cryptocurrencies returned (rounded up) and 1 call credit per `convert` option beyond the first.
@@ -34132,7 +34914,11 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/cryptocurrency/category`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/cryptocurrency/category`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** For cryptocurrency quotes, every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others. Every 5 to 15 minutes for category statistics.
 	// **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up) and 1 call credit per `convert` option beyond the first.
@@ -34163,6 +34949,8 @@ type ClientWithResponsesInterface interface {
 	// Returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with GET /v1/cryptocurrency/info (the `GetV1CryptocurrencyInfo` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV1CryptocurrencyInfoWithResponse(ctx context.Context, params *GetV1CryptocurrencyInfoParams, reqEditors ...RequestEditorFn) (*GetV1CryptocurrencyInfoResponse, error)
 
 	// GetV1CryptocurrencyListingsHistoricalWithResponse Listings Historical
@@ -34251,6 +35039,8 @@ type ClientWithResponsesInterface interface {
 	// Returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with GET /v1/cryptocurrency/listings/latest (the `GetV1CryptocurrencyListingsLatest` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV1CryptocurrencyListingsLatestWithResponse(ctx context.Context, params *GetV1CryptocurrencyListingsLatestParams, reqEditors ...RequestEditorFn) (*GetV1CryptocurrencyListingsLatestResponse, error)
 
 	// GetV1CryptocurrencyListingsNewWithResponse Listings New
@@ -34293,7 +35083,11 @@ type ClientWithResponsesInterface interface {
 	//
 	//   **No credit is needed when querying this endpoint.**
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/cryptocurrency/map`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/cryptocurrency/map`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** Mapping data is updated only as needed, every 30 seconds.
 	// **CMC equivalent pages:** No equivalent, this data is only available via API.
@@ -34324,6 +35118,8 @@ type ClientWithResponsesInterface interface {
 	// Returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with GET /v1/cryptocurrency/market-pairs/latest (the `GetV1CryptocurrencyMarketpairsLatest` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV1CryptocurrencyMarketpairsLatestWithResponse(ctx context.Context, params *GetV1CryptocurrencyMarketpairsLatestParams, reqEditors ...RequestEditorFn) (*GetV1CryptocurrencyMarketpairsLatestResponse, error)
 
 	// GetV1CryptocurrencyMultiplierWithResponse Cryptocurrency Multiplier
@@ -34343,6 +35139,8 @@ type ClientWithResponsesInterface interface {
 	// Returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with GET /v1/cryptocurrency/multiplier (the `GetV1CryptocurrencyMultiplier` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV1CryptocurrencyMultiplierWithResponse(ctx context.Context, params *GetV1CryptocurrencyMultiplierParams, reqEditors ...RequestEditorFn) (*GetV1CryptocurrencyMultiplierResponse, error)
 
 	// GetV1CryptocurrencyOhlcvHistoricalWithResponse OHLCV Historical v1 (deprecated)
@@ -34394,6 +35192,8 @@ type ClientWithResponsesInterface interface {
 	// Returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with GET /v1/cryptocurrency/ohlcv/historical (the `GetV1CryptocurrencyOhlcvHistorical` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV1CryptocurrencyOhlcvHistoricalWithResponse(ctx context.Context, params *GetV1CryptocurrencyOhlcvHistoricalParams, reqEditors ...RequestEditorFn) (*GetV1CryptocurrencyOhlcvHistoricalResponse, error)
 
 	// GetV1CryptocurrencyOhlcvLatestWithResponse OHLCV Latest v1 (deprecated)
@@ -34416,6 +35216,8 @@ type ClientWithResponsesInterface interface {
 	// Returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with GET /v1/cryptocurrency/ohlcv/latest (the `GetV1CryptocurrencyOhlcvLatest` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV1CryptocurrencyOhlcvLatestWithResponse(ctx context.Context, params *GetV1CryptocurrencyOhlcvLatestParams, reqEditors ...RequestEditorFn) (*GetV1CryptocurrencyOhlcvLatestResponse, error)
 
 	// GetV1CryptocurrencyPriceperformancestatsLatestWithResponse Price Performance Stats v1 (deprecated)
@@ -34441,6 +35243,8 @@ type ClientWithResponsesInterface interface {
 	// Returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with GET /v1/cryptocurrency/price-performance-stats/latest (the `GetV1CryptocurrencyPriceperformancestatsLatest` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV1CryptocurrencyPriceperformancestatsLatestWithResponse(ctx context.Context, params *GetV1CryptocurrencyPriceperformancestatsLatestParams, reqEditors ...RequestEditorFn) (*GetV1CryptocurrencyPriceperformancestatsLatestResponse, error)
 
 	// GetV1CryptocurrencyQuotesHistoricalWithResponse Quotes Historical v1 (deprecated)
@@ -34491,6 +35295,8 @@ type ClientWithResponsesInterface interface {
 	// Returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with GET /v1/cryptocurrency/quotes/historical (the `GetV1CryptocurrencyQuotesHistorical` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV1CryptocurrencyQuotesHistoricalWithResponse(ctx context.Context, params *GetV1CryptocurrencyQuotesHistoricalParams, reqEditors ...RequestEditorFn) (*GetV1CryptocurrencyQuotesHistoricalResponse, error)
 
 	// GetV1CryptocurrencyQuotesLatestWithResponse Quotes Latest v1 (deprecated)
@@ -34515,6 +35321,8 @@ type ClientWithResponsesInterface interface {
 	// Returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with GET /v1/cryptocurrency/quotes/latest (the `GetV1CryptocurrencyQuotesLatest` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV1CryptocurrencyQuotesLatestWithResponse(ctx context.Context, params *GetV1CryptocurrencyQuotesLatestParams, reqEditors ...RequestEditorFn) (*GetV1CryptocurrencyQuotesLatestResponse, error)
 
 	// GetV1CryptocurrencyTrendingGainerslosersWithResponse Trending Gainers & Losers
@@ -34624,7 +35432,11 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/count`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/count`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -34643,7 +35455,11 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/detail`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/detail`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -34662,7 +35478,11 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/detail`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/detail`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -34681,7 +35501,11 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -34700,7 +35524,11 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -34751,7 +35579,11 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/liquidity-change/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/liquidity-change/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -34830,7 +35662,11 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/platform/detail`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/platform/detail`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -34849,7 +35685,11 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/platform/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/platform/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -34868,7 +35708,11 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/search`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/search`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -34887,7 +35731,11 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/security/detail`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/security/detail`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -34906,7 +35754,11 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/token`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/token`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -34925,7 +35777,11 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/token-liquidity/query`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/token-liquidity/query`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -34944,7 +35800,11 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/token/pools`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/token/pools`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -34963,7 +35823,11 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/token/price`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/token/price`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -35046,7 +35910,11 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/tokens/transactions`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/tokens/transactions`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -35174,7 +36042,11 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/exchange/map`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/exchange/map`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** Mapping data is updated only as needed, every 30 seconds.
 	// **Plan credit use:** 1 call credit per call.
@@ -35357,7 +36229,11 @@ type ClientWithResponsesInterface interface {
 	// - Professional
 	// - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/global-metrics/quotes/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/global-metrics/quotes/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** Every 5 minutes. When `convert` or `convert_id` is a cryptocurrency, its conversion rate updates every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others.
 	// **Plan credit use:** 1 call credit per call and 1 call credit per `convert` option beyond the first.
@@ -35391,7 +36267,11 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/k-line/candles`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/k-line/candles`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -35417,7 +36297,11 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/k-line/points`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/k-line/points`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -35426,7 +36310,7 @@ type ClientWithResponsesInterface interface {
 
 	// GetV1KeyInfoWithResponse Key Info
 	//
-	// Returns API key details and usage stats. This endpoint can be used to programmatically monitor your key usage compared to the rate limit and daily/monthly credit limits available to your API plan. You may use the Developer Portal's account dashboard as an alternative to this endpoint.
+	// Returns API key details and usage stats. This endpoint can be used to programmatically monitor your key usage compared to the rate limit and monthly credit limit available to your API plan. You may use the Developer Portal's account dashboard as an alternative to this endpoint.
 	//
 	//   **This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
 	//   - Basic
@@ -35438,7 +36322,7 @@ type ClientWithResponsesInterface interface {
 	//
 	//   **Cache / Update frequency:** No cache, this endpoint updates as requests are made with your key.
 	//   **Plan credit use:** No API credit cost. Requests to this endpoint do contribute to your minute based rate limit however.
-	//   **CMC equivalent pages:** Our Developer Portal dashboard for your API Key at [pro.coinmarketcap.com/account](https://pro.coinmarketcap.com/account).
+	//   **CMC equivalent pages:** Our Developer Portal dashboard for your API Key at [coinmarketcap.com/api/dashboard](https://coinmarketcap.com/api/dashboard/).
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -35472,6 +36356,8 @@ type ClientWithResponsesInterface interface {
 	// Returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with GET /v1/partners/flipside-crypto/fcas/listings/latest (the `GetV1PartnersFlipsidecryptoFcasListingsLatest` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV1PartnersFlipsidecryptoFcasListingsLatestWithResponse(ctx context.Context, params *GetV1PartnersFlipsidecryptoFcasListingsLatestParams, reqEditors ...RequestEditorFn) (*GetV1PartnersFlipsidecryptoFcasListingsLatestResponse, error)
 
 	// GetV1PartnersFlipsidecryptoFcasQuotesLatestWithResponse FCAS Quotes Latest (deprecated)
@@ -35501,6 +36387,8 @@ type ClientWithResponsesInterface interface {
 	// Returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with GET /v1/partners/flipside-crypto/fcas/quotes/latest (the `GetV1PartnersFlipsidecryptoFcasQuotesLatest` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV1PartnersFlipsidecryptoFcasQuotesLatestWithResponse(ctx context.Context, params *GetV1PartnersFlipsidecryptoFcasQuotesLatestParams, reqEditors ...RequestEditorFn) (*GetV1PartnersFlipsidecryptoFcasQuotesLatestResponse, error)
 
 	// GetV1SimplePriceWithResponse Simple Price v1 (deprecated)
@@ -35517,7 +36405,11 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/simple/price`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/simple/price`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** Every 60 seconds.
 	// **Plan credit use:** 1 API call credit per request.
@@ -35525,12 +36417,15 @@ type ClientWithResponsesInterface interface {
 	// Returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with GET /v1/simple/price (the `GetV1SimplePrice` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV1SimplePriceWithResponse(ctx context.Context, params *GetV1SimplePriceParams, reqEditors ...RequestEditorFn) (*GetV1SimplePriceResponse, error)
 
-	// GetV1ToolsPostmanWithResponse Postman Conversion v1
+	// GetV1ToolsPostmanWithResponse Postman Collection
 	//
-	// Convert APIs into postman format. You can reference the operation from [this article](https://coinmarketcap.com/alexandria/article/register-for-coinmarketcap-api).
+	// Returns a Postman collection of the CoinMarketCap API, with a ready-made request for the current endpoints. Save the response as a `.json` file and import it into Postman.
 	//
+	// The response is the collection itself, in Postman's v2.1 format, so you can import it as it is. It has no `data` or `status` object around it. After importing, set the collection's `API_KEY` variable to your own key. See [Postman Collection](/developer-tools/postman) for the steps.
 	//
 	//   **This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
 	//   - Basic
@@ -35540,8 +36435,7 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	//   **Technical Notes**
-	//   - Set the env variables in the postman: {{baseUrl}}, {{API_KEY}}
+	// **Plan credit use:** No credit is used.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -35574,6 +36468,8 @@ type ClientWithResponsesInterface interface {
 	// Returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with GET /v1/tools/price-conversion (the `GetV1ToolsPriceconversion` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV1ToolsPriceconversionWithResponse(ctx context.Context, params *GetV1ToolsPriceconversionParams, reqEditors ...RequestEditorFn) (*GetV1ToolsPriceconversionResponse, error)
 
 	// GetV2CryptocurrencyInfoWithResponse Metadata
@@ -35591,7 +36487,11 @@ type ClientWithResponsesInterface interface {
 	// - Professional
 	// - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v2/cryptocurrency/info`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v2/cryptocurrency/info`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** Static data is updated only as needed, every 30 seconds.
 	// **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up).
@@ -35682,6 +36582,8 @@ type ClientWithResponsesInterface interface {
 	// Returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with GET /v2/cryptocurrency/ohlcv/historical (the `GetV2CryptocurrencyOhlcvHistorical` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV2CryptocurrencyOhlcvHistoricalWithResponse(ctx context.Context, params *GetV2CryptocurrencyOhlcvHistoricalParams, reqEditors ...RequestEditorFn) (*GetV2CryptocurrencyOhlcvHistoricalResponse, error)
 
 	// GetV2CryptocurrencyOhlcvLatestWithResponse OHLCV Latest
@@ -35785,6 +36687,8 @@ type ClientWithResponsesInterface interface {
 	// Returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with GET /v2/cryptocurrency/quotes/historical (the `GetV2CryptocurrencyQuotesHistorical` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV2CryptocurrencyQuotesHistoricalWithResponse(ctx context.Context, params *GetV2CryptocurrencyQuotesHistoricalParams, reqEditors ...RequestEditorFn) (*GetV2CryptocurrencyQuotesHistoricalResponse, error)
 
 	// GetV2CryptocurrencyQuotesLatestWithResponse Quotes Latest v2
@@ -35811,6 +36715,8 @@ type ClientWithResponsesInterface interface {
 	// Returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with GET /v2/cryptocurrency/quotes/latest (the `GetV2CryptocurrencyQuotesLatest` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV2CryptocurrencyQuotesLatestWithResponse(ctx context.Context, params *GetV2CryptocurrencyQuotesLatestParams, reqEditors ...RequestEditorFn) (*GetV2CryptocurrencyQuotesLatestResponse, error)
 
 	// GetV2DexMultiplierWithResponse Get token multiplier
@@ -35826,6 +36732,8 @@ type ClientWithResponsesInterface interface {
 	// Returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with GET /v2/dex/multiplier (the `GetV2DexMultiplier` operationId).
+	//
+	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	GetV2DexMultiplierWithResponse(ctx context.Context, params *GetV2DexMultiplierParams, reqEditors ...RequestEditorFn) (*GetV2DexMultiplierResponse, error)
 
 	// GetV2SimplePriceWithResponse Simple Price
@@ -35842,7 +36750,11 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v2/simple/price`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v2/simple/price`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 	// **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up), plus 1 credit per `convert` / `convert_id` option beyond the first. The `include_*` flags do not add credits.
@@ -35852,7 +36764,7 @@ type ClientWithResponsesInterface interface {
 	// Corresponds with GET /v2/simple/price (the `GetV2SimplePrice` operationId).
 	GetV2SimplePriceWithResponse(ctx context.Context, params *GetV2SimplePriceParams, reqEditors ...RequestEditorFn) (*GetV2SimplePriceResponse, error)
 
-	// GetV2ToolsPriceconversionWithResponse Price Conversion v2
+	// GetV2ToolsPriceconversionWithResponse Price Conversion
 	//
 	// Convert an amount of one cryptocurrency or fiat currency into one or more different currencies utilizing the latest market rate for each currency. You may optionally pass a historical timestamp as `time` to convert values based on historical rates (as your API plan supports).
 	//
@@ -35873,7 +36785,11 @@ type ClientWithResponsesInterface interface {
 	// - Professional (Latest market price conversions + 12 months historical)
 	// - Enterprise (Latest market price conversions + up to 6 years historical)
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v2/tools/price-conversion`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v2/tools/price-conversion`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** Every 5 seconds for the rates of the top 500 cryptocurrencies (`cmc_rank` 1 to 500), every 15 seconds for other cryptocurrencies, and every 60 seconds for fiat currency rates.
 	// **Plan credit use:** 1 call credit per call and 1 call credit per `convert` option beyond the first.
@@ -35916,7 +36832,11 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/cryptocurrency/listings/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/cryptocurrency/listings/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 	// **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up) and 1 call credit per \`convert\` option beyond the first.
@@ -35996,7 +36916,11 @@ type ClientWithResponsesInterface interface {
 	// - Professional
 	// - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/cryptocurrency/quotes/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/cryptocurrency/quotes/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 	// **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up) and 1 call credit per \`convert\` option beyond the first.
@@ -36023,7 +36947,11 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** Every 15 seconds.
 	// **Plan credit use:** 1 API call credit per request no matter query size.
@@ -36048,7 +36976,11 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:**  Every 15 minutes.
 	// **Plan credit use:** 1 call credit per request.
@@ -36073,7 +37005,11 @@ type ClientWithResponsesInterface interface {
 	//  - Professional
 	//  - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/index/cmc100-historical`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/index/cmc100-historical`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** Every 5 minutes.
 	// **Plan credit use:** 1 API call credit per request no matter query size.
@@ -36098,7 +37034,11 @@ type ClientWithResponsesInterface interface {
 	//  - Professional
 	//  - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/index/cmc100-latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/index/cmc100-latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** Every 5 minutes.
 	// **Plan credit use:** 1 call credit per API call.
@@ -36123,7 +37063,11 @@ type ClientWithResponsesInterface interface {
 	//  - Professional
 	//  - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/index/cmc20-historical`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/index/cmc20-historical`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** Every 5 minutes.
 	// **Plan credit use:** 1 API call credit per request no matter query size.
@@ -36148,7 +37092,11 @@ type ClientWithResponsesInterface interface {
 	//  - Professional
 	//  - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/index/cmc20-latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/index/cmc20-latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// **Cache / Update frequency:** Every 5 minutes.
 	// **Plan credit use:** 1 call credit per API call.
@@ -36158,54 +37106,6 @@ type ClientWithResponsesInterface interface {
 	//
 	// Corresponds with GET /v3/index/cmc20-latest (the `GetV3IndexCMC20Latest` operationId).
 	GetV3IndexCMC20LatestWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*GetV3IndexCMC20LatestResponse, error)
-
-	// GetListingsInfoWithResponse DEX Metadata
-	//
-	// Returns all static metadata for one or more decentralised exchanges. This information includes details like launch
-	// date, logo, official website URL, social links, and market fee documentation URL.
-	//
-	// Returns a wrapper object for the known response body format(s).
-	//
-	// Corresponds with GET /v4/dex/listings/info (the `GetListingsInfo` operationId).
-	GetListingsInfoWithResponse(ctx context.Context, params *GetListingsInfoParams, reqEditors ...RequestEditorFn) (*GetListingsInfoResponse, error)
-
-	// GetLatestListingsWithResponse DEX Listings Latest
-	//
-	// Returns a paginated list of all decentralised cryptocurrency exchanges including
-	// the latest aggregate market data for each exchange. Use the "convert" option to
-	// return market values in multiple fiat and cryptocurrency conversions in the same call.
-	//
-	// Returns a wrapper object for the known response body format(s).
-	//
-	// Corresponds with GET /v4/dex/listings/quotes (the `GetLatestListings` operationId).
-	GetLatestListingsWithResponse(ctx context.Context, params *GetLatestListingsParams, reqEditors ...RequestEditorFn) (*GetLatestListingsResponse, error)
-
-	// GetNetworksWithResponse CoinMarketCap ID Map
-	//
-	// Returns a list of all networks to unique CoinMarketCap ids.Per our Best Practices we recommend utilizing CMC ID instead of network symbols to securely identify networks with our other endpoints and in your own application logic. Each network returned includes typical identifiers such as name, symbol, and token_address for flexible mapping to id.
-	//
-	// Returns a wrapper object for the known response body format(s).
-	//
-	// Corresponds with GET /v4/dex/networks/list (the `GetNetworks` operationId).
-	GetNetworksWithResponse(ctx context.Context, params *GetNetworksParams, reqEditors ...RequestEditorFn) (*GetNetworksResponse, error)
-
-	// GetPairsHistoricalOHLCVWithResponse OHLCV Historical
-	//
-	// Returns historical OHLCV (Open, High, Low, Close, Volume) data along with market cap for any spot pairs using time interval parameters.
-	//
-	// Returns a wrapper object for the known response body format(s).
-	//
-	// Corresponds with GET /v4/dex/pairs/ohlcv/historical (the `GetPairsHistoricalOHLCV` operationId).
-	GetPairsHistoricalOHLCVWithResponse(ctx context.Context, params *GetPairsHistoricalOHLCVParams, reqEditors ...RequestEditorFn) (*GetPairsHistoricalOHLCVResponse, error)
-
-	// GetPairsLatestOHLCVWithResponse OHLCV Latest
-	//
-	// Returns the latest OHLCV (Open, High, Low, Close, Volume) market values for one or more spot pairs for the current UTC day. Since the current UTC day is still active these values are updated frequently. You can find the final calculated OHLCV values for the last completed UTC day along with all historic days using /dex/pairs/ohlcv/historical.
-	//
-	// Returns a wrapper object for the known response body format(s).
-	//
-	// Corresponds with GET /v4/dex/pairs/ohlcv/latest (the `GetPairsLatestOHLCV` operationId).
-	GetPairsLatestOHLCVWithResponse(ctx context.Context, params *GetPairsLatestOHLCVParams, reqEditors ...RequestEditorFn) (*GetPairsLatestOHLCVResponse, error)
 
 	// GetLatestPairsQuotesWithResponse Quotes Latest
 	//
@@ -36219,21 +37119,16 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v4/dex/pairs/quotes/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v4/dex/pairs/quotes/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with GET /v4/dex/pairs/quotes/latest (the `GetLatestPairsQuotes` operationId).
 	GetLatestPairsQuotesWithResponse(ctx context.Context, params *GetLatestPairsQuotesParams, reqEditors ...RequestEditorFn) (*GetLatestPairsQuotesResponse, error)
-
-	// GetPairsLatestTradeWithResponse Trades Latest
-	//
-	// Returns up to the latest 100 trades for 1 spot pair. Use the "convert" option to return market values in multiple fiat and cryptocurrency conversions in the same call.
-	//
-	// Returns a wrapper object for the known response body format(s).
-	//
-	// Corresponds with GET /v4/dex/pairs/trade/latest (the `GetPairsLatestTrade` operationId).
-	GetPairsLatestTradeWithResponse(ctx context.Context, params *GetPairsLatestTradeParams, reqEditors ...RequestEditorFn) (*GetPairsLatestTradeResponse, error)
 
 	// GetSpotPairsLatestWithResponse Pairs Listings Latest
 	//
@@ -36247,12 +37142,36 @@ type ClientWithResponsesInterface interface {
 	//   - Professional
 	//   - Enterprise
 	//
-	// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v4/dex/spot-pairs/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v4/dex/spot-pairs/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with GET /v4/dex/spot-pairs/latest (the `GetSpotPairsLatest` operationId).
 	GetSpotPairsLatestWithResponse(ctx context.Context, params *GetSpotPairsLatestParams, reqEditors ...RequestEditorFn) (*GetSpotPairsLatestResponse, error)
+
+	// GetV5BlockchainStatisticsLatestWithResponse Blockchain Statistics Latest
+	//
+	// Returns the latest network statistics of Bitcoin, Litecoin and Ethereum: the newest block, transaction counts, and for proof-of-work chains the mining difficulty, hashrate, block reward and next halving. Pass one or more of the three by `crypto_id`, `slug` or `symbol`.
+	//
+	// `latest_block_height` counts from 0, the genesis block. `latest_block_timestamp` is the time written in the block itself. On proof-of-work chains the miner sets it, so it can be up to 2 hours ahead of the real time and doesn't always increase from one block to the next.
+	//
+	// Ethereum is proof-of-stake, so its mining fields are `null`. Its `first_block_timestamp` is the time of block 1, because the genesis block has no timestamp.
+	//
+	//   **This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+	//   - Enterprise
+	//
+	// **Cache / Update frequency:** Every 10 minutes for Bitcoin and Litecoin, and every 30 seconds for Ethereum.
+	// **Plan credit use:** 1 call credit per request.
+	// **CMC equivalent page:** No equivalent, this data is only available via API.
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /v5/blockchain/statistics/latest (the `GetV5BlockchainStatisticsLatest` operationId).
+	GetV5BlockchainStatisticsLatestWithResponse(ctx context.Context, params *GetV5BlockchainStatisticsLatestParams, reqEditors ...RequestEditorFn) (*GetV5BlockchainStatisticsLatestResponse, error)
 
 	// GetV5CmcAiCoinsLatestWithResponse Coin Insights Latest
 	//
@@ -36453,6 +37372,31 @@ type ClientWithResponsesInterface interface {
 	// Corresponds with GET /v5/cryptocurrency/token-unlocks/allocations (the `GetV5CryptocurrencyTokenUnlocksAllocations` operationId).
 	GetV5CryptocurrencyTokenUnlocksAllocationsWithResponse(ctx context.Context, params *GetV5CryptocurrencyTokenUnlocksAllocationsParams, reqEditors ...RequestEditorFn) (*GetV5CryptocurrencyTokenUnlocksAllocationsResponse, error)
 
+	// GetV5CryptocurrencyTokenUnlocksEventsWithResponse Token Unlock Events
+	//
+	// Returns the token unlock events of one cryptocurrency, upcoming or past, each with its date, size, split between allocations and value. This is the **Unlock Events** table on a coin page's **Token Unlocks** tab. By default it returns upcoming events, soonest first. Pass `type=past` for events that already happened, most recent first.
+	//
+	// By default small unlocks are left out, like the website with its **Small Unlocks** toggle switched off. Pass `include_small_unlocks=true` to include them. `total_size` counts the events after this filter.
+	//
+	// Upcoming events are valued at the current price. Past events are valued at the price at or just before the unlock, so the value shows what the tokens were worth then. `value` is `null` when CoinMarketCap has no price for that time, for example before the coin was listed. `quotes[].last_updated` is the time of the price used.
+	//
+	// For the running total of unlocked supply over time, use [/v5/cryptocurrency/token-unlocks/schedule](/pro-api-reference/cryptocurrency#token-unlock-schedule).
+	//
+	//   **This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+	//   - Startup
+	//   - Growth
+	//   - Professional
+	//   - Enterprise
+	//
+	// **Cache / Update frequency:** Every 60 seconds or faster.
+	// **Plan credit use:** 1 call credit per 100 events returned (rounded up, minimum 1), plus 1 credit per `convert` / `convert_id` option beyond the first.
+	// **CMC equivalent page:** the Unlock Events table on a coin page's Token Unlocks tab, e.g. [coinmarketcap.com/currencies/ethena/#token_unlocks](https://coinmarketcap.com/currencies/ethena/#token_unlocks)
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /v5/cryptocurrency/token-unlocks/events (the `GetV5CryptocurrencyTokenUnlocksEvents` operationId).
+	GetV5CryptocurrencyTokenUnlocksEventsWithResponse(ctx context.Context, params *GetV5CryptocurrencyTokenUnlocksEventsParams, reqEditors ...RequestEditorFn) (*GetV5CryptocurrencyTokenUnlocksEventsResponse, error)
+
 	// GetV5CryptocurrencyTokenUnlocksLatestWithResponse Token Unlocks Latest
 	//
 	// Returns the current token unlock state of the cryptocurrencies you pass by `crypto_id`, `crypto_slug` or `symbol`: unlocked, locked and untracked supply, the unlocked market cap, the next unlock, and whether the project reported the schedule itself. This is the summary at the top of the **Token Unlocks** tab on a coin page. Each coin is the same object that [/v5/cryptocurrency/token-unlocks/list](/pro-api-reference/cryptocurrency#token-unlocks-list) returns, in the order you requested, without paging or sorting. Inactive coins are returned too. You can pass up to 100 identifiers per request.
@@ -36500,6 +37444,121 @@ type ClientWithResponsesInterface interface {
 	//
 	// Corresponds with GET /v5/cryptocurrency/token-unlocks/list (the `GetV5CryptocurrencyTokenUnlocksList` operationId).
 	GetV5CryptocurrencyTokenUnlocksListWithResponse(ctx context.Context, params *GetV5CryptocurrencyTokenUnlocksListParams, reqEditors ...RequestEditorFn) (*GetV5CryptocurrencyTokenUnlocksListResponse, error)
+
+	// GetV5CryptocurrencyTokenUnlocksScheduleWithResponse Token Unlock Schedule
+	//
+	// Returns how many tokens of one cryptocurrency are unlocked at each point in time, past and future, in total and per allocation. Use it to answer "how much will be unlocked by this date". This is the **Unlock Schedule** chart on a coin page's **Token Unlocks** tab.
+	//
+	// By default it returns one point per week for the whole schedule, from the first unlock to the date everything is vested. Points fall on 00:00 UTC, on Mondays for `interval=1w`, and run oldest first. Each point is a running total that includes every unlock up to that time.
+	//
+	// With `interval=1d`, a request covers at most 366 days. Without dates, it returns the 183 days before today to the 182 days after. With only `time_start` it ends 365 days later, and with only `time_end` it starts 365 days earlier. A date range outside the schedule isn't an error: `points` is empty.
+	//
+	// Allocations are in the same order as in [/v5/cryptocurrency/token-unlocks/allocations](/pro-api-reference/cryptocurrency#token-unlock-allocations). For single unlocks and their value, use [/v5/cryptocurrency/token-unlocks/events](/pro-api-reference/cryptocurrency#token-unlock-events).
+	//
+	//   **This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+	//   - Startup
+	//   - Growth
+	//   - Professional
+	//   - Enterprise
+	//
+	// **Cache / Update frequency:** Every 60 seconds or faster.
+	// **Plan credit use:** 1 call credit per request.
+	// **CMC equivalent page:** the Unlock Schedule chart on a coin page's Token Unlocks tab, e.g. [coinmarketcap.com/currencies/arbitrum/#token_unlocks](https://coinmarketcap.com/currencies/arbitrum/#token_unlocks)
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /v5/cryptocurrency/token-unlocks/schedule (the `GetV5CryptocurrencyTokenUnlocksSchedule` operationId).
+	GetV5CryptocurrencyTokenUnlocksScheduleWithResponse(ctx context.Context, params *GetV5CryptocurrencyTokenUnlocksScheduleParams, reqEditors ...RequestEditorFn) (*GetV5CryptocurrencyTokenUnlocksScheduleResponse, error)
+
+	// GetV5DerivativesLiquidationsMapCryptocurrencyListWithResponse Liquidation Map Cryptocurrency List
+	//
+	// Returns the cryptocurrencies that have a liquidation map, with the number of markets behind each one and the date its history starts. Start here to see which coins you can pass to [/v5/derivatives/liquidations-map/latest](/pro-api-reference/derivatives#liquidation-map-latest). The list is sorted by CoinMarketCap rank.
+	//
+	// A liquidation map shows the prices at which open leveraged positions would be liquidated. The levels cover Hyperliquid only, and come from the open positions on-chain (`method` is `exact`).
+	//
+	// For the single markets of a coin, use [/v5/derivatives/liquidations-map/market-pairs/list](/pro-api-reference/derivatives#liquidation-map-market-pairs-list).
+	//
+	//   **This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+	//   - Basic
+	//   - Builder
+	//   - Startup
+	//   - Growth
+	//   - Professional
+	//   - Enterprise
+	//
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v5/derivatives/liquidations-map/cryptocurrency/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
+	//
+	// **Cache / Update frequency:** Every 10 minutes.
+	// **Plan credit use:** No credit is used.
+	// **CMC equivalent page:** the coin selector on [coinmarketcap.com/charts/liquidation-map/](https://coinmarketcap.com/charts/liquidation-map/)
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /v5/derivatives/liquidations-map/cryptocurrency/list (the `GetV5DerivativesLiquidationsMapCryptocurrencyList` operationId).
+	GetV5DerivativesLiquidationsMapCryptocurrencyListWithResponse(ctx context.Context, params *GetV5DerivativesLiquidationsMapCryptocurrencyListParams, reqEditors ...RequestEditorFn) (*GetV5DerivativesLiquidationsMapCryptocurrencyListResponse, error)
+
+	// GetV5DerivativesLiquidationsMapLatestWithResponse Liquidation Map Latest
+	//
+	// Returns the current liquidation levels of one cryptocurrency or one market: for each price band, the value of the long or short positions that would be liquidated if the price reached it. The levels cover Hyperliquid only, as on the [CoinMarketCap liquidation map](https://coinmarketcap.com/charts/liquidation-map/), and come from the open positions on-chain. For liquidations that already happened, use [/v5/derivatives/liquidations/cryptocurrency/list/latest](/pro-api-reference/derivatives#latest-liquidations-by-cryptocurrency).
+	//
+	// Choose one of two scopes:
+	//
+	// - **One coin:** pass `crypto_id`, `crypto_slug` or `symbol`, plus `method=exact`. All the coin's Hyperliquid markets are added together. [/v5/derivatives/liquidations-map/cryptocurrency/list](/pro-api-reference/derivatives#liquidation-map-cryptocurrency-list) lists the coins.
+	// - **One market:** pass `market_id` from [/v5/derivatives/liquidations-map/market-pairs/list](/pro-api-reference/derivatives#liquidation-map-market-pairs-list). `method` isn't needed.
+	//
+	// `long_levels` are the bands where long positions get liquidated, normally below the mark price. `short_levels` are the same for short positions, normally above it. `long_levels` run from the highest price down and `short_levels` from the lowest price up, and `cumulative_amount` adds up in that order.
+	//
+	// By default you get the levels within 20% of `mark_price`. Everything further away is summed in `amount_above_range` and `amount_below_range`. Change the range with `price_range_percent`, or pass `all` for every level.
+	//
+	// A coin or market without liquidation levels isn't an error: the lists are empty, the amounts are `0`, and `method` and `mark_price` are `null`.
+	//
+	//   **This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+	//   - Startup
+	//   - Growth
+	//   - Professional
+	//   - Enterprise
+	//
+	// **Cache / Update frequency:** Every 60 seconds. `last_updated` shows the time of the snapshot.
+	// **Plan credit use:** 1 call credit per request.
+	// **CMC equivalent page:** [coinmarketcap.com/charts/liquidation-map/](https://coinmarketcap.com/charts/liquidation-map/)
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /v5/derivatives/liquidations-map/latest (the `GetV5DerivativesLiquidationsMapLatest` operationId).
+	GetV5DerivativesLiquidationsMapLatestWithResponse(ctx context.Context, params *GetV5DerivativesLiquidationsMapLatestParams, reqEditors ...RequestEditorFn) (*GetV5DerivativesLiquidationsMapLatestResponse, error)
+
+	// GetV5DerivativesLiquidationsMapMarketPairsListWithResponse Liquidation Map Market Pairs List
+	//
+	// Returns the derivatives markets that have a liquidation map, one object per market, with its exchange and its base and quote currency. Pass a `market_id` from this list to [/v5/derivatives/liquidations-map/latest](/pro-api-reference/derivatives#liquidation-map-latest) to get the liquidation levels of that market alone.
+	//
+	// The list covers Hyperliquid only, where the levels come from the open positions on-chain (`method` is `exact`). You can filter it by base coin. The list is sorted by the CoinMarketCap rank of the base coin, then by `market_id`.
+	//
+	//   **This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+	//   - Basic
+	//   - Builder
+	//   - Startup
+	//   - Growth
+	//   - Professional
+	//   - Enterprise
+	//
+	// <Callout type="tip" title="Available with no API key">
+	//
+	// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v5/derivatives/liquidations-map/market-pairs/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+	//
+	// </Callout>
+	//
+	// **Cache / Update frequency:** Every 60 seconds.
+	// **Plan credit use:** No credit is used.
+	// **CMC equivalent page:** the market selector on [coinmarketcap.com/charts/liquidation-map/](https://coinmarketcap.com/charts/liquidation-map/)
+	//
+	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /v5/derivatives/liquidations-map/market-pairs/list (the `GetV5DerivativesLiquidationsMapMarketPairsList` operationId).
+	GetV5DerivativesLiquidationsMapMarketPairsListWithResponse(ctx context.Context, params *GetV5DerivativesLiquidationsMapMarketPairsListParams, reqEditors ...RequestEditorFn) (*GetV5DerivativesLiquidationsMapMarketPairsListResponse, error)
 
 	// GetV5DerivativesLiquidationsCryptocurrencyListLatestWithResponse Latest Liquidations by Cryptocurrency
 	//
@@ -40948,6 +42007,8 @@ func (r GetV1SimplePriceResponse) ContentType() string {
 type GetV1ToolsPostmanResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *ToolsPostmanCollectionObject
 	// JSON400 the response for an HTTP 400 `application/json` response
 	JSON400 *HTTPStatus400ErrorObject
 	// JSON401 the response for an HTTP 401 `application/json` response
@@ -40958,6 +42019,11 @@ type GetV1ToolsPostmanResponse struct {
 	JSON429 *HTTPStatus429ErrorObject
 	// JSON500 the response for an HTTP 500 `application/json` response
 	JSON500 *HTTPStatus500ErrorObject
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r GetV1ToolsPostmanResponse) GetJSON200() *ToolsPostmanCollectionObject {
+	return r.JSON200
 }
 
 // GetJSON400 returns the response for an HTTP 400 `application/json` response
@@ -42471,211 +43537,6 @@ func (r GetV3IndexCMC20LatestResponse) ContentType() string {
 	return ""
 }
 
-type GetListingsInfoResponse struct {
-	Body         []byte
-	HTTPResponse *http.Response
-	// JSON200 the response for an HTTP 200 `application/json` response
-	JSON200 *V4DEXListingsInfoResponseModel
-}
-
-// GetJSON200 returns the response for an HTTP 200 `application/json` response
-func (r GetListingsInfoResponse) GetJSON200() *V4DEXListingsInfoResponseModel {
-	return r.JSON200
-}
-
-// GetBody returns the raw response body bytes
-func (r GetListingsInfoResponse) GetBody() []byte {
-	return r.Body
-}
-
-// Status returns HTTPResponse.Status
-func (r GetListingsInfoResponse) Status() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Status
-	}
-	return http.StatusText(0)
-}
-
-// StatusCode returns HTTPResponse.StatusCode
-func (r GetListingsInfoResponse) StatusCode() int {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.StatusCode
-	}
-	return 0
-}
-
-// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
-func (r GetListingsInfoResponse) ContentType() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Header.Get("Content-Type")
-	}
-	return ""
-}
-
-type GetLatestListingsResponse struct {
-	Body         []byte
-	HTTPResponse *http.Response
-	// JSON200 the response for an HTTP 200 `application/json` response
-	JSON200 *V4DEXListingsQuotesResponseModel
-}
-
-// GetJSON200 returns the response for an HTTP 200 `application/json` response
-func (r GetLatestListingsResponse) GetJSON200() *V4DEXListingsQuotesResponseModel {
-	return r.JSON200
-}
-
-// GetBody returns the raw response body bytes
-func (r GetLatestListingsResponse) GetBody() []byte {
-	return r.Body
-}
-
-// Status returns HTTPResponse.Status
-func (r GetLatestListingsResponse) Status() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Status
-	}
-	return http.StatusText(0)
-}
-
-// StatusCode returns HTTPResponse.StatusCode
-func (r GetLatestListingsResponse) StatusCode() int {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.StatusCode
-	}
-	return 0
-}
-
-// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
-func (r GetLatestListingsResponse) ContentType() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Header.Get("Content-Type")
-	}
-	return ""
-}
-
-type GetNetworksResponse struct {
-	Body         []byte
-	HTTPResponse *http.Response
-	// JSON200 the response for an HTTP 200 `application/json` response
-	JSON200 *V4DEXNetworksListResponseModel
-}
-
-// GetJSON200 returns the response for an HTTP 200 `application/json` response
-func (r GetNetworksResponse) GetJSON200() *V4DEXNetworksListResponseModel {
-	return r.JSON200
-}
-
-// GetBody returns the raw response body bytes
-func (r GetNetworksResponse) GetBody() []byte {
-	return r.Body
-}
-
-// Status returns HTTPResponse.Status
-func (r GetNetworksResponse) Status() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Status
-	}
-	return http.StatusText(0)
-}
-
-// StatusCode returns HTTPResponse.StatusCode
-func (r GetNetworksResponse) StatusCode() int {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.StatusCode
-	}
-	return 0
-}
-
-// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
-func (r GetNetworksResponse) ContentType() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Header.Get("Content-Type")
-	}
-	return ""
-}
-
-type GetPairsHistoricalOHLCVResponse struct {
-	Body         []byte
-	HTTPResponse *http.Response
-	// JSON200 the response for an HTTP 200 `application/json` response
-	JSON200 *V4DEXPairsOhlcvHistoricalResponseModel
-}
-
-// GetJSON200 returns the response for an HTTP 200 `application/json` response
-func (r GetPairsHistoricalOHLCVResponse) GetJSON200() *V4DEXPairsOhlcvHistoricalResponseModel {
-	return r.JSON200
-}
-
-// GetBody returns the raw response body bytes
-func (r GetPairsHistoricalOHLCVResponse) GetBody() []byte {
-	return r.Body
-}
-
-// Status returns HTTPResponse.Status
-func (r GetPairsHistoricalOHLCVResponse) Status() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Status
-	}
-	return http.StatusText(0)
-}
-
-// StatusCode returns HTTPResponse.StatusCode
-func (r GetPairsHistoricalOHLCVResponse) StatusCode() int {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.StatusCode
-	}
-	return 0
-}
-
-// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
-func (r GetPairsHistoricalOHLCVResponse) ContentType() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Header.Get("Content-Type")
-	}
-	return ""
-}
-
-type GetPairsLatestOHLCVResponse struct {
-	Body         []byte
-	HTTPResponse *http.Response
-	// JSON200 the response for an HTTP 200 `application/json` response
-	JSON200 *V4DEXPairsOhlcvLatestResponseModel
-}
-
-// GetJSON200 returns the response for an HTTP 200 `application/json` response
-func (r GetPairsLatestOHLCVResponse) GetJSON200() *V4DEXPairsOhlcvLatestResponseModel {
-	return r.JSON200
-}
-
-// GetBody returns the raw response body bytes
-func (r GetPairsLatestOHLCVResponse) GetBody() []byte {
-	return r.Body
-}
-
-// Status returns HTTPResponse.Status
-func (r GetPairsLatestOHLCVResponse) Status() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Status
-	}
-	return http.StatusText(0)
-}
-
-// StatusCode returns HTTPResponse.StatusCode
-func (r GetPairsLatestOHLCVResponse) StatusCode() int {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.StatusCode
-	}
-	return 0
-}
-
-// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
-func (r GetPairsLatestOHLCVResponse) ContentType() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Header.Get("Content-Type")
-	}
-	return ""
-}
-
 type GetLatestPairsQuotesResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -42717,47 +43578,6 @@ func (r GetLatestPairsQuotesResponse) ContentType() string {
 	return ""
 }
 
-type GetPairsLatestTradeResponse struct {
-	Body         []byte
-	HTTPResponse *http.Response
-	// JSON200 the response for an HTTP 200 `application/json` response
-	JSON200 *V4DEXPairsTradeLatestResponseModel
-}
-
-// GetJSON200 returns the response for an HTTP 200 `application/json` response
-func (r GetPairsLatestTradeResponse) GetJSON200() *V4DEXPairsTradeLatestResponseModel {
-	return r.JSON200
-}
-
-// GetBody returns the raw response body bytes
-func (r GetPairsLatestTradeResponse) GetBody() []byte {
-	return r.Body
-}
-
-// Status returns HTTPResponse.Status
-func (r GetPairsLatestTradeResponse) Status() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Status
-	}
-	return http.StatusText(0)
-}
-
-// StatusCode returns HTTPResponse.StatusCode
-func (r GetPairsLatestTradeResponse) StatusCode() int {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.StatusCode
-	}
-	return 0
-}
-
-// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
-func (r GetPairsLatestTradeResponse) ContentType() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Header.Get("Content-Type")
-	}
-	return ""
-}
-
 type GetSpotPairsLatestResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -42793,6 +43613,82 @@ func (r GetSpotPairsLatestResponse) StatusCode() int {
 
 // ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
 func (r GetSpotPairsLatestResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type GetV5BlockchainStatisticsLatestResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *BlockchainStatisticsLatestV5ResponseModel
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *HTTPStatus400ErrorObject
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *HTTPStatus401ErrorObject
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *HTTPStatus403ErrorObject
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *HTTPStatus429ErrorObject
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *HTTPStatus500ErrorObject
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r GetV5BlockchainStatisticsLatestResponse) GetJSON200() *BlockchainStatisticsLatestV5ResponseModel {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r GetV5BlockchainStatisticsLatestResponse) GetJSON400() *HTTPStatus400ErrorObject {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r GetV5BlockchainStatisticsLatestResponse) GetJSON401() *HTTPStatus401ErrorObject {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r GetV5BlockchainStatisticsLatestResponse) GetJSON403() *HTTPStatus403ErrorObject {
+	return r.JSON403
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r GetV5BlockchainStatisticsLatestResponse) GetJSON429() *HTTPStatus429ErrorObject {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r GetV5BlockchainStatisticsLatestResponse) GetJSON500() *HTTPStatus500ErrorObject {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r GetV5BlockchainStatisticsLatestResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r GetV5BlockchainStatisticsLatestResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r GetV5BlockchainStatisticsLatestResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r GetV5BlockchainStatisticsLatestResponse) ContentType() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Header.Get("Content-Type")
 	}
@@ -43255,6 +44151,82 @@ func (r GetV5CryptocurrencyTokenUnlocksAllocationsResponse) ContentType() string
 	return ""
 }
 
+type GetV5CryptocurrencyTokenUnlocksEventsResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *TokenUnlockEventsResponseModel
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *HTTPStatus400ErrorObject
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *HTTPStatus401ErrorObject
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *HTTPStatus403ErrorObject
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *HTTPStatus429ErrorObject
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *HTTPStatus500ErrorObject
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r GetV5CryptocurrencyTokenUnlocksEventsResponse) GetJSON200() *TokenUnlockEventsResponseModel {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r GetV5CryptocurrencyTokenUnlocksEventsResponse) GetJSON400() *HTTPStatus400ErrorObject {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r GetV5CryptocurrencyTokenUnlocksEventsResponse) GetJSON401() *HTTPStatus401ErrorObject {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r GetV5CryptocurrencyTokenUnlocksEventsResponse) GetJSON403() *HTTPStatus403ErrorObject {
+	return r.JSON403
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r GetV5CryptocurrencyTokenUnlocksEventsResponse) GetJSON429() *HTTPStatus429ErrorObject {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r GetV5CryptocurrencyTokenUnlocksEventsResponse) GetJSON500() *HTTPStatus500ErrorObject {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r GetV5CryptocurrencyTokenUnlocksEventsResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r GetV5CryptocurrencyTokenUnlocksEventsResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r GetV5CryptocurrencyTokenUnlocksEventsResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r GetV5CryptocurrencyTokenUnlocksEventsResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
 type GetV5CryptocurrencyTokenUnlocksLatestResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -43401,6 +44373,310 @@ func (r GetV5CryptocurrencyTokenUnlocksListResponse) StatusCode() int {
 
 // ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
 func (r GetV5CryptocurrencyTokenUnlocksListResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type GetV5CryptocurrencyTokenUnlocksScheduleResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *TokenUnlockScheduleResponseModel
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *HTTPStatus400ErrorObject
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *HTTPStatus401ErrorObject
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *HTTPStatus403ErrorObject
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *HTTPStatus429ErrorObject
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *HTTPStatus500ErrorObject
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r GetV5CryptocurrencyTokenUnlocksScheduleResponse) GetJSON200() *TokenUnlockScheduleResponseModel {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r GetV5CryptocurrencyTokenUnlocksScheduleResponse) GetJSON400() *HTTPStatus400ErrorObject {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r GetV5CryptocurrencyTokenUnlocksScheduleResponse) GetJSON401() *HTTPStatus401ErrorObject {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r GetV5CryptocurrencyTokenUnlocksScheduleResponse) GetJSON403() *HTTPStatus403ErrorObject {
+	return r.JSON403
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r GetV5CryptocurrencyTokenUnlocksScheduleResponse) GetJSON429() *HTTPStatus429ErrorObject {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r GetV5CryptocurrencyTokenUnlocksScheduleResponse) GetJSON500() *HTTPStatus500ErrorObject {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r GetV5CryptocurrencyTokenUnlocksScheduleResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r GetV5CryptocurrencyTokenUnlocksScheduleResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r GetV5CryptocurrencyTokenUnlocksScheduleResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r GetV5CryptocurrencyTokenUnlocksScheduleResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type GetV5DerivativesLiquidationsMapCryptocurrencyListResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *LiquidationMapCryptocurrencyListResponseModel
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *HTTPStatus400ErrorObject
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *HTTPStatus401ErrorObject
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *HTTPStatus403ErrorObject
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *HTTPStatus429ErrorObject
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *HTTPStatus500ErrorObject
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r GetV5DerivativesLiquidationsMapCryptocurrencyListResponse) GetJSON200() *LiquidationMapCryptocurrencyListResponseModel {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r GetV5DerivativesLiquidationsMapCryptocurrencyListResponse) GetJSON400() *HTTPStatus400ErrorObject {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r GetV5DerivativesLiquidationsMapCryptocurrencyListResponse) GetJSON401() *HTTPStatus401ErrorObject {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r GetV5DerivativesLiquidationsMapCryptocurrencyListResponse) GetJSON403() *HTTPStatus403ErrorObject {
+	return r.JSON403
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r GetV5DerivativesLiquidationsMapCryptocurrencyListResponse) GetJSON429() *HTTPStatus429ErrorObject {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r GetV5DerivativesLiquidationsMapCryptocurrencyListResponse) GetJSON500() *HTTPStatus500ErrorObject {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r GetV5DerivativesLiquidationsMapCryptocurrencyListResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r GetV5DerivativesLiquidationsMapCryptocurrencyListResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r GetV5DerivativesLiquidationsMapCryptocurrencyListResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r GetV5DerivativesLiquidationsMapCryptocurrencyListResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type GetV5DerivativesLiquidationsMapLatestResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *LiquidationMapLatestResponseModel
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *HTTPStatus400ErrorObject
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *HTTPStatus401ErrorObject
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *HTTPStatus403ErrorObject
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *HTTPStatus429ErrorObject
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *HTTPStatus500ErrorObject
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r GetV5DerivativesLiquidationsMapLatestResponse) GetJSON200() *LiquidationMapLatestResponseModel {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r GetV5DerivativesLiquidationsMapLatestResponse) GetJSON400() *HTTPStatus400ErrorObject {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r GetV5DerivativesLiquidationsMapLatestResponse) GetJSON401() *HTTPStatus401ErrorObject {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r GetV5DerivativesLiquidationsMapLatestResponse) GetJSON403() *HTTPStatus403ErrorObject {
+	return r.JSON403
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r GetV5DerivativesLiquidationsMapLatestResponse) GetJSON429() *HTTPStatus429ErrorObject {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r GetV5DerivativesLiquidationsMapLatestResponse) GetJSON500() *HTTPStatus500ErrorObject {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r GetV5DerivativesLiquidationsMapLatestResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r GetV5DerivativesLiquidationsMapLatestResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r GetV5DerivativesLiquidationsMapLatestResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r GetV5DerivativesLiquidationsMapLatestResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type GetV5DerivativesLiquidationsMapMarketPairsListResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *LiquidationMapMarketPairsListResponseModel
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *HTTPStatus400ErrorObject
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *HTTPStatus401ErrorObject
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *HTTPStatus403ErrorObject
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *HTTPStatus429ErrorObject
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *HTTPStatus500ErrorObject
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r GetV5DerivativesLiquidationsMapMarketPairsListResponse) GetJSON200() *LiquidationMapMarketPairsListResponseModel {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r GetV5DerivativesLiquidationsMapMarketPairsListResponse) GetJSON400() *HTTPStatus400ErrorObject {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r GetV5DerivativesLiquidationsMapMarketPairsListResponse) GetJSON401() *HTTPStatus401ErrorObject {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r GetV5DerivativesLiquidationsMapMarketPairsListResponse) GetJSON403() *HTTPStatus403ErrorObject {
+	return r.JSON403
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r GetV5DerivativesLiquidationsMapMarketPairsListResponse) GetJSON429() *HTTPStatus429ErrorObject {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r GetV5DerivativesLiquidationsMapMarketPairsListResponse) GetJSON500() *HTTPStatus500ErrorObject {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r GetV5DerivativesLiquidationsMapMarketPairsListResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r GetV5DerivativesLiquidationsMapMarketPairsListResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r GetV5DerivativesLiquidationsMapMarketPairsListResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r GetV5DerivativesLiquidationsMapMarketPairsListResponse) ContentType() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Header.Get("Content-Type")
 	}
@@ -44407,7 +45683,11 @@ func (r GetV5RealWorldAssetsQuotesLatestResponse) ContentType() string {
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/altcoin-season-index/historical`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/altcoin-season-index/historical`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** Every 15 minutes.
 // **Plan credit use:** 1 API call credit per request.
@@ -44435,7 +45715,11 @@ func (c *ClientWithResponses) GetV1AltcoinSeasonIndexHistoricalWithResponse(ctx 
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/altcoin-season-index/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/altcoin-season-index/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** Every 15 minutes.
 // **Plan credit use:** 1 API call credit per request.
@@ -44451,7 +45735,9 @@ func (c *ClientWithResponses) GetV1AltcoinSeasonIndexLatestWithResponse(ctx cont
 	return ParseGetV1AltcoinSeasonIndexLatestResponse(rsp)
 }
 
-// GetV1BlockchainStatisticsLatestWithResponse Statistics Latest
+// GetV1BlockchainStatisticsLatestWithResponse Statistics Latest v1 (deprecated)
+//
+// **Deprecated.** Use [/v5/blockchain/statistics/latest](/pro-api-reference/crypto-others#blockchain-statistics-latest) instead.
 //
 // Returns the latest blockchain statistics data for 1 or more blockchains. Bitcoin, Litecoin, and Ethereum are currently supported. Additional blockchains will be made available on a regular basis.
 //
@@ -44463,13 +45749,15 @@ func (c *ClientWithResponses) GetV1AltcoinSeasonIndexLatestWithResponse(ctx cont
 //	- ~~Professional~~
 //	- Enterprise
 //
-// **Cache / Update frequency:** Every 15 seconds.
+// **Cache / Update frequency:** Every 10 minutes for Bitcoin and Litecoin, and every 30 seconds for Ethereum.
 // **Plan credit use:** 1 call credit per request.
 // **CMC equivalent pages:** Our blockchain explorer pages like [blockchain.coinmarketcap.com/](https://blockchain.coinmarketcap.com/).
 //
 // Returns a wrapper object for the known response body format(s).
 //
 // Corresponds with GET /v1/blockchain/statistics/latest (the `GetV1BlockchainStatisticsLatest` operationId).
+//
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *ClientWithResponses) GetV1BlockchainStatisticsLatestWithResponse(ctx context.Context, params *GetV1BlockchainStatisticsLatestParams, reqEditors ...RequestEditorFn) (*GetV1BlockchainStatisticsLatestResponse, error) {
 	rsp, err := c.GetV1BlockchainStatisticsLatest(ctx, params, reqEditors...)
 	if err != nil {
@@ -44680,7 +45968,11 @@ func (c *ClientWithResponses) GetV1CryptocurrencyAirdropsWithResponse(ctx contex
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/cryptocurrency/categories`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/cryptocurrency/categories`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** Every 5 to 15 minutes.
 // **Plan credit use:** 1 API call credit per request + 1 call credit per 200 cryptocurrencies returned (rounded up) and 1 call credit per `convert` option beyond the first.
@@ -44709,7 +46001,11 @@ func (c *ClientWithResponses) GetV1CryptocurrencyCategoriesWithResponse(ctx cont
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/cryptocurrency/category`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/cryptocurrency/category`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** For cryptocurrency quotes, every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others. Every 5 to 15 minutes for category statistics.
 // **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up) and 1 call credit per `convert` option beyond the first.
@@ -44745,6 +46041,8 @@ func (c *ClientWithResponses) GetV1CryptocurrencyCategoryWithResponse(ctx contex
 // Returns a wrapper object for the known response body format(s).
 //
 // Corresponds with GET /v1/cryptocurrency/info (the `GetV1CryptocurrencyInfo` operationId).
+//
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *ClientWithResponses) GetV1CryptocurrencyInfoWithResponse(ctx context.Context, params *GetV1CryptocurrencyInfoParams, reqEditors ...RequestEditorFn) (*GetV1CryptocurrencyInfoResponse, error) {
 	rsp, err := c.GetV1CryptocurrencyInfo(ctx, params, reqEditors...)
 	if err != nil {
@@ -44842,6 +46140,8 @@ func (c *ClientWithResponses) GetV1CryptocurrencyListingsHistoricalWithResponse(
 // Returns a wrapper object for the known response body format(s).
 //
 // Corresponds with GET /v1/cryptocurrency/listings/latest (the `GetV1CryptocurrencyListingsLatest` operationId).
+//
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *ClientWithResponses) GetV1CryptocurrencyListingsLatestWithResponse(ctx context.Context, params *GetV1CryptocurrencyListingsLatestParams, reqEditors ...RequestEditorFn) (*GetV1CryptocurrencyListingsLatestResponse, error) {
 	rsp, err := c.GetV1CryptocurrencyListingsLatest(ctx, params, reqEditors...)
 	if err != nil {
@@ -44895,7 +46195,11 @@ func (c *ClientWithResponses) GetV1CryptocurrencyListingsNewWithResponse(ctx con
 //
 //	**No credit is needed when querying this endpoint.**
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/cryptocurrency/map`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/cryptocurrency/map`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** Mapping data is updated only as needed, every 30 seconds.
 // **CMC equivalent pages:** No equivalent, this data is only available via API.
@@ -44930,6 +46234,8 @@ func (c *ClientWithResponses) GetV1CryptocurrencyMapWithResponse(ctx context.Con
 // Returns a wrapper object for the known response body format(s).
 //
 // Corresponds with GET /v1/cryptocurrency/market-pairs/latest (the `GetV1CryptocurrencyMarketpairsLatest` operationId).
+//
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *ClientWithResponses) GetV1CryptocurrencyMarketpairsLatestWithResponse(ctx context.Context, params *GetV1CryptocurrencyMarketpairsLatestParams, reqEditors ...RequestEditorFn) (*GetV1CryptocurrencyMarketpairsLatestResponse, error) {
 	rsp, err := c.GetV1CryptocurrencyMarketpairsLatest(ctx, params, reqEditors...)
 	if err != nil {
@@ -44955,6 +46261,8 @@ func (c *ClientWithResponses) GetV1CryptocurrencyMarketpairsLatestWithResponse(c
 // Returns a wrapper object for the known response body format(s).
 //
 // Corresponds with GET /v1/cryptocurrency/multiplier (the `GetV1CryptocurrencyMultiplier` operationId).
+//
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *ClientWithResponses) GetV1CryptocurrencyMultiplierWithResponse(ctx context.Context, params *GetV1CryptocurrencyMultiplierParams, reqEditors ...RequestEditorFn) (*GetV1CryptocurrencyMultiplierResponse, error) {
 	rsp, err := c.GetV1CryptocurrencyMultiplier(ctx, params, reqEditors...)
 	if err != nil {
@@ -45011,6 +46319,8 @@ func (c *ClientWithResponses) GetV1CryptocurrencyMultiplierWithResponse(ctx cont
 // Returns a wrapper object for the known response body format(s).
 //
 // Corresponds with GET /v1/cryptocurrency/ohlcv/historical (the `GetV1CryptocurrencyOhlcvHistorical` operationId).
+//
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *ClientWithResponses) GetV1CryptocurrencyOhlcvHistoricalWithResponse(ctx context.Context, params *GetV1CryptocurrencyOhlcvHistoricalParams, reqEditors ...RequestEditorFn) (*GetV1CryptocurrencyOhlcvHistoricalResponse, error) {
 	rsp, err := c.GetV1CryptocurrencyOhlcvHistorical(ctx, params, reqEditors...)
 	if err != nil {
@@ -45038,6 +46348,8 @@ func (c *ClientWithResponses) GetV1CryptocurrencyOhlcvHistoricalWithResponse(ctx
 // Returns a wrapper object for the known response body format(s).
 //
 // Corresponds with GET /v1/cryptocurrency/ohlcv/latest (the `GetV1CryptocurrencyOhlcvLatest` operationId).
+//
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *ClientWithResponses) GetV1CryptocurrencyOhlcvLatestWithResponse(ctx context.Context, params *GetV1CryptocurrencyOhlcvLatestParams, reqEditors ...RequestEditorFn) (*GetV1CryptocurrencyOhlcvLatestResponse, error) {
 	rsp, err := c.GetV1CryptocurrencyOhlcvLatest(ctx, params, reqEditors...)
 	if err != nil {
@@ -45067,6 +46379,8 @@ func (c *ClientWithResponses) GetV1CryptocurrencyOhlcvLatestWithResponse(ctx con
 // Returns a wrapper object for the known response body format(s).
 //
 // Corresponds with GET /v1/cryptocurrency/price-performance-stats/latest (the `GetV1CryptocurrencyPriceperformancestatsLatest` operationId).
+//
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *ClientWithResponses) GetV1CryptocurrencyPriceperformancestatsLatestWithResponse(ctx context.Context, params *GetV1CryptocurrencyPriceperformancestatsLatestParams, reqEditors ...RequestEditorFn) (*GetV1CryptocurrencyPriceperformancestatsLatestResponse, error) {
 	rsp, err := c.GetV1CryptocurrencyPriceperformancestatsLatest(ctx, params, reqEditors...)
 	if err != nil {
@@ -45122,6 +46436,8 @@ func (c *ClientWithResponses) GetV1CryptocurrencyPriceperformancestatsLatestWith
 // Returns a wrapper object for the known response body format(s).
 //
 // Corresponds with GET /v1/cryptocurrency/quotes/historical (the `GetV1CryptocurrencyQuotesHistorical` operationId).
+//
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *ClientWithResponses) GetV1CryptocurrencyQuotesHistoricalWithResponse(ctx context.Context, params *GetV1CryptocurrencyQuotesHistoricalParams, reqEditors ...RequestEditorFn) (*GetV1CryptocurrencyQuotesHistoricalResponse, error) {
 	rsp, err := c.GetV1CryptocurrencyQuotesHistorical(ctx, params, reqEditors...)
 	if err != nil {
@@ -45151,6 +46467,8 @@ func (c *ClientWithResponses) GetV1CryptocurrencyQuotesHistoricalWithResponse(ct
 // Returns a wrapper object for the known response body format(s).
 //
 // Corresponds with GET /v1/cryptocurrency/quotes/latest (the `GetV1CryptocurrencyQuotesLatest` operationId).
+//
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *ClientWithResponses) GetV1CryptocurrencyQuotesLatestWithResponse(ctx context.Context, params *GetV1CryptocurrencyQuotesLatestParams, reqEditors ...RequestEditorFn) (*GetV1CryptocurrencyQuotesLatestResponse, error) {
 	rsp, err := c.GetV1CryptocurrencyQuotesLatest(ctx, params, reqEditors...)
 	if err != nil {
@@ -45291,7 +46609,11 @@ func (c *ClientWithResponses) GetGainerLoserListWithResponse(ctx context.Context
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/count`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/count`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -45316,7 +46638,11 @@ func (c *ClientWithResponses) GetHolderCountWithResponse(ctx context.Context, pa
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/detail`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/detail`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -45341,7 +46667,11 @@ func (c *ClientWithResponses) GetHolderDetailWithBodyWithResponse(ctx context.Co
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/detail`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/detail`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -45366,7 +46696,11 @@ func (c *ClientWithResponses) GetHolderDetailWithResponse(ctx context.Context, b
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -45391,7 +46725,11 @@ func (c *ClientWithResponses) GetHoldersWithBodyWithResponse(ctx context.Context
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/holders/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -45460,7 +46798,11 @@ func (c *ClientWithResponses) GetHoldTrendListWithResponse(ctx context.Context, 
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/liquidity-change/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/liquidity-change/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -45569,7 +46911,11 @@ func (c *ClientWithResponses) GetNewListWithResponse(ctx context.Context, body G
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/platform/detail`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/platform/detail`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -45594,7 +46940,11 @@ func (c *ClientWithResponses) GetPlatformDetailWithResponse(ctx context.Context,
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/platform/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/platform/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -45619,7 +46969,11 @@ func (c *ClientWithResponses) GetPlatformListWithResponse(ctx context.Context, r
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/search`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/search`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -45644,7 +46998,11 @@ func (c *ClientWithResponses) SearchWithResponse(ctx context.Context, params *Se
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/security/detail`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/security/detail`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -45669,7 +47027,11 @@ func (c *ClientWithResponses) GetSecurityDetailWithResponse(ctx context.Context,
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/token`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/token`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -45694,7 +47056,11 @@ func (c *ClientWithResponses) GetTokenWithResponse(ctx context.Context, params *
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/token-liquidity/query`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/token-liquidity/query`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -45719,7 +47085,11 @@ func (c *ClientWithResponses) QueryTokenLiquidityWithResponse(ctx context.Contex
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/token/pools`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/token/pools`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -45744,7 +47114,11 @@ func (c *ClientWithResponses) GetTokenPoolsWithResponse(ctx context.Context, par
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/token/price`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/token/price`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -45857,7 +47231,11 @@ func (c *ClientWithResponses) BatchQueryTokensWithResponse(ctx context.Context, 
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/tokens/transactions`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/dex/tokens/transactions`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -46027,7 +47405,11 @@ func (c *ClientWithResponses) GetV1ExchangeListingsLatestWithResponse(ctx contex
 //   - Professional
 //   - Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/exchange/map`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/exchange/map`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** Mapping data is updated only as needed, every 30 seconds.
 // **Plan credit use:** 1 call credit per call.
@@ -46246,7 +47628,11 @@ func (c *ClientWithResponses) GetV1GlobalmetricsQuotesHistoricalWithResponse(ctx
 // - Professional
 // - Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/global-metrics/quotes/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/global-metrics/quotes/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** Every 5 minutes. When `convert` or `convert_id` is a cryptocurrency, its conversion rate updates every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500) and every 15 seconds for the others.
 // **Plan credit use:** 1 call credit per call and 1 call credit per `convert` option beyond the first.
@@ -46286,7 +47672,11 @@ func (c *ClientWithResponses) GetV1GlobalmetricsQuotesLatestWithResponse(ctx con
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/k-line/candles`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/k-line/candles`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -46318,7 +47708,11 @@ func (c *ClientWithResponses) GetKlineCandlesWithResponse(ctx context.Context, p
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/k-line/points`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/k-line/points`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -46333,7 +47727,7 @@ func (c *ClientWithResponses) GetKlinePointsWithResponse(ctx context.Context, pa
 
 // GetV1KeyInfoWithResponse Key Info
 //
-// Returns API key details and usage stats. This endpoint can be used to programmatically monitor your key usage compared to the rate limit and daily/monthly credit limits available to your API plan. You may use the Developer Portal's account dashboard as an alternative to this endpoint.
+// Returns API key details and usage stats. This endpoint can be used to programmatically monitor your key usage compared to the rate limit and monthly credit limit available to your API plan. You may use the Developer Portal's account dashboard as an alternative to this endpoint.
 //
 //	**This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
 //	- Basic
@@ -46345,7 +47739,7 @@ func (c *ClientWithResponses) GetKlinePointsWithResponse(ctx context.Context, pa
 //
 //	**Cache / Update frequency:** No cache, this endpoint updates as requests are made with your key.
 //	**Plan credit use:** No API credit cost. Requests to this endpoint do contribute to your minute based rate limit however.
-//	**CMC equivalent pages:** Our Developer Portal dashboard for your API Key at [pro.coinmarketcap.com/account](https://pro.coinmarketcap.com/account).
+//	**CMC equivalent pages:** Our Developer Portal dashboard for your API Key at [coinmarketcap.com/api/dashboard](https://coinmarketcap.com/api/dashboard/).
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -46383,6 +47777,8 @@ func (c *ClientWithResponses) GetV1KeyInfoWithResponse(ctx context.Context, reqE
 // Returns a wrapper object for the known response body format(s).
 //
 // Corresponds with GET /v1/partners/flipside-crypto/fcas/listings/latest (the `GetV1PartnersFlipsidecryptoFcasListingsLatest` operationId).
+//
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *ClientWithResponses) GetV1PartnersFlipsidecryptoFcasListingsLatestWithResponse(ctx context.Context, params *GetV1PartnersFlipsidecryptoFcasListingsLatestParams, reqEditors ...RequestEditorFn) (*GetV1PartnersFlipsidecryptoFcasListingsLatestResponse, error) {
 	rsp, err := c.GetV1PartnersFlipsidecryptoFcasListingsLatest(ctx, params, reqEditors...)
 	if err != nil {
@@ -46416,6 +47812,8 @@ func (c *ClientWithResponses) GetV1PartnersFlipsidecryptoFcasListingsLatestWithR
 // Returns a wrapper object for the known response body format(s).
 //
 // Corresponds with GET /v1/partners/flipside-crypto/fcas/quotes/latest (the `GetV1PartnersFlipsidecryptoFcasQuotesLatest` operationId).
+//
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *ClientWithResponses) GetV1PartnersFlipsidecryptoFcasQuotesLatestWithResponse(ctx context.Context, params *GetV1PartnersFlipsidecryptoFcasQuotesLatestParams, reqEditors ...RequestEditorFn) (*GetV1PartnersFlipsidecryptoFcasQuotesLatestResponse, error) {
 	rsp, err := c.GetV1PartnersFlipsidecryptoFcasQuotesLatest(ctx, params, reqEditors...)
 	if err != nil {
@@ -46438,7 +47836,11 @@ func (c *ClientWithResponses) GetV1PartnersFlipsidecryptoFcasQuotesLatestWithRes
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/simple/price`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/simple/price`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** Every 60 seconds.
 // **Plan credit use:** 1 API call credit per request.
@@ -46446,6 +47848,8 @@ func (c *ClientWithResponses) GetV1PartnersFlipsidecryptoFcasQuotesLatestWithRes
 // Returns a wrapper object for the known response body format(s).
 //
 // Corresponds with GET /v1/simple/price (the `GetV1SimplePrice` operationId).
+//
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *ClientWithResponses) GetV1SimplePriceWithResponse(ctx context.Context, params *GetV1SimplePriceParams, reqEditors ...RequestEditorFn) (*GetV1SimplePriceResponse, error) {
 	rsp, err := c.GetV1SimplePrice(ctx, params, reqEditors...)
 	if err != nil {
@@ -46454,9 +47858,11 @@ func (c *ClientWithResponses) GetV1SimplePriceWithResponse(ctx context.Context, 
 	return ParseGetV1SimplePriceResponse(rsp)
 }
 
-// GetV1ToolsPostmanWithResponse Postman Conversion v1
+// GetV1ToolsPostmanWithResponse Postman Collection
 //
-// Convert APIs into postman format. You can reference the operation from [this article](https://coinmarketcap.com/alexandria/article/register-for-coinmarketcap-api).
+// Returns a Postman collection of the CoinMarketCap API, with a ready-made request for the current endpoints. Save the response as a `.json` file and import it into Postman.
+//
+// The response is the collection itself, in Postman's v2.1 format, so you can import it as it is. It has no `data` or `status` object around it. After importing, set the collection's `API_KEY` variable to your own key. See [Postman Collection](/developer-tools/postman) for the steps.
 //
 //	**This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
 //	- Basic
@@ -46466,8 +47872,7 @@ func (c *ClientWithResponses) GetV1SimplePriceWithResponse(ctx context.Context, 
 //	- Professional
 //	- Enterprise
 //
-//	**Technical Notes**
-//	- Set the env variables in the postman: {{baseUrl}}, {{API_KEY}}
+// **Plan credit use:** No credit is used.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -46505,6 +47910,8 @@ func (c *ClientWithResponses) GetV1ToolsPostmanWithResponse(ctx context.Context,
 // Returns a wrapper object for the known response body format(s).
 //
 // Corresponds with GET /v1/tools/price-conversion (the `GetV1ToolsPriceconversion` operationId).
+//
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *ClientWithResponses) GetV1ToolsPriceconversionWithResponse(ctx context.Context, params *GetV1ToolsPriceconversionParams, reqEditors ...RequestEditorFn) (*GetV1ToolsPriceconversionResponse, error) {
 	rsp, err := c.GetV1ToolsPriceconversion(ctx, params, reqEditors...)
 	if err != nil {
@@ -46527,7 +47934,11 @@ func (c *ClientWithResponses) GetV1ToolsPriceconversionWithResponse(ctx context.
 // - Professional
 // - Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v2/cryptocurrency/info`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v2/cryptocurrency/info`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** Static data is updated only as needed, every 30 seconds.
 // **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up).
@@ -46627,6 +48038,8 @@ func (c *ClientWithResponses) GetV2CryptocurrencyMarketpairsLatestWithResponse(c
 // Returns a wrapper object for the known response body format(s).
 //
 // Corresponds with GET /v2/cryptocurrency/ohlcv/historical (the `GetV2CryptocurrencyOhlcvHistorical` operationId).
+//
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *ClientWithResponses) GetV2CryptocurrencyOhlcvHistoricalWithResponse(ctx context.Context, params *GetV2CryptocurrencyOhlcvHistoricalParams, reqEditors ...RequestEditorFn) (*GetV2CryptocurrencyOhlcvHistoricalResponse, error) {
 	rsp, err := c.GetV2CryptocurrencyOhlcvHistorical(ctx, params, reqEditors...)
 	if err != nil {
@@ -46744,6 +48157,8 @@ func (c *ClientWithResponses) GetV2CryptocurrencyPriceperformancestatsLatestWith
 // Returns a wrapper object for the known response body format(s).
 //
 // Corresponds with GET /v2/cryptocurrency/quotes/historical (the `GetV2CryptocurrencyQuotesHistorical` operationId).
+//
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *ClientWithResponses) GetV2CryptocurrencyQuotesHistoricalWithResponse(ctx context.Context, params *GetV2CryptocurrencyQuotesHistoricalParams, reqEditors ...RequestEditorFn) (*GetV2CryptocurrencyQuotesHistoricalResponse, error) {
 	rsp, err := c.GetV2CryptocurrencyQuotesHistorical(ctx, params, reqEditors...)
 	if err != nil {
@@ -46775,6 +48190,8 @@ func (c *ClientWithResponses) GetV2CryptocurrencyQuotesHistoricalWithResponse(ct
 // Returns a wrapper object for the known response body format(s).
 //
 // Corresponds with GET /v2/cryptocurrency/quotes/latest (the `GetV2CryptocurrencyQuotesLatest` operationId).
+//
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *ClientWithResponses) GetV2CryptocurrencyQuotesLatestWithResponse(ctx context.Context, params *GetV2CryptocurrencyQuotesLatestParams, reqEditors ...RequestEditorFn) (*GetV2CryptocurrencyQuotesLatestResponse, error) {
 	rsp, err := c.GetV2CryptocurrencyQuotesLatest(ctx, params, reqEditors...)
 	if err != nil {
@@ -46796,6 +48213,8 @@ func (c *ClientWithResponses) GetV2CryptocurrencyQuotesLatestWithResponse(ctx co
 // Returns a wrapper object for the known response body format(s).
 //
 // Corresponds with GET /v2/dex/multiplier (the `GetV2DexMultiplier` operationId).
+//
+// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *ClientWithResponses) GetV2DexMultiplierWithResponse(ctx context.Context, params *GetV2DexMultiplierParams, reqEditors ...RequestEditorFn) (*GetV2DexMultiplierResponse, error) {
 	rsp, err := c.GetV2DexMultiplier(ctx, params, reqEditors...)
 	if err != nil {
@@ -46818,7 +48237,11 @@ func (c *ClientWithResponses) GetV2DexMultiplierWithResponse(ctx context.Context
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v2/simple/price`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v2/simple/price`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 // **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up), plus 1 credit per `convert` / `convert_id` option beyond the first. The `include_*` flags do not add credits.
@@ -46834,7 +48257,7 @@ func (c *ClientWithResponses) GetV2SimplePriceWithResponse(ctx context.Context, 
 	return ParseGetV2SimplePriceResponse(rsp)
 }
 
-// GetV2ToolsPriceconversionWithResponse Price Conversion v2
+// GetV2ToolsPriceconversionWithResponse Price Conversion
 //
 // Convert an amount of one cryptocurrency or fiat currency into one or more different currencies utilizing the latest market rate for each currency. You may optionally pass a historical timestamp as `time` to convert values based on historical rates (as your API plan supports).
 //
@@ -46854,7 +48277,11 @@ func (c *ClientWithResponses) GetV2SimplePriceWithResponse(ctx context.Context, 
 // - Professional (Latest market price conversions + 12 months historical)
 // - Enterprise (Latest market price conversions + up to 6 years historical)
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v2/tools/price-conversion`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v2/tools/price-conversion`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** Every 5 seconds for the rates of the top 500 cryptocurrencies (`cmc_rank` 1 to 500), every 15 seconds for other cryptocurrencies, and every 60 seconds for fiat currency rates.
 // **Plan credit use:** 1 call credit per call and 1 call credit per `convert` option beyond the first.
@@ -46902,7 +48329,11 @@ func (c *ClientWithResponses) GetV2ToolsPriceconversionWithResponse(ctx context.
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/cryptocurrency/listings/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/cryptocurrency/listings/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 // **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up) and 1 call credit per \`convert\` option beyond the first.
@@ -46992,7 +48423,11 @@ func (c *ClientWithResponses) GetV3CryptocurrencyQuotesHistoricalWithResponse(ct
 // - Professional
 // - Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/cryptocurrency/quotes/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/cryptocurrency/quotes/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** Every 5 seconds for the top 500 cryptocurrencies (`cmc_rank` 1 to 500), and every 15 seconds for the others.
 // **Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up) and 1 call credit per \`convert\` option beyond the first.
@@ -47023,7 +48458,11 @@ func (c *ClientWithResponses) GetV3CryptocurrencyQuotesLatestWithResponse(ctx co
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/historical`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** Every 15 seconds.
 // **Plan credit use:** 1 API call credit per request no matter query size.
@@ -47052,7 +48491,11 @@ func (c *ClientWithResponses) GetV3FearandgreedHistoricalWithResponse(ctx contex
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:**  Every 15 minutes.
 // **Plan credit use:** 1 call credit per request.
@@ -47081,7 +48524,11 @@ func (c *ClientWithResponses) GetV3FearandgreedLatestWithResponse(ctx context.Co
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/index/cmc100-historical`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/index/cmc100-historical`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** Every 5 minutes.
 // **Plan credit use:** 1 API call credit per request no matter query size.
@@ -47110,7 +48557,11 @@ func (c *ClientWithResponses) GetV3IndexCMC100HistoricalWithResponse(ctx context
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/index/cmc100-latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/index/cmc100-latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** Every 5 minutes.
 // **Plan credit use:** 1 call credit per API call.
@@ -47139,7 +48590,11 @@ func (c *ClientWithResponses) GetV3IndexCMC100LatestWithResponse(ctx context.Con
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/index/cmc20-historical`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/index/cmc20-historical`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** Every 5 minutes.
 // **Plan credit use:** 1 API call credit per request no matter query size.
@@ -47168,7 +48623,11 @@ func (c *ClientWithResponses) GetV3IndexCMC20HistoricalWithResponse(ctx context.
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/index/cmc20-latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/index/cmc20-latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // **Cache / Update frequency:** Every 5 minutes.
 // **Plan credit use:** 1 call credit per API call.
@@ -47185,84 +48644,6 @@ func (c *ClientWithResponses) GetV3IndexCMC20LatestWithResponse(ctx context.Cont
 	return ParseGetV3IndexCMC20LatestResponse(rsp)
 }
 
-// GetListingsInfoWithResponse DEX Metadata
-//
-// Returns all static metadata for one or more decentralised exchanges. This information includes details like launch
-// date, logo, official website URL, social links, and market fee documentation URL.
-//
-// Returns a wrapper object for the known response body format(s).
-//
-// Corresponds with GET /v4/dex/listings/info (the `GetListingsInfo` operationId).
-func (c *ClientWithResponses) GetListingsInfoWithResponse(ctx context.Context, params *GetListingsInfoParams, reqEditors ...RequestEditorFn) (*GetListingsInfoResponse, error) {
-	rsp, err := c.GetListingsInfo(ctx, params, reqEditors...)
-	if err != nil {
-		return nil, err
-	}
-	return ParseGetListingsInfoResponse(rsp)
-}
-
-// GetLatestListingsWithResponse DEX Listings Latest
-//
-// Returns a paginated list of all decentralised cryptocurrency exchanges including
-// the latest aggregate market data for each exchange. Use the "convert" option to
-// return market values in multiple fiat and cryptocurrency conversions in the same call.
-//
-// Returns a wrapper object for the known response body format(s).
-//
-// Corresponds with GET /v4/dex/listings/quotes (the `GetLatestListings` operationId).
-func (c *ClientWithResponses) GetLatestListingsWithResponse(ctx context.Context, params *GetLatestListingsParams, reqEditors ...RequestEditorFn) (*GetLatestListingsResponse, error) {
-	rsp, err := c.GetLatestListings(ctx, params, reqEditors...)
-	if err != nil {
-		return nil, err
-	}
-	return ParseGetLatestListingsResponse(rsp)
-}
-
-// GetNetworksWithResponse CoinMarketCap ID Map
-//
-// Returns a list of all networks to unique CoinMarketCap ids.Per our Best Practices we recommend utilizing CMC ID instead of network symbols to securely identify networks with our other endpoints and in your own application logic. Each network returned includes typical identifiers such as name, symbol, and token_address for flexible mapping to id.
-//
-// Returns a wrapper object for the known response body format(s).
-//
-// Corresponds with GET /v4/dex/networks/list (the `GetNetworks` operationId).
-func (c *ClientWithResponses) GetNetworksWithResponse(ctx context.Context, params *GetNetworksParams, reqEditors ...RequestEditorFn) (*GetNetworksResponse, error) {
-	rsp, err := c.GetNetworks(ctx, params, reqEditors...)
-	if err != nil {
-		return nil, err
-	}
-	return ParseGetNetworksResponse(rsp)
-}
-
-// GetPairsHistoricalOHLCVWithResponse OHLCV Historical
-//
-// Returns historical OHLCV (Open, High, Low, Close, Volume) data along with market cap for any spot pairs using time interval parameters.
-//
-// Returns a wrapper object for the known response body format(s).
-//
-// Corresponds with GET /v4/dex/pairs/ohlcv/historical (the `GetPairsHistoricalOHLCV` operationId).
-func (c *ClientWithResponses) GetPairsHistoricalOHLCVWithResponse(ctx context.Context, params *GetPairsHistoricalOHLCVParams, reqEditors ...RequestEditorFn) (*GetPairsHistoricalOHLCVResponse, error) {
-	rsp, err := c.GetPairsHistoricalOHLCV(ctx, params, reqEditors...)
-	if err != nil {
-		return nil, err
-	}
-	return ParseGetPairsHistoricalOHLCVResponse(rsp)
-}
-
-// GetPairsLatestOHLCVWithResponse OHLCV Latest
-//
-// Returns the latest OHLCV (Open, High, Low, Close, Volume) market values for one or more spot pairs for the current UTC day. Since the current UTC day is still active these values are updated frequently. You can find the final calculated OHLCV values for the last completed UTC day along with all historic days using /dex/pairs/ohlcv/historical.
-//
-// Returns a wrapper object for the known response body format(s).
-//
-// Corresponds with GET /v4/dex/pairs/ohlcv/latest (the `GetPairsLatestOHLCV` operationId).
-func (c *ClientWithResponses) GetPairsLatestOHLCVWithResponse(ctx context.Context, params *GetPairsLatestOHLCVParams, reqEditors ...RequestEditorFn) (*GetPairsLatestOHLCVResponse, error) {
-	rsp, err := c.GetPairsLatestOHLCV(ctx, params, reqEditors...)
-	if err != nil {
-		return nil, err
-	}
-	return ParseGetPairsLatestOHLCVResponse(rsp)
-}
-
 // GetLatestPairsQuotesWithResponse Quotes Latest
 //
 // Returns the latest market quote for 1 or more spot pairs. Use the "convert" option to return market values in multiple fiat and cryptocurrency conversions in the same call.
@@ -47275,7 +48656,11 @@ func (c *ClientWithResponses) GetPairsLatestOHLCVWithResponse(ctx context.Contex
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v4/dex/pairs/quotes/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v4/dex/pairs/quotes/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -47286,21 +48671,6 @@ func (c *ClientWithResponses) GetLatestPairsQuotesWithResponse(ctx context.Conte
 		return nil, err
 	}
 	return ParseGetLatestPairsQuotesResponse(rsp)
-}
-
-// GetPairsLatestTradeWithResponse Trades Latest
-//
-// Returns up to the latest 100 trades for 1 spot pair. Use the "convert" option to return market values in multiple fiat and cryptocurrency conversions in the same call.
-//
-// Returns a wrapper object for the known response body format(s).
-//
-// Corresponds with GET /v4/dex/pairs/trade/latest (the `GetPairsLatestTrade` operationId).
-func (c *ClientWithResponses) GetPairsLatestTradeWithResponse(ctx context.Context, params *GetPairsLatestTradeParams, reqEditors ...RequestEditorFn) (*GetPairsLatestTradeResponse, error) {
-	rsp, err := c.GetPairsLatestTrade(ctx, params, reqEditors...)
-	if err != nil {
-		return nil, err
-	}
-	return ParseGetPairsLatestTradeResponse(rsp)
 }
 
 // GetSpotPairsLatestWithResponse Pairs Listings Latest
@@ -47315,7 +48685,11 @@ func (c *ClientWithResponses) GetPairsLatestTradeWithResponse(ctx context.Contex
 //	- Professional
 //	- Enterprise
 //
-// <Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v4/dex/spot-pairs/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v4/dex/spot-pairs/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -47326,6 +48700,32 @@ func (c *ClientWithResponses) GetSpotPairsLatestWithResponse(ctx context.Context
 		return nil, err
 	}
 	return ParseGetSpotPairsLatestResponse(rsp)
+}
+
+// GetV5BlockchainStatisticsLatestWithResponse Blockchain Statistics Latest
+//
+// Returns the latest network statistics of Bitcoin, Litecoin and Ethereum: the newest block, transaction counts, and for proof-of-work chains the mining difficulty, hashrate, block reward and next halving. Pass one or more of the three by `crypto_id`, `slug` or `symbol`.
+//
+// `latest_block_height` counts from 0, the genesis block. `latest_block_timestamp` is the time written in the block itself. On proof-of-work chains the miner sets it, so it can be up to 2 hours ahead of the real time and doesn't always increase from one block to the next.
+//
+// Ethereum is proof-of-stake, so its mining fields are `null`. Its `first_block_timestamp` is the time of block 1, because the genesis block has no timestamp.
+//
+//	**This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+//	- Enterprise
+//
+// **Cache / Update frequency:** Every 10 minutes for Bitcoin and Litecoin, and every 30 seconds for Ethereum.
+// **Plan credit use:** 1 call credit per request.
+// **CMC equivalent page:** No equivalent, this data is only available via API.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v5/blockchain/statistics/latest (the `GetV5BlockchainStatisticsLatest` operationId).
+func (c *ClientWithResponses) GetV5BlockchainStatisticsLatestWithResponse(ctx context.Context, params *GetV5BlockchainStatisticsLatestParams, reqEditors ...RequestEditorFn) (*GetV5BlockchainStatisticsLatestResponse, error) {
+	rsp, err := c.GetV5BlockchainStatisticsLatest(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseGetV5BlockchainStatisticsLatestResponse(rsp)
 }
 
 // GetV5CmcAiCoinsLatestWithResponse Coin Insights Latest
@@ -47563,6 +48963,37 @@ func (c *ClientWithResponses) GetV5CryptocurrencyTokenUnlocksAllocationsWithResp
 	return ParseGetV5CryptocurrencyTokenUnlocksAllocationsResponse(rsp)
 }
 
+// GetV5CryptocurrencyTokenUnlocksEventsWithResponse Token Unlock Events
+//
+// Returns the token unlock events of one cryptocurrency, upcoming or past, each with its date, size, split between allocations and value. This is the **Unlock Events** table on a coin page's **Token Unlocks** tab. By default it returns upcoming events, soonest first. Pass `type=past` for events that already happened, most recent first.
+//
+// By default small unlocks are left out, like the website with its **Small Unlocks** toggle switched off. Pass `include_small_unlocks=true` to include them. `total_size` counts the events after this filter.
+//
+// Upcoming events are valued at the current price. Past events are valued at the price at or just before the unlock, so the value shows what the tokens were worth then. `value` is `null` when CoinMarketCap has no price for that time, for example before the coin was listed. `quotes[].last_updated` is the time of the price used.
+//
+// For the running total of unlocked supply over time, use [/v5/cryptocurrency/token-unlocks/schedule](/pro-api-reference/cryptocurrency#token-unlock-schedule).
+//
+//	**This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+//	- Startup
+//	- Growth
+//	- Professional
+//	- Enterprise
+//
+// **Cache / Update frequency:** Every 60 seconds or faster.
+// **Plan credit use:** 1 call credit per 100 events returned (rounded up, minimum 1), plus 1 credit per `convert` / `convert_id` option beyond the first.
+// **CMC equivalent page:** the Unlock Events table on a coin page's Token Unlocks tab, e.g. [coinmarketcap.com/currencies/ethena/#token_unlocks](https://coinmarketcap.com/currencies/ethena/#token_unlocks)
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v5/cryptocurrency/token-unlocks/events (the `GetV5CryptocurrencyTokenUnlocksEvents` operationId).
+func (c *ClientWithResponses) GetV5CryptocurrencyTokenUnlocksEventsWithResponse(ctx context.Context, params *GetV5CryptocurrencyTokenUnlocksEventsParams, reqEditors ...RequestEditorFn) (*GetV5CryptocurrencyTokenUnlocksEventsResponse, error) {
+	rsp, err := c.GetV5CryptocurrencyTokenUnlocksEvents(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseGetV5CryptocurrencyTokenUnlocksEventsResponse(rsp)
+}
+
 // GetV5CryptocurrencyTokenUnlocksLatestWithResponse Token Unlocks Latest
 //
 // Returns the current token unlock state of the cryptocurrencies you pass by `crypto_id`, `crypto_slug` or `symbol`: unlocked, locked and untracked supply, the unlocked market cap, the next unlock, and whether the project reported the schedule itself. This is the summary at the top of the **Token Unlocks** tab on a coin page. Each coin is the same object that [/v5/cryptocurrency/token-unlocks/list](/pro-api-reference/cryptocurrency#token-unlocks-list) returns, in the order you requested, without paging or sorting. Inactive coins are returned too. You can pass up to 100 identifiers per request.
@@ -47621,6 +49052,145 @@ func (c *ClientWithResponses) GetV5CryptocurrencyTokenUnlocksListWithResponse(ct
 		return nil, err
 	}
 	return ParseGetV5CryptocurrencyTokenUnlocksListResponse(rsp)
+}
+
+// GetV5CryptocurrencyTokenUnlocksScheduleWithResponse Token Unlock Schedule
+//
+// Returns how many tokens of one cryptocurrency are unlocked at each point in time, past and future, in total and per allocation. Use it to answer "how much will be unlocked by this date". This is the **Unlock Schedule** chart on a coin page's **Token Unlocks** tab.
+//
+// By default it returns one point per week for the whole schedule, from the first unlock to the date everything is vested. Points fall on 00:00 UTC, on Mondays for `interval=1w`, and run oldest first. Each point is a running total that includes every unlock up to that time.
+//
+// With `interval=1d`, a request covers at most 366 days. Without dates, it returns the 183 days before today to the 182 days after. With only `time_start` it ends 365 days later, and with only `time_end` it starts 365 days earlier. A date range outside the schedule isn't an error: `points` is empty.
+//
+// Allocations are in the same order as in [/v5/cryptocurrency/token-unlocks/allocations](/pro-api-reference/cryptocurrency#token-unlock-allocations). For single unlocks and their value, use [/v5/cryptocurrency/token-unlocks/events](/pro-api-reference/cryptocurrency#token-unlock-events).
+//
+//	**This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+//	- Startup
+//	- Growth
+//	- Professional
+//	- Enterprise
+//
+// **Cache / Update frequency:** Every 60 seconds or faster.
+// **Plan credit use:** 1 call credit per request.
+// **CMC equivalent page:** the Unlock Schedule chart on a coin page's Token Unlocks tab, e.g. [coinmarketcap.com/currencies/arbitrum/#token_unlocks](https://coinmarketcap.com/currencies/arbitrum/#token_unlocks)
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v5/cryptocurrency/token-unlocks/schedule (the `GetV5CryptocurrencyTokenUnlocksSchedule` operationId).
+func (c *ClientWithResponses) GetV5CryptocurrencyTokenUnlocksScheduleWithResponse(ctx context.Context, params *GetV5CryptocurrencyTokenUnlocksScheduleParams, reqEditors ...RequestEditorFn) (*GetV5CryptocurrencyTokenUnlocksScheduleResponse, error) {
+	rsp, err := c.GetV5CryptocurrencyTokenUnlocksSchedule(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseGetV5CryptocurrencyTokenUnlocksScheduleResponse(rsp)
+}
+
+// GetV5DerivativesLiquidationsMapCryptocurrencyListWithResponse Liquidation Map Cryptocurrency List
+//
+// Returns the cryptocurrencies that have a liquidation map, with the number of markets behind each one and the date its history starts. Start here to see which coins you can pass to [/v5/derivatives/liquidations-map/latest](/pro-api-reference/derivatives#liquidation-map-latest). The list is sorted by CoinMarketCap rank.
+//
+// A liquidation map shows the prices at which open leveraged positions would be liquidated. The levels cover Hyperliquid only, and come from the open positions on-chain (`method` is `exact`).
+//
+// For the single markets of a coin, use [/v5/derivatives/liquidations-map/market-pairs/list](/pro-api-reference/derivatives#liquidation-map-market-pairs-list).
+//
+//	**This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+//	- Basic
+//	- Builder
+//	- Startup
+//	- Growth
+//	- Professional
+//	- Enterprise
+//
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v5/derivatives/liquidations-map/cryptocurrency/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
+//
+// **Cache / Update frequency:** Every 10 minutes.
+// **Plan credit use:** No credit is used.
+// **CMC equivalent page:** the coin selector on [coinmarketcap.com/charts/liquidation-map/](https://coinmarketcap.com/charts/liquidation-map/)
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v5/derivatives/liquidations-map/cryptocurrency/list (the `GetV5DerivativesLiquidationsMapCryptocurrencyList` operationId).
+func (c *ClientWithResponses) GetV5DerivativesLiquidationsMapCryptocurrencyListWithResponse(ctx context.Context, params *GetV5DerivativesLiquidationsMapCryptocurrencyListParams, reqEditors ...RequestEditorFn) (*GetV5DerivativesLiquidationsMapCryptocurrencyListResponse, error) {
+	rsp, err := c.GetV5DerivativesLiquidationsMapCryptocurrencyList(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseGetV5DerivativesLiquidationsMapCryptocurrencyListResponse(rsp)
+}
+
+// GetV5DerivativesLiquidationsMapLatestWithResponse Liquidation Map Latest
+//
+// Returns the current liquidation levels of one cryptocurrency or one market: for each price band, the value of the long or short positions that would be liquidated if the price reached it. The levels cover Hyperliquid only, as on the [CoinMarketCap liquidation map](https://coinmarketcap.com/charts/liquidation-map/), and come from the open positions on-chain. For liquidations that already happened, use [/v5/derivatives/liquidations/cryptocurrency/list/latest](/pro-api-reference/derivatives#latest-liquidations-by-cryptocurrency).
+//
+// Choose one of two scopes:
+//
+// - **One coin:** pass `crypto_id`, `crypto_slug` or `symbol`, plus `method=exact`. All the coin's Hyperliquid markets are added together. [/v5/derivatives/liquidations-map/cryptocurrency/list](/pro-api-reference/derivatives#liquidation-map-cryptocurrency-list) lists the coins.
+// - **One market:** pass `market_id` from [/v5/derivatives/liquidations-map/market-pairs/list](/pro-api-reference/derivatives#liquidation-map-market-pairs-list). `method` isn't needed.
+//
+// `long_levels` are the bands where long positions get liquidated, normally below the mark price. `short_levels` are the same for short positions, normally above it. `long_levels` run from the highest price down and `short_levels` from the lowest price up, and `cumulative_amount` adds up in that order.
+//
+// By default you get the levels within 20% of `mark_price`. Everything further away is summed in `amount_above_range` and `amount_below_range`. Change the range with `price_range_percent`, or pass `all` for every level.
+//
+// A coin or market without liquidation levels isn't an error: the lists are empty, the amounts are `0`, and `method` and `mark_price` are `null`.
+//
+//	**This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+//	- Startup
+//	- Growth
+//	- Professional
+//	- Enterprise
+//
+// **Cache / Update frequency:** Every 60 seconds. `last_updated` shows the time of the snapshot.
+// **Plan credit use:** 1 call credit per request.
+// **CMC equivalent page:** [coinmarketcap.com/charts/liquidation-map/](https://coinmarketcap.com/charts/liquidation-map/)
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v5/derivatives/liquidations-map/latest (the `GetV5DerivativesLiquidationsMapLatest` operationId).
+func (c *ClientWithResponses) GetV5DerivativesLiquidationsMapLatestWithResponse(ctx context.Context, params *GetV5DerivativesLiquidationsMapLatestParams, reqEditors ...RequestEditorFn) (*GetV5DerivativesLiquidationsMapLatestResponse, error) {
+	rsp, err := c.GetV5DerivativesLiquidationsMapLatest(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseGetV5DerivativesLiquidationsMapLatestResponse(rsp)
+}
+
+// GetV5DerivativesLiquidationsMapMarketPairsListWithResponse Liquidation Map Market Pairs List
+//
+// Returns the derivatives markets that have a liquidation map, one object per market, with its exchange and its base and quote currency. Pass a `market_id` from this list to [/v5/derivatives/liquidations-map/latest](/pro-api-reference/derivatives#liquidation-map-latest) to get the liquidation levels of that market alone.
+//
+// The list covers Hyperliquid only, where the levels come from the open positions on-chain (`method` is `exact`). You can filter it by base coin. The list is sorted by the CoinMarketCap rank of the base coin, then by `market_id`.
+//
+//	**This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+//	- Basic
+//	- Builder
+//	- Startup
+//	- Growth
+//	- Professional
+//	- Enterprise
+//
+// <Callout type="tip" title="Available with no API key">
+//
+// Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v5/derivatives/liquidations-map/market-pairs/list`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.
+//
+// </Callout>
+//
+// **Cache / Update frequency:** Every 60 seconds.
+// **Plan credit use:** No credit is used.
+// **CMC equivalent page:** the market selector on [coinmarketcap.com/charts/liquidation-map/](https://coinmarketcap.com/charts/liquidation-map/)
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v5/derivatives/liquidations-map/market-pairs/list (the `GetV5DerivativesLiquidationsMapMarketPairsList` operationId).
+func (c *ClientWithResponses) GetV5DerivativesLiquidationsMapMarketPairsListWithResponse(ctx context.Context, params *GetV5DerivativesLiquidationsMapMarketPairsListParams, reqEditors ...RequestEditorFn) (*GetV5DerivativesLiquidationsMapMarketPairsListResponse, error) {
+	rsp, err := c.GetV5DerivativesLiquidationsMapMarketPairsList(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseGetV5DerivativesLiquidationsMapMarketPairsListResponse(rsp)
 }
 
 // GetV5DerivativesLiquidationsCryptocurrencyListLatestWithResponse Latest Liquidations by Cryptocurrency
@@ -51183,6 +52753,13 @@ func ParseGetV1ToolsPostmanResponse(rsp *http.Response) (*GetV1ToolsPostmanRespo
 	}
 
 	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest ToolsPostmanCollectionObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
 		var dest HTTPStatus400ErrorObject
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
@@ -52380,136 +53957,6 @@ func ParseGetV3IndexCMC20LatestResponse(rsp *http.Response) (*GetV3IndexCMC20Lat
 	return response, nil
 }
 
-// ParseGetListingsInfoResponse parses an HTTP response from a GetListingsInfoWithResponse call
-func ParseGetListingsInfoResponse(rsp *http.Response) (*GetListingsInfoResponse, error) {
-	bodyBytes, err := io.ReadAll(rsp.Body)
-	defer func() { _ = rsp.Body.Close() }()
-	if err != nil {
-		return nil, err
-	}
-
-	response := &GetListingsInfoResponse{
-		Body:         bodyBytes,
-		HTTPResponse: rsp,
-	}
-
-	switch {
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
-		var dest V4DEXListingsInfoResponseModel
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON200 = &dest
-
-	}
-
-	return response, nil
-}
-
-// ParseGetLatestListingsResponse parses an HTTP response from a GetLatestListingsWithResponse call
-func ParseGetLatestListingsResponse(rsp *http.Response) (*GetLatestListingsResponse, error) {
-	bodyBytes, err := io.ReadAll(rsp.Body)
-	defer func() { _ = rsp.Body.Close() }()
-	if err != nil {
-		return nil, err
-	}
-
-	response := &GetLatestListingsResponse{
-		Body:         bodyBytes,
-		HTTPResponse: rsp,
-	}
-
-	switch {
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
-		var dest V4DEXListingsQuotesResponseModel
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON200 = &dest
-
-	}
-
-	return response, nil
-}
-
-// ParseGetNetworksResponse parses an HTTP response from a GetNetworksWithResponse call
-func ParseGetNetworksResponse(rsp *http.Response) (*GetNetworksResponse, error) {
-	bodyBytes, err := io.ReadAll(rsp.Body)
-	defer func() { _ = rsp.Body.Close() }()
-	if err != nil {
-		return nil, err
-	}
-
-	response := &GetNetworksResponse{
-		Body:         bodyBytes,
-		HTTPResponse: rsp,
-	}
-
-	switch {
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
-		var dest V4DEXNetworksListResponseModel
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON200 = &dest
-
-	}
-
-	return response, nil
-}
-
-// ParseGetPairsHistoricalOHLCVResponse parses an HTTP response from a GetPairsHistoricalOHLCVWithResponse call
-func ParseGetPairsHistoricalOHLCVResponse(rsp *http.Response) (*GetPairsHistoricalOHLCVResponse, error) {
-	bodyBytes, err := io.ReadAll(rsp.Body)
-	defer func() { _ = rsp.Body.Close() }()
-	if err != nil {
-		return nil, err
-	}
-
-	response := &GetPairsHistoricalOHLCVResponse{
-		Body:         bodyBytes,
-		HTTPResponse: rsp,
-	}
-
-	switch {
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
-		var dest V4DEXPairsOhlcvHistoricalResponseModel
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON200 = &dest
-
-	}
-
-	return response, nil
-}
-
-// ParseGetPairsLatestOHLCVResponse parses an HTTP response from a GetPairsLatestOHLCVWithResponse call
-func ParseGetPairsLatestOHLCVResponse(rsp *http.Response) (*GetPairsLatestOHLCVResponse, error) {
-	bodyBytes, err := io.ReadAll(rsp.Body)
-	defer func() { _ = rsp.Body.Close() }()
-	if err != nil {
-		return nil, err
-	}
-
-	response := &GetPairsLatestOHLCVResponse{
-		Body:         bodyBytes,
-		HTTPResponse: rsp,
-	}
-
-	switch {
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
-		var dest V4DEXPairsOhlcvLatestResponseModel
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON200 = &dest
-
-	}
-
-	return response, nil
-}
-
 // ParseGetLatestPairsQuotesResponse parses an HTTP response from a GetLatestPairsQuotesWithResponse call
 func ParseGetLatestPairsQuotesResponse(rsp *http.Response) (*GetLatestPairsQuotesResponse, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
@@ -52526,32 +53973,6 @@ func ParseGetLatestPairsQuotesResponse(rsp *http.Response) (*GetLatestPairsQuote
 	switch {
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
 		var dest V4DEXPairsQuotesLatestResponseModel
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON200 = &dest
-
-	}
-
-	return response, nil
-}
-
-// ParseGetPairsLatestTradeResponse parses an HTTP response from a GetPairsLatestTradeWithResponse call
-func ParseGetPairsLatestTradeResponse(rsp *http.Response) (*GetPairsLatestTradeResponse, error) {
-	bodyBytes, err := io.ReadAll(rsp.Body)
-	defer func() { _ = rsp.Body.Close() }()
-	if err != nil {
-		return nil, err
-	}
-
-	response := &GetPairsLatestTradeResponse{
-		Body:         bodyBytes,
-		HTTPResponse: rsp,
-	}
-
-	switch {
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
-		var dest V4DEXPairsTradeLatestResponseModel
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
 		}
@@ -52582,6 +54003,67 @@ func ParseGetSpotPairsLatestResponse(rsp *http.Response) (*GetSpotPairsLatestRes
 			return nil, err
 		}
 		response.JSON200 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseGetV5BlockchainStatisticsLatestResponse parses an HTTP response from a GetV5BlockchainStatisticsLatestWithResponse call
+func ParseGetV5BlockchainStatisticsLatestResponse(rsp *http.Response) (*GetV5BlockchainStatisticsLatestResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &GetV5BlockchainStatisticsLatestResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest BlockchainStatisticsLatestV5ResponseModel
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest HTTPStatus400ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest HTTPStatus401ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest HTTPStatus403ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest HTTPStatus429ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest HTTPStatus500ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
 
 	}
 
@@ -52954,6 +54436,67 @@ func ParseGetV5CryptocurrencyTokenUnlocksAllocationsResponse(rsp *http.Response)
 	return response, nil
 }
 
+// ParseGetV5CryptocurrencyTokenUnlocksEventsResponse parses an HTTP response from a GetV5CryptocurrencyTokenUnlocksEventsWithResponse call
+func ParseGetV5CryptocurrencyTokenUnlocksEventsResponse(rsp *http.Response) (*GetV5CryptocurrencyTokenUnlocksEventsResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &GetV5CryptocurrencyTokenUnlocksEventsResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest TokenUnlockEventsResponseModel
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest HTTPStatus400ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest HTTPStatus401ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest HTTPStatus403ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest HTTPStatus429ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest HTTPStatus500ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
 // ParseGetV5CryptocurrencyTokenUnlocksLatestResponse parses an HTTP response from a GetV5CryptocurrencyTokenUnlocksLatestWithResponse call
 func ParseGetV5CryptocurrencyTokenUnlocksLatestResponse(rsp *http.Response) (*GetV5CryptocurrencyTokenUnlocksLatestResponse, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
@@ -53031,6 +54574,250 @@ func ParseGetV5CryptocurrencyTokenUnlocksListResponse(rsp *http.Response) (*GetV
 	switch {
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
 		var dest TokenUnlocksListResponseModel
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest HTTPStatus400ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest HTTPStatus401ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest HTTPStatus403ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest HTTPStatus429ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest HTTPStatus500ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseGetV5CryptocurrencyTokenUnlocksScheduleResponse parses an HTTP response from a GetV5CryptocurrencyTokenUnlocksScheduleWithResponse call
+func ParseGetV5CryptocurrencyTokenUnlocksScheduleResponse(rsp *http.Response) (*GetV5CryptocurrencyTokenUnlocksScheduleResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &GetV5CryptocurrencyTokenUnlocksScheduleResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest TokenUnlockScheduleResponseModel
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest HTTPStatus400ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest HTTPStatus401ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest HTTPStatus403ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest HTTPStatus429ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest HTTPStatus500ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseGetV5DerivativesLiquidationsMapCryptocurrencyListResponse parses an HTTP response from a GetV5DerivativesLiquidationsMapCryptocurrencyListWithResponse call
+func ParseGetV5DerivativesLiquidationsMapCryptocurrencyListResponse(rsp *http.Response) (*GetV5DerivativesLiquidationsMapCryptocurrencyListResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &GetV5DerivativesLiquidationsMapCryptocurrencyListResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest LiquidationMapCryptocurrencyListResponseModel
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest HTTPStatus400ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest HTTPStatus401ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest HTTPStatus403ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest HTTPStatus429ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest HTTPStatus500ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseGetV5DerivativesLiquidationsMapLatestResponse parses an HTTP response from a GetV5DerivativesLiquidationsMapLatestWithResponse call
+func ParseGetV5DerivativesLiquidationsMapLatestResponse(rsp *http.Response) (*GetV5DerivativesLiquidationsMapLatestResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &GetV5DerivativesLiquidationsMapLatestResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest LiquidationMapLatestResponseModel
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest HTTPStatus400ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest HTTPStatus401ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest HTTPStatus403ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest HTTPStatus429ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest HTTPStatus500ErrorObject
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseGetV5DerivativesLiquidationsMapMarketPairsListResponse parses an HTTP response from a GetV5DerivativesLiquidationsMapMarketPairsListWithResponse call
+func ParseGetV5DerivativesLiquidationsMapMarketPairsListResponse(rsp *http.Response) (*GetV5DerivativesLiquidationsMapMarketPairsListResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &GetV5DerivativesLiquidationsMapMarketPairsListResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest LiquidationMapMarketPairsListResponseModel
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
 		}

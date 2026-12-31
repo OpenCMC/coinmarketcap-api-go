@@ -27,7 +27,7 @@ import (
 	"fmt"
 	"net/http"
 
-	"github.com/OpenCMC/coinmarketcap-api-go/v6/internal/generated"
+	"github.com/OpenCMC/coinmarketcap-api-go/v7/internal/generated"
 )
 
 // Environment selects which API the client calls.
